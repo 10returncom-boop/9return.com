@@ -1,0 +1,3 @@
+/shop/api/*   /shop/api/:splat   200
+/shop/*       /shop/index.html    200
+/architecture-atlas/knowledge/knowledge/*  /architecture-atlas/knowledge/:splat  301
