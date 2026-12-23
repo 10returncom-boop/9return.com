@@ -3105,15 +3105,15 @@ body .v10-nav>a[class].is-linked{
   }
 }
 
-/* 首頁六張文章卡圖表：固定更挺的比例（360:212），字與柱子視覺再放大約 6–10% */
+/* 首頁六張文章卡圖表：畫布加高 1.5 倍（360:300），文字不變形、留白拉開 */
 .v10-post .pchart svg{
   width:100%!important;
   height:auto!important;
-  aspect-ratio:360 / 212;
+  aspect-ratio:360 / 300;
   display:block;
 }
 @media(max-width:680px){
-  .v10-post .pchart svg{aspect-ratio:360 / 200;}
+  .v10-post .pchart svg{aspect-ratio:360 / 300;}
 }
 
 /* header「預約評估」文字確保純白、對比足夠 */
