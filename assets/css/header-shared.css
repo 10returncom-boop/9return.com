@@ -567,3 +567,6 @@ body .v10-iconbtn svg{width:15px;height:15px;stroke:#fff}
   body .v10-header-in>.v10-hact>.v10-iconbtn{order:1;margin:0!important}
   body .v10-header-in>.v10-hact{margin-left:auto!important;gap:.45rem}
 }
+
+/* ---------- 2026-12-23 麵包屑標題列置中（與首頁一致） ---------- */
+body .v10-crumb-in{justify-content:center!important;text-align:center!important}

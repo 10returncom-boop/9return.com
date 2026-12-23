@@ -154,7 +154,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .v10-crumb{border-bottom:1px solid var(--line);background:var(--paper-2)}
 .v10-crumb-in{
   max-width:var(--wrap);margin-inline:auto;padding:.72rem clamp(1rem,4vw,2.4rem);
-  display:flex;flex-wrap:wrap;align-items:center;gap:.42rem;font-size:.76rem;color:var(--ink-3);
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:center;text-align:center;gap:.42rem;font-size:.76rem;color:var(--ink-3);
 }
 .v10-crumb a{color:var(--ink-2);transition:.18s}
 .v10-crumb a:hover{color:var(--brass)}
