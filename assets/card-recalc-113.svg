@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-label="113 種進階試算：儀表板、長條圖與上升折線的 2D 插圖">
+<defs>
+  <linearGradient id="t13bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#efe9dc"/><stop offset="1" stop-color="#dfd6c4"/></linearGradient>
+  <linearGradient id="t13badge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d8ab5e"/><stop offset="1" stop-color="#a8792a"/></linearGradient>
+</defs>
+<rect width="640" height="400" fill="url(#t13bg)"/>
+<circle cx="556" cy="70" r="92" fill="#ffffff" opacity=".45"/>
+<!-- 儀表板面板 -->
+<g transform="translate(52,74)">
+  <rect x="0" y="0" width="392" height="252" rx="16" fill="#ffffff" stroke="#d6cbb6" stroke-width="2"/>
+  <rect x="0" y="0" width="392" height="34" rx="16" fill="#f5efe3"/>
+  <circle cx="22" cy="17" r="5" fill="#c79b45"/><circle cx="40" cy="17" r="5" fill="#2f6b5c"/><circle cx="58" cy="17" r="5" fill="#8c4a38"/>
+  <!-- 柱狀圖 -->
+  <g transform="translate(34,72)">
+    <rect x="0" y="112" width="298" height="2" fill="#e6dcc8"/>
+    <rect x="8" y="62" width="30" height="50" rx="4" fill="#2f6b5c"/>
+    <rect x="58" y="44" width="30" height="68" rx="4" fill="#3c8a76"/>
+    <rect x="108" y="70" width="30" height="42" rx="4" fill="#c79b45"/>
+    <rect x="158" y="30" width="30" height="82" rx="4" fill="#d8ab5e"/>
+    <rect x="208" y="52" width="30" height="60" rx="4" fill="#2f5d7c"/>
+    <rect x="258" y="16" width="30" height="96" rx="4" fill="#3f7a9b"/>
+  </g>
+  <!-- 折線 -->
+  <polyline points="42,150 84,132 126,140 168,104 210,112 252,78 300,64" fill="none" stroke="#8c4a38" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" opacity=".9"/>
+  <g fill="#8c4a38"><circle cx="42" cy="150" r="4"/><circle cx="168" cy="104" r="4"/><circle cx="300" cy="64" r="4"/></g>
+  <text x="34" y="212" font-family="'Noto Sans TC',sans-serif" font-size="13" fill="#8c8272" letter-spacing="1">不動產 60　＋　財務管理 53</text>
+</g>
+<!-- 113 徽章 -->
+<g transform="translate(468,196)">
+  <circle cx="0" cy="0" r="66" fill="url(#t13badge)"/>
+  <circle cx="0" cy="0" r="56" fill="none" stroke="#ffffff" stroke-width="2" opacity=".55"/>
+  <text x="0" y="12" font-family="Georgia,serif" font-size="46" font-weight="700" fill="#fffaf0" text-anchor="middle">113</text>
+</g>
+<!-- 小圖示：槓桿 -->
+<g transform="translate(410,86)" opacity=".92">
+  <rect x="0" y="0" width="86" height="60" rx="12" fill="#ffffff" stroke="#d6cbb6" stroke-width="2"/>
+  <path d="M18 42h50" stroke="#2f6b5c" stroke-width="4" stroke-linecap="round"/><circle cx="43" cy="30" r="9" fill="none" stroke="#c79b45" stroke-width="4"/>
+</g>
+</svg>

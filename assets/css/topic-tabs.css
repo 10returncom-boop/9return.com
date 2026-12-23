@@ -1,0 +1,164 @@
+/* ==========================================================================
+   topic-tabs.css — 主題資料夾內部 tabpage 分類條（通用元件）
+   用途：每個主題站（/tools/、/blog/、/urban-renewal/ …）在總 portal header
+        之下，提供「本站自己的內容分類」分頁條。
+   設計語彙沿用 9return v10：墨藍 #152230、黃銅 #A8792A、米紙 #FAF8F4
+   建立：2026-12-23
+   ========================================================================== */
+.tp-tabs{
+  position:sticky;top:66px;z-index:45;
+  background:rgba(250,248,244,.94);
+  -webkit-backdrop-filter:saturate(1.2) blur(10px);
+  backdrop-filter:saturate(1.2) blur(10px);
+  border-bottom:1px solid rgba(21,34,48,.10);
+}
+.tp-tabs-in{
+  max-width:1460px;margin:0 auto;
+  display:flex;align-items:center;gap:.4rem;
+  padding:.62rem clamp(1rem,4vw,2.4rem);
+  overflow-x:auto;scrollbar-width:none;
+}
+.tp-tabs-in::-webkit-scrollbar{display:none}
+.tp-tabs .tp-lbl{
+  flex:none;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;
+  color:#98A4AF;font-weight:800;margin-right:.35rem;white-space:nowrap;
+}
+.tp-tab{
+  flex:none;display:inline-flex;align-items:center;gap:.42rem;
+  padding:.46rem .92rem;border-radius:999px;
+  border:1px solid rgba(21,34,48,.13);background:#fff;color:#2C3A46;
+  font-size:.84rem;font-weight:700;text-decoration:none;line-height:1.2;
+  white-space:nowrap;transition:.18s;
+}
+.tp-tab:hover{border-color:#A8792A;color:#8A5F14;transform:translateY(-1px)}
+.tp-tab i{font-style:normal;font-size:.7rem;font-weight:800;color:#9AA7B3}
+.tp-tab.is-on{background:#152230;border-color:#152230;color:#F5EFE3}
+.tp-tab.is-on i{color:#F3C877}
+.tp-ink{scroll-margin-top:130px}
+@media(max-width:1024px){
+  .tp-tabs{top:56px}
+  .tp-tab{font-size:.8rem;padding:.42rem .8rem}
+  .tp-tabs .tp-lbl{display:none}
+}
+/* 與既有分類 chips 並存時，避免雙層擠壓 */
+.bl-layout .tp-tabs,.tools-hub .tp-tabs{background:transparent}
+
+/* ===== 主題識別條（全站子站通用）===== */
+.tb-bar{background:#FBF7EF;border-bottom:1px solid rgba(22,48,43,.09)}
+.tb-bar .tb-in{width:min(1200px,94vw);margin:0 auto;display:flex;align-items:center;gap:.5rem;padding:.5rem 0;font-size:.78rem;flex-wrap:wrap}
+.tb-bar .tb-pill{display:inline-flex;align-items:center;gap:.3rem;padding:.2rem .62rem;border-radius:999px;background:#16302B;color:#F5EFE3;font-weight:800;text-decoration:none;letter-spacing:.04em;font-size:.74rem;line-height:1.5}
+.tb-bar .tb-pill:hover{background:#A8792A;color:#fff}
+.tb-bar .tb-arrow{color:#A8792A;font-weight:900;font-size:.9rem;line-height:1}
+.tb-bar .tb-cur{font-weight:800;color:#16302B}
+.tb-bar .tb-note{color:#6B7B76;padding-left:.55rem;border-left:1px solid rgba(22,48,43,.16);line-height:1.4}
+@media(max-width:640px){.tb-bar .tb-note{display:none}.tb-bar .tb-in{padding:.45rem 0}}
+/* 暗色主題頁 */
+[data-theme="dark"] .tb-bar{background:#12211d;border-bottom-color:rgba(245,239,227,.12)}
+[data-theme="dark"] .tb-bar .tb-pill{background:#F3C877;color:#16302B}
+[data-theme="dark"] .tb-bar .tb-cur{color:#F3C877}
+[data-theme="dark"] .tb-bar .tb-note{color:#9FB0A9;border-left-color:rgba(245,239,227,.18)}
+
+/* 有左側 rail 時，主題條內層改以可用寬度計算，避免被 rail 遮住 */
+body.ss-on .tb-bar .tb-in{width:calc(100vw - var(--ss-w,224px) - 2.4rem);max-width:1200px;margin:0 auto}
+@media(max-width:1279px){body.ss-on .tb-bar .tb-in{width:94vw}}
+
+/* 最終覆寫：不計算 100vw，直接用父容器寬度（body 已有 rail padding） */
+.tb-bar .tb-in{width:auto;max-width:1200px;margin:0 auto;padding:.5rem clamp(.8rem,3vw,1.6rem)}
+body.ss-on .tb-bar .tb-in{width:auto;max-width:1200px}
+
+/* ===== 手機版：不要出現右側被切掉的內容 ===== */
+@media(max-width:760px){
+  .v10-hero-in{padding-inline:1rem;max-width:100%}
+  .v10-hero h1{font-size:clamp(1.5rem,7.4vw,2.05rem)!important;max-width:100%!important;line-height:1.24;letter-spacing:0}
+  .v10-hero h1 em{white-space:normal}
+  .v10-hero p,.v10-hero .v10-lead{max-width:100%!important}
+  .tp-tabs-in{flex-wrap:wrap;overflow:visible;row-gap:.4rem;padding:.55rem .9rem}
+  .tp-tab{font-size:.78rem;padding:.4rem .72rem}
+  .tb-in{flex-wrap:wrap;row-gap:.3rem}
+  .tb-note{display:none}
+  h1,h2,h3,h4{overflow-wrap:break-word;word-break:break-word}
+  .wrap,.v10-wrap,.jy-wrap,.container,.v10-sec-in,.pd-wrap{max-width:100%}
+  img,svg,video,table{max-width:100%}
+  .rm-hero h1{font-size:clamp(1.5rem,7.2vw,2rem)}
+  .rm-chips{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:520px){
+  .v10-hero h1{font-size:clamp(1.4rem,8vw,1.85rem)!important}
+  .tp-tab{font-size:.74rem;padding:.36rem .62rem}
+}
+
+/* nav 手機換行：不加水平裁切 */
+@media(max-width:760px){
+  .v10-nav{flex-wrap:wrap;overflow:visible;row-gap:0;gap:0}
+  .v10-nav>a{font-size:.78rem;padding:.3rem .4rem}
+  .v10-hact{gap:.3rem}
+  .v10-iconbtn{width:32px;height:32px}
+}
+
+/* header 手機兩行：5 項 nav 全部可見，不橫向裁切 */
+@media(max-width:760px){
+  .v10-header{--header-h:94px}
+  .v10-header-in{flex-wrap:wrap;height:94px;align-items:center;padding:0 .85rem;gap:0}
+  .v10-brand{order:1}
+  .v10-hact{order:2;margin-left:auto;gap:.3rem}
+  .v10-nav{order:3;flex:1 0 100%;margin:0;gap:0;justify-content:space-between;overflow:visible;flex-wrap:nowrap}
+  .v10-nav>a{font-size:.73rem;padding:.16rem .06rem;letter-spacing:-.01em}
+  .tp-tabs{top:94px}
+  .tp-ink{scroll-margin-top:170px}
+  .tb-bar{scroll-margin-top:170px}
+}
+
+/* 手機：表格橫捲提示陰影（不裁切版面） */
+@media(max-width:760px){
+  .tbl-scroll{
+    background:
+      linear-gradient(to right, rgba(21,34,48,.07), rgba(21,34,48,0)) left center / 22px 100% no-repeat,
+      linear-gradient(to left, rgba(21,34,48,.07), rgba(21,34,48,0)) right center / 22px 100% no-repeat;
+  }
+}
+
+/* 移除深色模式切換鈕：全站固定淺色 */
+html{color-scheme:light}
+#v10ThemeBtn{display:none!important}
+@media(max-width:760px){
+  .v10-nav{justify-content:flex-start!important;flex-wrap:nowrap!important;gap:.1rem!important}
+  .v10-nav>a{font-size:.7rem!important;padding:.18rem .3rem!important}
+}
+
+/* 全站導覽按鈕（放在預約評估左邊） */
+.v10-navall{display:inline-flex;align-items:center;gap:.34rem;padding:.42rem .8rem;border:1px solid rgba(21,34,48,.16);border-radius:3px;background:#fff;color:#152230;font-size:.78rem;font-weight:800;letter-spacing:.02em;cursor:pointer;transition:.2s;white-space:nowrap;line-height:1.2}
+.v10-navall svg{width:14px;height:14px;flex:none}
+.v10-navall:hover,.v10-navall.is-on{border-color:#A8792A;color:#8A5F14;background:#FBF6EA}
+@media(max-width:760px){
+  .v10-navall{padding:.3rem .48rem;font-size:.7rem;gap:.24rem}
+  .v10-navall svg{width:12px;height:12px}
+}
+
+/* 品牌標記改用九回回字 logo（20261223） */
+.v10-mark{
+  width:34px;height:34px;border:0!important;border-radius:0!important;box-shadow:none!important;
+  background:url("../brand/logo-9return.svg") center/contain no-repeat!important;
+  color:transparent!important;font-size:0!important;line-height:0!important;letter-spacing:0!important;
+}
+.ss-brand .mk{
+  width:34px;height:34px;border:0!important;border-radius:0!important;
+  background:url("../brand/logo-9return.svg") center/contain no-repeat!important;
+  color:transparent!important;font-size:0!important;line-height:0!important;
+}
+.v10-fbrand b{background:none}
+
+/* ==========================================================================
+   2026-12-23 主題識別條（tb-bar）與本站分類條（tp-tabs）整合為一區
+   同底色、去中間分隔線、左右邊界對齊，視覺上是一個區塊
+   ========================================================================== */
+.tb-bar{background:#FAF8F4!important;border-bottom:0!important}
+.tb-bar .tb-in{
+  width:min(1460px,96vw)!important;
+  padding:1rem clamp(1rem,4vw,2.4rem) .3rem!important;
+}
+.tp-tabs{background:#FAF8F4!important;border-bottom:1px solid rgba(21,34,48,.10)!important;box-shadow:none}
+.tp-tabs-in{padding-top:.55rem!important;padding-bottom:.68rem!important}
+@media(max-width:1024px){
+  .tb-bar .tb-in{padding:.85rem .9rem .25rem!important;width:100%!important}
+  .tp-tabs-in{padding:.5rem .9rem .6rem!important}
+}

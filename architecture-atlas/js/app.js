@@ -142,7 +142,7 @@
     var foot = el('div', { class:'card-foot' });
     foot.appendChild(el('span', { class:'read', html:
       '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l2.4 4.9 5.5.6-4.1 3.9 1.1 5.4L12 14.1l-4.9 2.7 1.1-5.4L4.1 7.5l5.5-.6z"/></svg>' +
-      (a.milestone || a.summary) }));
+      ((a.milestone && a.milestone.length <= 18) ? a.milestone : ('約 ' + U.countWords((a.summary || '') + ((a.body || []).join(''))) + ' 字')) }));
     var fav = el('button', {
       class:'fav-btn' + (SS.isFav(a.id) ? ' on' : ''),
       title:'收藏', 'aria-label':'收藏',

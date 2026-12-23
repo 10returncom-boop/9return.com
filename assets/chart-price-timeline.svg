@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 400" role="img" aria-label="台中住宅價格指數時間軸 2016-2026">
+<defs><linearGradient id="gA" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2f6fb3"/><stop offset="1" stop-color="#7fb2df"/></linearGradient><linearGradient id="gB" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#7fb2df" stop-opacity=".15"/><stop offset="1" stop-color="#2f6fb3" stop-opacity=".38"/></linearGradient><linearGradient id="gC" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c9a45a"/><stop offset="1" stop-color="#e6cf9a"/></linearGradient></defs>
+<rect width="980" height="400" fill="#f4f8fd"/>
+<text x="40" y="42" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="18" font-weight="800" fill="#0f2b45" text-anchor="start">台中住宅價格指數時間軸：十年漲了 86%，但漲的不是同一件事</text>
+<text x="40" y="66" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="12.5" font-weight="400" fill="#54697f" text-anchor="start">指數化相對值（2016＝100），僅示意趨勢與政策轉折點，非個案成交價。</text>
+<line x1="40" y1="76" x2="940" y2="76" stroke="#c7d8ea" stroke-width="1.5"/>
+<line x1="80" y1="320.0" x2="920" y2="320.0" stroke="#dfe9f4" stroke-width="1"/>
+<text x="70" y="324.0" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="11" font-weight="400" fill="#8aa2b8" text-anchor="end">0</text>
+<line x1="80" y1="270.0" x2="920" y2="270.0" stroke="#dfe9f4" stroke-width="1"/>
+<text x="70" y="274.0" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="11" font-weight="400" fill="#8aa2b8" text-anchor="end">50</text>
+<line x1="80" y1="220.0" x2="920" y2="220.0" stroke="#dfe9f4" stroke-width="1"/>
+<text x="70" y="224.0" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="11" font-weight="400" fill="#8aa2b8" text-anchor="end">100</text>
+<line x1="80" y1="170.0" x2="920" y2="170.0" stroke="#dfe9f4" stroke-width="1"/>
+<text x="70" y="174.0" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="11" font-weight="400" fill="#8aa2b8" text-anchor="end">150</text>
+<line x1="80" y1="120.0" x2="920" y2="120.0" stroke="#dfe9f4" stroke-width="1"/>
+<text x="70" y="124.0" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="11" font-weight="400" fill="#8aa2b8" text-anchor="end">200</text>
+<polygon points="80,320 80.0,220.0 164.0,216.0 248.0,210.0 332.0,205.0 416.0,197.0 500.0,186.0 584.0,173.0 668.0,165.0 752.0,152.0 836.0,142.0 920.0,134.0 920,320" fill="url(#gB)"/>
+<polyline points="80.0,220.0 164.0,216.0 248.0,210.0 332.0,205.0 416.0,197.0 500.0,186.0 584.0,173.0 668.0,165.0 752.0,152.0 836.0,142.0 920.0,134.0" fill="none" stroke="#2f6fb3" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="80.0" cy="220.0" r="4.4" fill="#fff" stroke="#2f6fb3" stroke-width="2.4"/>
+<text x="80.0" y="342" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="11.5" font-weight="400" fill="#3f5a74" text-anchor="middle">2016</text>
+<circle cx="164.0" cy="216.0" r="4.4" fill="#fff" stroke="#2f6fb3" stroke-width="2.4"/>
+<text x="164.0" y="342" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="11.5" font-weight="400" fill="#3f5a74" text-anchor="middle">2017</text>
+<circle cx="248.0" cy="210.0" r="4.4" fill="#fff" stroke="#2f6fb3" stroke-width="2.4"/>
+<text x="248.0" y="342" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="11.5" font-weight="400" fill="#3f5a74" text-anchor="middle">2018</text>
+<circle cx="332.0" cy="205.0" r="4.4" fill="#fff" stroke="#2f6fb3" stroke-width="2.4"/>
+<text x="332.0" y="342" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="11.5" font-weight="400" fill="#3f5a74" text-anchor="middle">2019</text>
+<circle cx="416.0" cy="197.0" r="4.4" fill="#fff" stroke="#2f6fb3" stroke-width="2.4"/>
+<text x="416.0" y="342" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="11.5" font-weight="400" fill="#3f5a74" text-anchor="middle">2020</text>
+<circle cx="500.0" cy="186.0" r="4.4" fill="#fff" stroke="#2f6fb3" stroke-width="2.4"/>
+<text x="500.0" y="342" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="11.5" font-weight="400" fill="#3f5a74" text-anchor="middle">2021</text>
+<circle cx="584.0" cy="173.0" r="4.4" fill="#fff" stroke="#2f6fb3" stroke-width="2.4"/>
+<text x="584.0" y="342" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="11.5" font-weight="400" fill="#3f5a74" text-anchor="middle">2022</text>
+<circle cx="668.0" cy="165.0" r="4.4" fill="#fff" stroke="#2f6fb3" stroke-width="2.4"/>
+<text x="668.0" y="342" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="11.5" font-weight="400" fill="#3f5a74" text-anchor="middle">2023</text>
+<circle cx="752.0" cy="152.0" r="4.4" fill="#fff" stroke="#2f6fb3" stroke-width="2.4"/>
+<text x="752.0" y="342" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="11.5" font-weight="400" fill="#3f5a74" text-anchor="middle">2024</text>
+<circle cx="836.0" cy="142.0" r="4.4" fill="#fff" stroke="#2f6fb3" stroke-width="2.4"/>
+<text x="836.0" y="342" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="11.5" font-weight="400" fill="#3f5a74" text-anchor="middle">2025</text>
+<circle cx="920.0" cy="134.0" r="4.4" fill="#fff" stroke="#2f6fb3" stroke-width="2.4"/>
+<text x="920.0" y="342" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="11.5" font-weight="400" fill="#3f5a74" text-anchor="middle">2026</text>
+<line x1="80.0" y1="212.0" x2="80.0" y2="204.0" stroke="#c9a45a" stroke-width="1.4" stroke-dasharray="3 3"/>
+<rect x="34.0" y="182.0" width="92" height="20" rx="10" fill="#fffbe9" stroke="#e2cf94"/>
+<text x="80.0" y="196.0" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="11" font-weight="400" fill="#6b5a1e" text-anchor="middle">房地合一上路</text>
+<line x1="416.0" y1="189.0" x2="416.0" y2="181.0" stroke="#c9a45a" stroke-width="1.4" stroke-dasharray="3 3"/>
+<rect x="370.0" y="159.0" width="92" height="20" rx="10" fill="#fffbe9" stroke="#e2cf94"/>
+<text x="416.0" y="173.0" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="11" font-weight="400" fill="#6b5a1e" text-anchor="middle">資金潮起漲</text>
+<line x1="500.0" y1="178.0" x2="500.0" y2="150.0" stroke="#c9a45a" stroke-width="1.4" stroke-dasharray="3 3"/>
+<rect x="454.0" y="128.0" width="92" height="20" rx="10" fill="#fffbe9" stroke="#e2cf94"/>
+<text x="500.0" y="142.0" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="11" font-weight="400" fill="#6b5a1e" text-anchor="middle">打炒房第一波</text>
+<line x1="668.0" y1="157.0" x2="668.0" y2="149.0" stroke="#c9a45a" stroke-width="1.4" stroke-dasharray="3 3"/>
+<rect x="622.0" y="127.0" width="92" height="20" rx="10" fill="#fffbe9" stroke="#e2cf94"/>
+<text x="668.0" y="141.0" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="11" font-weight="400" fill="#6b5a1e" text-anchor="middle">平均地權修法</text>
+<line x1="752.0" y1="144.0" x2="752.0" y2="116.0" stroke="#c9a45a" stroke-width="1.4" stroke-dasharray="3 3"/>
+<rect x="706.0" y="94.0" width="92" height="20" rx="10" fill="#fffbe9" stroke="#e2cf94"/>
+<text x="752.0" y="108.0" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="11" font-weight="400" fill="#6b5a1e" text-anchor="middle">新青安推升</text>
+<line x1="920.0" y1="126.0" x2="920.0" y2="118.0" stroke="#c9a45a" stroke-width="1.4" stroke-dasharray="3 3"/>
+<rect x="874.0" y="96.0" width="92" height="20" rx="10" fill="#fffbe9" stroke="#e2cf94"/>
+<text x="920.0" y="110.0" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="11" font-weight="400" fill="#6b5a1e" text-anchor="middle">危老時程歸零</text>
+<text x="40" y="372" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="12.5" font-weight="400" fill="#43596f" text-anchor="start">結論：2016–2020 是緩漲、2020–2023 是資金行情、2023 之後靠政策與成本撐住；2026 起回到「個案表現」的市場。</text>
+</svg>

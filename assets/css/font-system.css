@@ -1,0 +1,89 @@
+/* =========================================================
+   九回 9Return · 全站統一字體系統（2026-12-23）
+   目的：收斂全站字體堆疊，正文 Noto Sans TC、標題 Noto Serif TC
+   載入順序：置於各頁最後一個 stylesheet，權重高於既有宣告
+   ========================================================= */
+@charset "UTF-8";
+
+:root{
+  --sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei","Heiti TC",
+         "Helvetica Neue",-apple-system,"Segoe UI",system-ui,"Noto Sans CJK TC",sans-serif;
+  /* 2026-12-23 全站統一黑體：--serif 改指向黑體堆疊，所有 var(--serif) 一律渲染黑體 */
+  --serif:"Noto Sans TC","PingFang TC","Microsoft JhengHei","Heiti TC",
+          "Noto Sans CJK TC","Helvetica Neue",-apple-system,"Segoe UI",system-ui,sans-serif;
+  --serif-legacy:"Noto Serif TC","Songti TC",Georgia,serif;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,"Courier New",monospace;
+  --font-sans:var(--sans);
+  --font-serif:var(--serif);
+  --font-mono:var(--mono);
+}
+
+html{
+  font-family:var(--sans);
+  font-size:16px;
+  -webkit-text-size-adjust:100%;
+  -moz-text-size-adjust:100%;
+  text-size-adjust:100%;
+  text-rendering:optimizeLegibility;
+}
+
+body{
+  font-family:var(--sans);
+  font-weight:400;
+  letter-spacing:.01em;
+  font-synthesis-weight:none;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+/* 標題統一黑體 */
+h1,h2,h3,h4,h5,h6{
+  font-family:var(--serif);
+  font-weight:700;
+  letter-spacing:.005em;
+}
+h1,h2{font-weight:800}
+
+/* 內文元素一律跟隨正文字體，避免 legacy 頁寫死 Arial/新細明體 */
+p,li,dd,dt,figcaption,blockquote,cite,label,legend,
+table,th,td,caption,input,select,textarea,button,option,optgroup{
+  font-family:inherit;
+}
+
+/* 等寬：程式碼與數字表格 */
+code,pre,kbd,samp,.mono,.num,[data-mono]{
+  font-family:var(--mono);
+  font-feature-settings:"tnum" 1;
+}
+
+/* 全站最小字級保護（避免 legacy 頁 10px 以下文字） */
+small{font-size:.82em}
+@media(max-width:760px){
+  p,li,td,th,dd,dt{line-height:1.85}
+}
+
+/* 連結不因字體改變而變色（僅繼承既有色彩） */
+a{font-family:inherit}
+
+/* ==========================================================================
+   2026-12-23 麵包屑往下移（legacy 版通用）
+   ========================================================================== */
+.breadcrumb,.crumb,.tl-crumb,.jy-crumb,.jy-crumb-bar,.fdd-crumb{margin-top:.85rem!important}
+.th-crumb{margin-top:1.6rem!important;margin-bottom:1.15rem!important}
+@media(max-width:760px){
+  .breadcrumb,.crumb,.tl-crumb,.th-crumb,.jy-crumb,.jy-crumb-bar,.fdd-crumb{margin-top:.65rem!important}
+}
+
+
+/* ==========================================================================
+   2026-12-23 全站同一黑體：硬性覆蓋殘留寫死的襯線字體
+   ========================================================================== */
+h1,h2,h3,h4,h5,h6,
+[class*="hero"] h1,[class*="hero"] h2,
+.art-title,.art-h1,.art-body h2,.art-body h3,.art-body h4,
+.page-title,.sec-title,.section-title,.card-title,.v10-sec-h,.v10-hero h1,.v10-hero h2{
+  font-family:var(--sans)!important;
+}
+blockquote,cite,q,figcaption,address,time,strong,em,b,i{
+  font-family:inherit!important;
+}

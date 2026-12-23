@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 300" role="img" aria-label="實價登錄判讀五關：剔除特殊交易、拆車位、換實坪、對時間、比同質">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eaf2fb"/><stop offset="1" stop-color="#dbe8f7"/>
+    </linearGradient>
+    <linearGradient id="gb" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3f7fbf"/><stop offset="1" stop-color="#2c5f96"/>
+    </linearGradient>
+  </defs>
+  <rect width="980" height="300" fill="#f2f7fc"/>
+  <text x="40" y="40" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="17" font-weight="800" fill="#16283d">實價登錄判讀五關：漂亮的數字通常死在第 2 關</text>
+  <line x1="40" y1="56" x2="940" y2="56" stroke="#c7d8ea" stroke-width="1.5"/>
+
+  <g font-family="Noto Sans TC, Microsoft JhengHei, sans-serif">
+    <g>
+      <rect x="40" y="80" width="164" height="118" rx="14" fill="#fff" stroke="#c7d8ea"/>
+      <circle cx="62" cy="104" r="13" fill="url(#gb)"/>
+      <text x="62" y="109" font-size="12" font-weight="800" fill="#fff" text-anchor="middle">1</text>
+      <text x="84" y="109" font-size="14" font-weight="800" fill="#16283d">剔除特殊交易</text>
+      <text x="56" y="136" font-size="11.5" fill="#43596f">親友、關係人、法拍、</text>
+      <text x="56" y="156" font-size="11.5" fill="#43596f">急售、含裝潢、毛胚</text>
+      <text x="56" y="180" font-size="11" font-weight="700" fill="#2c5f96">約剔除 15～30% 筆數</text>
+    </g>
+    <g>
+      <rect x="222" y="80" width="164" height="118" rx="14" fill="#fff" stroke="#c7d8ea"/>
+      <circle cx="244" cy="104" r="13" fill="url(#gb)"/>
+      <text x="244" y="109" font-size="12" font-weight="800" fill="#fff" text-anchor="middle">2</text>
+      <text x="266" y="109" font-size="14" font-weight="800" fill="#16283d">拆車位</text>
+      <text x="238" y="136" font-size="11.5" fill="#43596f">總價扣車位價、坪數</text>
+      <text x="238" y="156" font-size="11.5" fill="#43596f">扣車位坪，才是房價</text>
+      <text x="238" y="180" font-size="11" font-weight="700" fill="#2c5f96">未拆可差 8～20%</text>
+    </g>
+    <g>
+      <rect x="404" y="80" width="164" height="118" rx="14" fill="#fff" stroke="#c7d8ea"/>
+      <circle cx="426" cy="104" r="13" fill="url(#gb)"/>
+      <text x="426" y="109" font-size="12" font-weight="800" fill="#fff" text-anchor="middle">3</text>
+      <text x="448" y="109" font-size="14" font-weight="800" fill="#16283d">換成實坪單價</text>
+      <text x="420" y="136" font-size="11.5" fill="#43596f">總價 ÷ 主建物坪數</text>
+      <text x="420" y="156" font-size="11.5" fill="#43596f">公設比不同才可比</text>
+      <text x="420" y="180" font-size="11" font-weight="700" fill="#2c5f96">35% 公設≈貴 5 成</text>
+    </g>
+    <g>
+      <rect x="586" y="80" width="164" height="118" rx="14" fill="#fff" stroke="#c7d8ea"/>
+      <circle cx="608" cy="104" r="13" fill="url(#gb)"/>
+      <text x="608" y="109" font-size="12" font-weight="800" fill="#fff" text-anchor="middle">4</text>
+      <text x="630" y="109" font-size="14" font-weight="800" fill="#16283d">對時間</text>
+      <text x="602" y="136" font-size="11.5" fill="#43596f">申報落後 1～3 個月</text>
+      <text x="602" y="156" font-size="11.5" fill="#43596f">只看近 6～12 個月</text>
+      <text x="602" y="180" font-size="11" font-weight="700" fill="#2c5f96">旺季要往前抓一季</text>
+    </g>
+    <g>
+      <rect x="768" y="80" width="172" height="118" rx="14" fill="url(#g1)" stroke="#8fb4d8"/>
+      <circle cx="790" cy="104" r="13" fill="#c9a45a"/>
+      <text x="790" y="109" font-size="12" font-weight="800" fill="#fff" text-anchor="middle">5</text>
+      <text x="812" y="109" font-size="14" font-weight="800" fill="#16283d">比同質</text>
+      <text x="784" y="136" font-size="11.5" fill="#43596f">同社區、同屋齡、</text>
+      <text x="784" y="156" font-size="11.5" fill="#43596f">同樓層帶、同面向</text>
+      <text x="784" y="180" font-size="11" font-weight="700" fill="#8a6a1f">至少 5 筆才敢下結論</text>
+    </g>
+  </g>
+
+  <g stroke="#9fbdd9" stroke-width="2" fill="none" stroke-linecap="round">
+    <path d="M204 139h14M212 139l-6-5M212 139l-6 5"/>
+    <path d="M386 139h14M394 139l-6-5M394 139l-6 5"/>
+    <path d="M568 139h14M576 139l-6-5M576 139l-6 5"/>
+    <path d="M750 139h14M758 139l-6-5M758 139l-6 5"/>
+  </g>
+
+  <rect x="40" y="222" width="900" height="48" rx="12" fill="#fffbe9" stroke="#e2cf94"/>
+  <text x="60" y="251" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="12.5" fill="#6b5a1e">結論：一筆實價從「看得到」到「能用」要經過四道扣除與一次同質比對；沒做這五關的比價，只是拿兩個不同東西的價格相減。</text>
+</svg>
+

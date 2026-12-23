@@ -1,0 +1,23 @@
+/* card-2d.css · 2026-12-23
+   卡片專用 2D 插畫（純 SVG，不耗額度）
+   用法：<a class="th-card" data-2d="i-tax" data-no="03">
+*/
+.c2d{position:relative;display:flex;align-items:center;justify-content:center;height:132px;margin:-2px 0 .8rem;border-radius:14px;overflow:hidden;
+  background:linear-gradient(150deg,var(--c2d-bg1,#EEF3F7),var(--c2d-bg2,#FBF7EF))}
+.c2d:before,.c2d:after{content:"";position:absolute;border-radius:50%;background:rgba(255,255,255,.55);pointer-events:none}
+.c2d:before{width:74px;height:74px;right:-18px;top:-22px}
+.c2d:after{width:44px;height:44px;left:-14px;bottom:-16px;background:rgba(255,255,255,.42)}
+.c2d svg{position:relative;z-index:1;display:block;width:auto;height:104px;margin:auto}
+.c2d-no{position:absolute;z-index:2;left:0;top:0;padding:.3rem .62rem .32rem;border-radius:0 0 10px 0;
+  background:#1F3448;color:#F5EFE3;font-size:.64rem;font-weight:700;letter-spacing:.12em;text-align:center;
+  font-family:"Noto Sans TC",system-ui,sans-serif;white-space:nowrap}
+[data-theme="dark"] .c2d:before,[data-theme="dark"] .c2d:after{background:rgba(255,255,255,.10)}
+[data-theme="dark"] .c2d{--c2d-bg1:#1B2632;--c2d-bg2:#141C25}
+/* 讓卡片變成「上圖下文」 */
+.th-card,.tl-card,.pd-card{grid-template-columns:1fr!important;align-items:start}
+.th-card .th-tx,.tl-card b,.tl-card span{min-width:0}
+.th-card .th-go{display:none}
+.th-card .th-no{display:none}
+/* 分類大卡也放插畫 */
+.th-cat .c2d{margin:-.4rem -.4rem .6rem;height:104px}\n.th-cat .c2d svg{height:84px}
+@media(max-width:560px){.c2d svg{padding:8px 10px 4px}}

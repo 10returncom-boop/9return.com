@@ -1,0 +1,120 @@
+/* ==========================================================================
+   site-rail.css — 全站左側固定側欄（Sidebar Rail）
+   設計：不改變任何既有版面流，只在寬螢幕把內容整體右移，左側放導覽
+   啟用條件：body.ss-on 且 min-width:1320px
+   建立：2026-12-23
+   ========================================================================== */
+:root{--ss-w:224px}
+
+@media (min-width:1280px){
+  body.ss-on{padding-left:var(--ss-w);overflow-x:hidden}
+  body.ss-on .ss-rail{display:block}
+  /* 內容容器上限跟著讓位，避免 hero 右側溢出 */
+  body.ss-on :is(.wrap,.kh-hero-in,.th-hero-in,.ur-hero-in,.v10-hero-in,.v10-wrap,.bl-sec,.art){
+    max-width:calc(100vw - var(--ss-w) - 2rem);
+  }
+}
+
+.ss-rail{
+  display:none;
+  position:fixed;left:0;top:66px;bottom:0;width:var(--ss-w);
+  z-index:52;
+  padding:1.1rem .9rem 2rem;
+  overflow-y:auto;overscroll-behavior:contain;
+  /* 底色由 site-rail.js 依頁面主色即時套用（全頁底色統一），此處僅為 JS 未執行時的後備 */
+  background:#FBF7EF;
+  border-right:1px solid rgba(21,34,48,.10);
+  scrollbar-width:thin;
+}
+.ss-rail::-webkit-scrollbar{width:6px}
+.ss-rail::-webkit-scrollbar-thumb{background:rgba(21,34,48,.18);border-radius:3px}
+
+.ss-brand{
+  display:flex;align-items:center;gap:.55rem;
+  padding:.2rem .35rem 1rem;border-bottom:1px solid rgba(21,34,48,.10);margin-bottom:.9rem;
+}
+.ss-brand .mk{
+  width:30px;height:30px;flex:none;display:grid;place-items:center;border-radius:3px;
+  border:1px solid #A8792A;color:#A8792A;background:rgba(168,121,42,.10);
+  font-weight:900;font-size:.85rem;
+}
+.ss-brand b{display:block;font-size:.95rem;color:#152230;letter-spacing:.02em}
+.ss-brand span{display:block;font-size:.68rem;color:#8A99A6;letter-spacing:.06em}
+
+.ss-grp{margin-bottom:1.1rem}
+.ss-grp h6{
+  margin:0 0 .45rem;padding:0 .4rem;
+  font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:#98A4AF;font-weight:800;
+}
+.ss-grp a{
+  display:flex;align-items:center;gap:.4rem;
+  padding:.4rem .5rem;border-radius:8px;
+  color:#2C3A46;text-decoration:none;font-size:.85rem;font-weight:700;line-height:1.35;
+}
+.ss-grp a:hover{background:#F1EBE0;color:#8A5F14}
+.ss-grp a.is-on{background:#152230;color:#F5EFE3}
+.ss-grp a.is-on i{color:#F3C877}
+.ss-grp a i{font-style:normal;font-size:.7rem;color:#9AA7B3;margin-left:auto}
+.ss-grp a small{display:block;font-size:.7rem;color:#8A99A6;font-weight:600;margin-top:.1rem}
+.ss-grp a b{display:block;font-size:.85rem}
+
+.ss-author{
+  margin-top:.4rem;padding:.75rem .6rem;border-radius:12px;
+  background:rgba(255,255,255,.62);color:#41525F;border:1px solid rgba(21,34,48,.10);
+  display:flex;gap:.55rem;align-items:center;
+}
+.ss-author .av{
+  width:32px;height:32px;flex:none;border-radius:50%;display:grid;place-items:center;
+  background:linear-gradient(160deg,#F3C877,#A8792A);color:#22160A;font-weight:900;font-size:.9rem;
+}
+.ss-author b{display:block;font-size:.8rem;color:#152230}
+.ss-author p{margin:.12rem 0 0;font-size:.68rem;line-height:1.5;color:#6B7B88}
+
+.ss-toggle{
+  display:none;position:fixed;left:10px;bottom:18px;z-index:60;
+  width:44px;height:44px;border-radius:50%;border:1px solid rgba(21,34,48,.16);
+  background:#152230;color:#F3C877;font-size:1.1rem;font-weight:900;
+  box-shadow:0 12px 24px -12px rgba(21,34,48,.7);
+}
+@media (max-width:1279px){
+  body.ss-on .ss-toggle{display:grid;place-items:center}
+  body.ss-on.ss-open{padding-left:0}
+  body.ss-on.ss-open .ss-rail{
+    display:block;width:min(84vw,300px);top:56px;z-index:70;
+    box-shadow:0 24px 48px -24px rgba(21,34,48,.6);
+  }
+}
+
+
+/* ===== header 全寬固定在最上、sidebar 退到 header 之下 ===== */
+@media (min-width:1280px){
+  body.ss-on .v10-header{
+    margin-left:calc(-1 * var(--ss-w));
+    width:calc(100% + var(--ss-w));
+  }
+  body.ss-on .ss-rail{ top:66px; }
+}
+@media (max-width:1279px){
+  body.ss-on.ss-open .ss-rail{ top:94px; }
+  body.ss-on .ss-toggle{ bottom:18px; }
+}
+/* header 永遠壓在 sidebar 之上 */
+.v10-header{ z-index:90; }
+.ss-rail{ z-index:52; }
+
+/* header 右側動作區確實靠右（覆蓋舊的 margin-left:.2rem） */
+.v10-hact{margin-left:auto!important}
+@media(max-width:760px){ .v10-hact{margin-left:auto!important} }
+
+/* 品牌標記改用九回回字 logo（20261223） */
+.v10-mark{
+  width:34px;height:34px;border:0!important;border-radius:0!important;box-shadow:none!important;
+  background:url("../brand/logo-9return.svg") center/contain no-repeat!important;
+  color:transparent!important;font-size:0!important;line-height:0!important;letter-spacing:0!important;
+}
+.ss-brand .mk{
+  width:34px;height:34px;border:0!important;border-radius:0!important;
+  background:url("../brand/logo-9return.svg") center/contain no-repeat!important;
+  color:transparent!important;font-size:0!important;line-height:0!important;
+}
+.v10-fbrand b{background:none}

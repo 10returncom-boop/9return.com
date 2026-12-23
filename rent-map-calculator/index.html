@@ -1,26 +1,28 @@
 <!DOCTYPE html>
-<html lang="zh-Hant">
+<html lang="zh-Hant-TW" data-theme="light">
 <head>
-    <meta property="og:type" content="website"/>
-    <meta property="og:url" content="https://9return.com/rent-map-calculator/"/>
-    <meta property="og:locale" content="zh_TW"/>
-    <meta property="og:site_name" content="9return.com"/>
-    <meta property="og:image" content="https://9return.com/assets/hero-portal.webp"/>
-    <meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/>
-    <link rel="icon" type="image/x-icon" href="https://9return.com/assets/favicon.svg"/>
-    <meta name="theme-color" content="#14120e"/>
-  <meta name="description" content="全臺租金行情地圖與試算平臺 | 智能系統平台">
-<link rel="canonical" href="index.html">
-<meta name="robots" content="index,follow">
-<meta property="og:title" content="全臺租金行情地圖與試算平臺 | 智能系統平台">
-<meta property="og:description" content="全臺租金行情地圖與試算平臺 | 智能系統平台">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>【小九試算】全臺租金行情地圖與投報試算</title>
+<meta name="description" content="用行政區與生活圈看全臺租金行情：每坪月租金、租金投報率與空置風險，選一個區就出可比較的數字，附試算工具與判讀範例。">
+<link rel="canonical" href="https://9return.com/rent-map-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="九回 9Return">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="【小九試算】全臺租金行情地圖與投報試算">
+<meta property="og:description" content="用行政區與生活圈看全臺租金行情：每坪月租金、租金投報率與空置風險，選一個區就出可比較的數字，附試算工具與判讀範例。">
+<meta property="og:url" content="https://9return.com/rent-map-calculator/">
+<meta property="og:image" content="https://9return.com/assets/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="全臺租金行情地圖與試算平臺 | 智能系統平台">
-<meta name="twitter:description" content="全臺租金行情地圖與試算平臺 | 智能系統平台">
+<meta name="twitter:title" content="【小九試算】全臺租金行情地圖與投報試算">
+<meta name="twitter:description" content="用行政區與生活圈看全臺租金行情：每坪月租金、租金投報率與空置風險，選一個區就出可比較的數字，附試算工具與判讀範例。">
+<meta name="twitter:image" content="https://9return.com/assets/og-image.png">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/favicon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;800&family=Noto+Serif+TC:wght@600;700;900&display=swap" rel="stylesheet">
 
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>全臺租金行情地圖與試算平臺 | 智能系統平台</title>
 <style>
 :root{
   --primary:#3b82f6;--secondary:#a855f7;
@@ -67,6 +69,16 @@ a{color:var(--primary);text-decoration:none}
 .interactive-result{background:var(--bg);border-radius:10px;padding:16px;font-size:14px;min-height:60px}
 /* Content Sections */
 .content-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+/* 20261223 工具展示區：預設面板跨滿整行、圖表加高 */
+@media(min-width:901px){
+  #toolsDemoGrid>#tp2{grid-column:1/-1}
+  #toolsDemoGrid>#tp2 #rentChart{display:block;height:auto;padding:0;border:0}
+  #toolsDemoGrid>#tp2 #rentChart>.chart{width:100%;height:240px;gap:22px}
+  #toolsDemoGrid>#tp2 #rentChart>.chart .bar span{font-size:12px;top:-20px}
+  #toolsDemoGrid>#tp2 #rentChart>.chart-labels{width:100%;gap:22px}
+  #toolsDemoGrid>#tp2 #rentChart>.chart-labels div{font-size:12.5px}
+}
+
 .content-card{background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:18px}
 .content-card h4{font-size:15px;font-weight:700;margin-bottom:10px;color:var(--primary);display:flex;align-items:center;gap:6px}
 .content-card ul{list-style:none;padding:0}
@@ -135,61 +147,241 @@ input,textarea,select{-webkit-user-select:text;-moz-user-select:text;-ms-user-se
 .fdd-nav a{display:block;padding:7px 10px;border-radius:8px;color:var(--fdd-ink);text-decoration:none;font-size:13px;background:#1b2823;border:1px solid var(--fdd-line)}
 .fdd-nav a:hover{background:var(--fdd-accent);color:#211d18}
 </style>
+<style>
+  .tool-panel{display:none}
+  .tool-panel.open{display:block}
+  .chart{display:flex;align-items:flex-end;gap:8px;height:150px;padding:10px 4px;border-bottom:2px solid var(--border)}
+  .chart .bar{flex:1;background:linear-gradient(180deg,var(--primary),var(--secondary));border-radius:6px 6px 0 0;min-width:14px;position:relative}
+  .chart .bar span{position:absolute;top:-18px;left:50%;transform:translateX(-50%);font-size:10px;color:var(--dark);font-weight:700;white-space:nowrap}
+  .chart-labels{display:flex;gap:8px;margin-top:4px}
+  .chart-labels div{flex:1;text-align:center;font-size:10px;color:var(--muted)}
+  .risk-row{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:13px;margin:6px 0}
+  .risk-row input{flex:1;max-width:220px}
+  </style>
+<style>
+.floating-nav{position:fixed;left:16px;bottom:16px;z-index:9999;font-family:"Noto Sans TC","Microsoft JhengHei",sans-serif}
+.floating-nav .fn-toggle{width:56px;height:56px;border-radius:50%;border:1px solid #e2e2e6;cursor:pointer;background:linear-gradient(135deg,#fff,#ececef);color:#2f3e2e;box-shadow:0 6px 18px rgba(0,0,0,.18);display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:700;transition:transform .2s}
+.floating-nav .fn-toggle:hover{transform:translateY(-2px)}
+.floating-nav .fn-panel{position:absolute;left:0;bottom:68px;width:252px;background:#fff;border:1px solid #e2e2e6;border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.16);padding:10px 6px;display:none;max-height:min(72vh,500px);overflow:auto}
+.floating-nav.open .fn-panel{display:block}
+.floating-nav .fn-title{font-size:11px;color:#8a8a92;font-weight:700;padding:4px 14px 6px;letter-spacing:.5px}
+.floating-nav a{display:flex;align-items:center;gap:8px;padding:9px 14px;border-radius:8px;color:#333;text-decoration:none;font-size:14px}
+.floating-nav a:hover{background:#f0f0f2}
+.floating-nav .fn-sep{height:1px;background:#e8e8ec;margin:6px 10px}
+.floating-nav a.fn-back{color:#7c6a3a;font-weight:600}
+@media(max-width:480px){.floating-nav .fn-panel{width:210px}}
+</style>
+<style>
+.fab9r{position:fixed;right:14px;top:55%;z-index:2147483000;isolation:isolate;font-family:"Noto Sans TC","Microsoft JhengHei","PingFang TC",sans-serif}
+.fab9r *{box-sizing:border-box}
+.fab9r-btn{width:38px;height:38px;border:0;border-radius:50%;cursor:pointer;background:linear-gradient(145deg,#3d5c44,#2f4a35);color:#f4efe2;font-family:"Noto Serif TC","Microsoft JhengHei",serif;font-weight:900;font-size:17px;display:flex;align-items:center;justify-content:center;box-shadow:0 3px 10px rgba(47,74,53,.5),inset 0 1px 0 rgba(255,255,255,.25);transition:transform .18s;outline:none}
+.fab9r-btn:hover{transform:translateY(-2px)}
+.fab9r-btn:active{transform:translateY(0)}
+.fab9r-tip{position:absolute;right:0;bottom:calc(100% + 6px);background:#243028;color:#f4efe2;font-size:11px;line-height:1;padding:5px 8px;border-radius:6px;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .18s;box-shadow:0 2px 8px rgba(0,0,0,.3)}
+.fab9r-btn:hover + .fab9r-tip,.fab9r-btn:focus-visible + .fab9r-tip{opacity:1}
+.fab9r.open .fab9r-tip{opacity:0}
+.fab9r-menu{position:absolute;right:0;bottom:calc(100% + 10px);width:174px;max-width:calc(100vw - 28px);background:#243028;border:1px solid rgba(217,201,166,.35);border-radius:12px;padding:8px 6px;box-shadow:0 10px 28px rgba(0,0,0,.35);opacity:0;transform:translateY(6px);pointer-events:none;transition:opacity .18s,transform .18s}
+.fab9r.open .fab9r-menu{opacity:1;transform:translateY(0);pointer-events:auto}
+@media (max-width:640px){.fab9r-menu{width:166px}}
+.fab9r-brand{font-family:"Noto Serif TC","Microsoft JhengHei",serif;font-weight:700;font-size:12px;letter-spacing:.06em;color:#d9c9a6;padding:4px 10px 7px;border-bottom:1px solid rgba(217,201,166,.25);white-space:nowrap}
+.fab9r-label{font-size:10px;letter-spacing:.22em;color:#d9c9a6;font-weight:700;padding:8px 10px 4px;white-space:nowrap}
+.fab9r-menu a{display:flex;align-items:center;gap:8px;color:#f4efe2;text-decoration:none;font-size:12px;line-height:1.5;padding:5px 10px;border-radius:7px;white-space:nowrap;transition:background .15s,color .15s}
+.fab9r-menu a:hover{background:#3d5c44;color:#fff}
+.fab9r-home{font-weight:600}
+.fab9r-line{font-weight:600;color:#c8f7dc!important}
+.fab9r-line:hover{background:rgba(6,199,85,.18)!important;color:#eafff2!important}
+.fab9r-dot{width:7px;height:7px;border-radius:50%;background:#06c755;display:inline-block;flex:none}
+</style><link rel="stylesheet" href="../assets/css/v10.css">
 
-<script type="application/ld+json">
-{
- "@context": "https://schema.org",
- "@type": "Organization",
- "name": "全臺租金行情地圖與試算平臺 | 智能系統平台",
- "url": "index.html"
-}
-</script>
-<script type="application/ld+json">
-{
- "@context": "https://schema.org",
- "@type": "BreadcrumbList",
- "itemListElement": [
-  {
-   "@type": "ListItem",
-   "position": 1,
-   "name": "首頁",
-   "item": "index.html"
-  },
-  {
-   "@type": "ListItem",
-   "position": 2,
-   "name": "全臺租金行情地圖與試算平臺 | 智能系統平台",
-   "item": "index.html"
-  }
- ]
-}
-</script>
-</head>
-<body>
+<script>/* 9r-local-preview */(function(){if(location.protocol!=="file:")return;var P="../";function f(){var as=document.querySelectorAll('a[href^="/"]');for(var i=0;i<as.length;i++){var h=as[i].getAttribute("href");if(h.slice(0,2)==="//")continue;var p=h.slice(1);if(p===""||p.slice(-1)==="/")p+="index.html";as[i].setAttribute("href",P+p);}}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",f);else f();})();</script>
+<link rel="stylesheet" href="../assets/css/topic-tabs.css">
+<link rel="stylesheet" href="../assets/css/site-rail.css">
 
-<!-- Header -->
-<header class="site-header">
-  <div class="header-inner">
-    <div class="site-logo"><span class="icon">🏠</span>全臺租金行情地圖與試算平臺</div>
-    <nav class="site-nav">
-      <a href="index.html#tools">🔧 10大工具</a>
-      <a href="index.html#interactive">⚡ 互動體驗</a>
-      <a href="index.html#content">📚 專業內容</a>
-      <a href="index.html#business">💼 商機分析</a>
-      <a href="index.html#articles">📰 內頁文章</a>
-    </nav>
+<style>
+/* ===== 租金地圖 hero 重新設計 ===== */
+.rm-hero{background:radial-gradient(120% 120% at 12% 0%,#1D3346 0%,#152230 55%,#101A24 100%);color:#F1EADF;padding:clamp(2.6rem,6vw,4.6rem) clamp(1rem,4vw,2rem);border-bottom:1px solid rgba(199,155,69,.22)}
+.rm-hero-in{max-width:1120px;margin:0 auto;display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.rm-hero .rm-kicker{display:inline-flex;align-items:center;gap:.55rem;font-size:.74rem;letter-spacing:.18em;color:#D9AE58!important;margin:0 0 1rem}
+.rm-kicker::before{content:"";width:26px;height:1px;background:#C79B45}
+.rm-hero h1{font-family:"Noto Serif TC",Georgia,serif;font-size:clamp(1.75rem,3.6vw,2.85rem);line-height:1.25;margin:0 0 1rem;letter-spacing:.01em;color:#FBF5EA}
+.rm-hero h1 span{display:block;color:#E3B24E}
+.rm-hero .rm-lede{font-size:.95rem;line-height:1.95;color:rgba(243,237,227,.85)!important;margin:0 0 1.3rem;max-width:52ch}
+.rm-chips{display:grid;grid-template-columns:repeat(4,1fr);gap:.6rem;list-style:none;margin:0 0 1.5rem;padding:0}
+.rm-hero .rm-chips li{background:rgba(255,255,255,.05);border:1px solid rgba(199,155,69,.22);border-radius:8px;padding:.6rem .5rem;text-align:center;font-size:.72rem;line-height:1.5;color:rgba(243,237,227,.75)!important}
+.rm-chips b{display:block;font-family:"Noto Serif TC",serif;font-size:1.35rem;color:#E3B24E;margin-bottom:.1rem}
+.rm-btns{display:flex;flex-wrap:wrap;gap:.7rem}
+.rm-btn,.rm-btn2{display:inline-flex;align-items:center;justify-content:center;padding:.72rem 1.5rem;border-radius:999px;font-size:.9rem;font-weight:700;text-decoration:none;transition:transform .2s,background .2s}
+.rm-btn{background:#E3B24E;color:#1A1613}
+.rm-btn:hover{background:#F0C66B;transform:translateY(-2px)}
+.rm-btn2{border:1px solid rgba(241,234,223,.35);color:#F1EADF}
+.rm-btn2:hover{border-color:#E3B24E;color:#E3B24E}
+.rm-fig{margin:0}
+.rm-fig svg{width:100%;height:auto;display:block;filter:drop-shadow(0 18px 40px rgba(0,0,0,.35))}
+@media(max-width:900px){.rm-hero-in{grid-template-columns:1fr}.rm-fig{max-width:460px;margin:0 auto}.rm-chips{grid-template-columns:repeat(2,1fr)}}
+</style>
+<style>
+/* ===== 20261223 美化：統一全站米白 × 深藍金編輯風 ===== */
+:root{
+  --primary:#A8792A; --secondary:#C79B45;
+  --bg:#F7F2E7; --dark:#1A1613;
+  --panel:#FFFCF6; --text:#2B2519; --muted:#7C7264; --border:#E6DCC8;
+}
+body{background:var(--bg);color:var(--text);font-family:"Noto Sans TC","Microsoft JhengHei","PingFang TC",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#8A6318}
+.container{max-width:1180px;padding:2.6rem 1.4rem 3.4rem}
+.section{margin-bottom:2.8rem}
+/* 區塊標題：襯線 + 金線 */
+.section-title{font-family:"Noto Serif TC","Microsoft JhengHei",serif;font-size:1.36rem;font-weight:800;letter-spacing:.02em;color:var(--dark);gap:.72rem;padding-bottom:.7rem;border-bottom:1px solid var(--border);margin-bottom:1.5rem}
+.section-title::before{width:4px;height:23px;border-radius:2px;background:linear-gradient(180deg,#E3B24E,#A8792A)}
+/* 工具卡：米白紙感 + 金線徽章 + 圓形圖示 */
+.tools-grid{gap:14px}
+.tool-card{background:linear-gradient(180deg,#FFFDF9,#FBF6EC);border:1px solid var(--border);border-radius:4px;padding:1.3rem 1.15rem 1.2rem;box-shadow:0 1px 2px rgba(58,44,20,.03);transition:transform .25s,box-shadow .25s,border-color .25s}
+.tool-card::after{content:"";position:absolute;left:0;top:0;width:100%;height:2px;background:linear-gradient(90deg,#E3B24E,rgba(227,178,78,0) 68%);opacity:0;transition:opacity .25s}
+.tool-card:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(58,44,20,.10);border-color:#DCC493}
+.tool-card:hover::after{opacity:1}
+.tool-card .tool-icon{font-size:23px;width:46px;height:46px;display:flex;align-items:center;justify-content:center;border-radius:50%;background:radial-gradient(circle at 32% 26%,#FCF1DA,#F2E3C3);border:1px solid #E8D9B8;margin-bottom:.9rem;box-shadow:inset 0 1px 0 #fff}
+.tool-card h3{font-family:"Noto Serif TC",serif;font-size:1rem;font-weight:800;color:var(--dark);line-height:1.45;letter-spacing:.01em}
+.tool-card p{font-size:.83rem;color:var(--muted);line-height:1.8;margin-top:.45rem}
+.tool-card .tool-tag{background:transparent;border:1px solid #DCC493;color:#9C7128;font-family:"Noto Serif TC",serif;letter-spacing:.08em;border-radius:2px;padding:1px 7px;font-size:.66rem;font-weight:700}
+/* 內文 / 內容卡 */
+.content-card{background:#FFFDF9;border:1px solid var(--border);border-radius:4px;padding:1.25rem 1.15rem;transition:border-color .2s,box-shadow .2s}
+.content-card:hover{border-color:#DCC493;box-shadow:0 10px 22px rgba(58,44,20,.07)}
+.content-card h4{color:#8A6318;font-family:"Noto Serif TC",serif;font-size:.96rem;letter-spacing:.01em}
+.content-card li::before{color:#C79B45}
+.content-card a{font-weight:700;color:#8A6318!important}
+.content-card a:hover{color:#C79B45!important}
+/* 互動盒：頂金線 + 紙感 */
+.interactive-box{background:linear-gradient(180deg,#FFFDF9,#FAF4E8);border:1px solid #DCC493;border-top:3px solid #C79B45;border-radius:4px;box-shadow:0 10px 26px rgba(58,44,20,.07)}
+.interactive-box h3{font-family:"Noto Serif TC",serif;color:var(--dark);font-size:1.06rem}
+.interactive-input input,.interactive-input select{border:1px solid var(--border);border-radius:3px;background:#fff;font-size:.86rem;color:var(--text);transition:border-color .2s,box-shadow .2s}
+.interactive-input input:focus,.interactive-input select:focus{outline:none;border-color:#C79B45;box-shadow:0 0 0 3px rgba(199,155,69,.16)}
+.interactive-input button{border-radius:3px;background:linear-gradient(180deg,#2C4152,#1D3346);letter-spacing:.04em;font-size:.88rem;box-shadow:0 4px 12px rgba(29,51,70,.22)}
+.interactive-input button:hover{transform:translateY(-1px);background:linear-gradient(180deg,#35515F,#22405A)}
+.interactive-result{background:#F8F3E7;border:1px dashed #DFD2B6;border-radius:3px;color:#3A3226;line-height:1.85}
+/* 圖表改金色系 */
+.chart{border-bottom:2px solid #E6DCC8;padding-top:26px}
+.chart .bar{background:linear-gradient(180deg,#E9BE62,#A8792A);box-shadow:inset 0 1px 0 rgba(255,255,255,.5)}
+.chart .bar span{color:#6B4E1B;font-weight:800}
+.chart-labels div{color:#7C7264;letter-spacing:.02em}
+/* 浮動按鈕統一深藍 */
+.fdd-fab{background:linear-gradient(140deg,#2C4152,#1D3346);box-shadow:0 6px 18px rgba(29,51,70,.35)}
+/* 頁尾 */
+.site-footer{background:#17140F;color:#B3A692;border-top:2px solid #C79B45}
+.site-footer a{color:#D9C08A}
+/* 卡片等高、閱讀全文貼底 */
+.content-card{display:flex;flex-direction:column}
+.content-card>a{margin-top:auto;padding-top:.7rem}
+.content-card>p{margin-bottom:.4rem}
+/* 內文文章卡：hover 左金線 */
+#articles .content-card{position:relative;overflow:hidden}
+#articles .content-card::before{content:"";position:absolute;left:0;top:0;width:3px;height:100%;background:linear-gradient(180deg,#E3B24E,#A8792A);transform:scaleY(0);transform-origin:top;transition:transform .28s}
+#articles .content-card:hover::before{transform:scaleY(1)}
+/* 工具展示卡：淡金展示底 */
+#toolsDemoGrid>.tool-panel{background:linear-gradient(180deg,#FFFDF9,#FAF3E4);border-color:#E0CFA8;box-shadow:0 6px 18px rgba(58,44,20,.06)}
+#toolsDemoGrid>.tool-panel h4{color:#7A5716}
+/* 小字說明 */
+.interactive-result{font-size:.88rem}
+#interactive p{max-width:78ch}
+/* 小螢幕微調 */
+@media(max-width:768px){
+  .container{padding:1.8rem 1rem 2.6rem}
+  .section-title{font-size:1.14rem}
+  .tool-card{padding:1.05rem 1rem}
+  .tool-card .tool-icon{width:40px;height:40px;font-size:20px}
+}
+</style>
+<script src="../assets/js/nav-dropdown.js?v=20261223h" defer></script>
+<link rel="stylesheet" href="../assets/css/font-system.css"></head>
+<body data-root="../" class="v10-retrofit">
+<header class="v10-header">
+  <div class="v10-header-in">
+    <a class="v10-brand" href="../index.html" aria-label="九回 9Return 首頁">
+      <span class="v10-mark">九</span>
+      <span class="v10-brand-tx"><b>九回</b><span>9Return</span></span>
+    </a>
+    <nav class="v10-nav" aria-label="主要導覽"><a href="../transaction-price-database/index.html" title="小九說市｜區段行情與實價資料庫" data-col="c1">小九說市</a><a href="../land-development-handbook/index.html" title="小九田地｜土地開發全流程" data-col="c1">小九田地</a><a href="../tools/index.html" title="小九工具｜50 種線上試算" class="is-active" data-col="c4">小九工具</a><a href="../knowledge/index.html" title="九回說識｜知識庫與名詞庫" data-col="c3">九回說識</a><a href="../blog/index.html" title="九回BLOG｜每月三篇觀察與算式" data-col="c3">九回BLOG</a></nav>
+    <div class="v10-hact">
+      <a class="v10-cta" href="../contact.html">預約評估</a>
+      <button class="v10-iconbtn" id="v10MegaBtn" aria-label="開啟全站選單" aria-expanded="false" aria-controls="v10Mega"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M3.5 6.5h17M3.5 12h17M3.5 17.5h17"/></svg></button>
+    </div>
+  </div>
+  <div class="v10-mega" id="v10Mega">
+    <div class="v10-mega-in">
+      <div class="v10-mega-grid"><div class="v10-mega-col" data-col="c1"><a class="v10-mega-h" href="../transaction-price-database/index.html" data-col="c1"><span>不動產開發</span><i aria-hidden="true">→</i></a><a href="../transaction-price-database/index.html"><b>區段行情資料庫</b><small>以區段為單位比價</small></a><a href="../sale/index.html"><b>買賣八步與費用</b><small>從開價到交屋、稅費與貸款</small></a><a href="../land-development-handbook/index.html"><b>土地開發全流程</b><small>從尋地到使照十個階段</small></a><a href="../urban-renewal/index.html"><b>都市更新與危老重建</b><small>容積獎勵、同意比率與流程</small></a><a href="../urban-renewal-roi-calculator/index.html"><b>都更投報率試算</b><small>共同負擔與分回比例</small></a><a href="../leasing/index.html"><b>租賃與包租代管</b><small>租金行情、投報與合約</small></a></div><div class="v10-mega-col" data-col="c2"><a class="v10-mega-h" href="../taichung_landzone/index.html" data-col="c2"><span>重劃區 · 名詞庫</span><i aria-hidden="true">→</i></a><a href="../taichung_landzone/index.html"><b>台中重劃區指南</b><small>22 個重劃區、58 個建案</small></a><a href="../taiwan-land-rezone/index.html"><b>全台重劃區資料庫</b><small>各縣市重劃區與建案索引</small></a><a href="../rent-map-calculator/index.html"><b>租金行情地圖</b><small>全臺租金與投報率</small></a><a href="../taiwan-real-estate-glossary/index.html"><b>不動產名詞庫</b><small>504 詞、16 分類</small></a></div><div class="v10-mega-col" data-col="c3"><a class="v10-mega-h" href="../knowledge/index.html" data-col="c3"><span>九回說識</span><i aria-hidden="true">→</i></a><a href="../architecture-atlas/index.html"><b>世界建築史圖鑑</b><small>30 種風格、100 篇內文</small></a><a href="../jinyong-psychology/index.html"><b>金庸人物房產學</b><small>從個性看不動產喜好</small></a><a href="../land-development-handbook/articles/index.html"><b>土地開發文章</b><small>容積、建蔽與稅務解析</small></a><a href="../urban-renewal/articles/index.html"><b>都更文章</b><small>權利變換與合作模式</small></a><a href="../blog/index.html"><b>九回 BLOG</b><small>每月三篇：數據、制度與算式</small></a></div><div class="v10-mega-col v10-mega-tools" data-col="c4"><a class="v10-mega-h" href="../tools/index.html" data-col="c4"><span>小九工具</span><i aria-hidden="true">→</i></a><a href="../tools/index.html"><b>工具總覽</b><small>50 種試算，分 7 大類</small></a><a href="../tools/loan-monthly-payment/index.html"><b>房貸月付金</b><small>含寬限期與總利息</small></a><a href="../tools/buy-total-cost/index.html"><b>買方總支出</b><small>頭期、稅費、裝修</small></a><a href="../tools/rent-net-yield/index.html"><b>淨租金投報</b><small>扣空置、代管、修繕</small></a><a href="../tools/renewal-cost-share/index.html"><b>都更共同負擔</b><small>地主分回比例</small></a><a href="../tools/dev-buildable/index.html"><b>可建坪數</b><small>容積、公設、戶數</small></a></div><div class="v10-mega-col" data-col="c5"><a class="v10-mega-h" href="../recalc/index.html" data-col="c5"><span>九回服務</span><i aria-hidden="true">→</i></a><a href="../recalc/index.html"><b>小九試算</b><small>進階試算與圖表</small></a><a href="../services.html"><b>服務項目</b><small>都更、開發與整合行銷</small></a><a href="../pricing.html"><b>收費方式</b><small>評估與顧問方案</small></a><a href="../about.html"><b>關於九回</b><small>團隊與方法</small></a></div></div>
+      <div class="v10-mega-foot">
+        <span>九回 9Return · 全台不動產知識整合站</span>
+        <a href="../about.html">關於九回</a><a href="../cases.html">案例</a>
+        <a href="../pricing.html">收費</a><a href="../seo.html">網站方法論</a>
+        <a href="../contact.html">聯絡</a>
+      </div>
+    </div>
   </div>
 </header>
+<div class="tb-bar" data-topic="小九試算"><div class="tb-in"><a class="tb-pill" href="../tools/index.html">小九試算</a><span class="tb-arrow" aria-hidden="true">›</span><span class="tb-cur">租金行情地圖</span><span class="tb-note">全臺租金與投報率</span></div></div>
+
+<nav class="tp-tabs" aria-label="本站分類"><div class="tp-tabs-in"><span class="tp-lbl">本站分類</span><a class="tp-tab is-on" href="#articles">內頁文章</a><a class="tp-tab" href="#tools">10 大工具</a><a class="tp-tab" href="#interactive">互動試算</a><a class="tp-tab" href="#content">專業內容</a><a class="tp-tab" href="#business">商機分析</a></div></nav>
+
+<nav class="v10-crumb" aria-label="麵包屑"><div class="v10-crumb-in"><a href="../index.html">首頁</a><span class="sep" aria-hidden="true">/</span><span aria-current="page">租金地圖</span></div></nav>
+<main id="main">
+<div class="v10-prose wide"><!-- Header -->
+
 
 <!-- Hero -->
-<section class="hero">
-  <h1>全臺租金行情地圖與試算平臺</h1>
-  <p>視覺化租金熱力圖，依區域/房型/樓層顯示平均租金，含租金投報率試算</p>
-  <div class="hero-badges">
-    <span class="hero-badge">🏷️ 不動產</span>
-    <span class="hero-badge">👥 房東、租客、不動產投資人</span>
-    <span class="hero-badge">💰 數據授權+廣告</span>
-    <span class="hero-badge">🔧 10大創新工具</span>
+<section class="rm-hero">
+  <div class="rm-hero-in">
+    <div class="rm-hero-tx">
+      <p class="rm-kicker">小九試算 · 租金行情</p>
+      <h1>全臺租金行情地圖<span>與投報率試算</span></h1>
+      <p class="rm-lede">租賃實價登錄不像買賣那麼直白：同一條街，電梯大樓與公寓可以差 40%，含車位與不含車位再差一成。這頁把每一筆租賃案件拆成「行政區 × 房型 × 樓層」三層，先算出你這個物件的合理租金區間，再往下算毛報酬率、淨報酬率與現金報酬率三種答案。</p>
+      <ul class="rm-chips">
+        <li><b>22</b> 縣市租金區間</li>
+        <li><b>368</b> 鄉鎮市區</li>
+        <li><b>3</b> 種報酬率算法</li>
+        <li><b>10</b> 支互動工具</li>
+      </ul>
+      <div class="rm-btns">
+        <a class="rm-btn" href="#interactive">開始租金試算 →</a>
+        <a class="rm-btn2" href="#tools">看 10 支工具</a>
+      </div>
+    </div>
+    <figure class="rm-fig">
+      <svg viewBox="76 8 448 444" role="img" aria-label="全臺租金熱區示意圖：台北、新北、桃園、台中、台南、高雄的租金水準分布">
+        <defs>
+          <linearGradient id="rmIsl" x1="0" y1="0" x2=".7" y2="1">
+            <stop offset="0" stop-color="#28495F"/><stop offset="1" stop-color="#16232F"/>
+          </linearGradient>
+          <radialGradient id="rmHot" cx="50%" cy="50%" r="50%">
+            <stop offset="0" stop-color="#E3B24E" stop-opacity=".9"/>
+            <stop offset="1" stop-color="#E3B24E" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <path d="M150 35C168 30 192 42 205 62c11 20 7 46 9 70 2 28-8 54-10 80-2 28 4 54-2 80-6 26-14 48-18 70-4 22-12 36-20 40-10 4-18-10-22-30-6-28-14-54-20-80-6-28-4-56 4-82 8-26 0-52-2-78-2-26 2-54 12-74 4-10 9-20 14-23Z"
+              fill="url(#rmIsl)" stroke="#41617C" stroke-width="1.6"/>
+        <ellipse cx="168" cy="80" rx="40" ry="40" fill="url(#rmHot)"/>
+        <ellipse cx="150" cy="150" rx="34" ry="34" fill="url(#rmHot)"/>
+        <ellipse cx="146" cy="262" rx="34" ry="34" fill="url(#rmHot)"/>
+        <ellipse cx="158" cy="350" rx="26" ry="26" fill="url(#rmHot)"/>
+        <g font-family="inherit" font-size="11.5" fill="#EDE3D2">
+          <circle cx="166" cy="72" r="6.5" fill="#EFC469"/><text x="180" y="68">台北 · 1,850 元/坪</text>
+          <circle cx="150" cy="104" r="5" fill="#D8AE5C"/><text x="164" y="108">新北 · 1,050 元/坪</text>
+          <circle cx="140" cy="134" r="4.4" fill="#C79B45"/><text x="152" y="138">桃園 · 780 元/坪</text>
+          <circle cx="148" cy="262" r="6" fill="#D8AE5C"/><text x="162" y="266">台中 · 920 元/坪</text>
+          <circle cx="152" cy="330" r="4.6" fill="#C79B45"/><text x="166" y="334">台南 · 640 元/坪</text>
+          <circle cx="166" cy="368" r="5.4" fill="#D8AE5C"/><text x="180" y="372">高雄 · 720 元/坪</text>
+        </g>
+        <g transform="translate(330,214)">
+          <rect x="0" y="0" width="180" height="104" rx="12" fill="rgba(255,255,255,.055)" stroke="rgba(199,155,69,.4)"/>
+          <text x="16" y="26" font-size="11" fill="#B9AE9A">台中電梯大樓 · 投報率</text>
+          <text x="16" y="62" font-size="30" font-weight="800" fill="#EFC469">3.42%</text>
+          <text x="16" y="84" font-size="10.5" fill="#9A9184">月租 2.6 萬 ÷ 總價 912 萬</text>
+        </g>
+        <g transform="translate(330,342)" font-size="10.5" fill="#8C8375">
+          <circle cx="4" cy="0" r="4" fill="#EFC469"/><text x="16" y="4">高租金區</text>
+          <circle cx="86" cy="0" r="4" fill="#C79B45"/><text x="98" y="4">中租金區</text>
+        </g>
+        <text x="104" y="440" font-size="10" fill="#707A85">示意圖：數字為 2026 年行政區租金觀察區間中位數</text>
+      </svg>
+    </figure>
   </div>
 </section>
 
@@ -203,17 +395,17 @@ input,textarea,select{-webkit-user-select:text;-moz-user-select:text;-ms-user-se
     <div class="content-card">
       <h4>🗺️ 看懂租金行情地圖</h4>
       <p style="font-size:13px;color:var(--text)">地圖上的平均租金怎麼讀？把租金換成每坪單價、分離車位與管理費，再依屋齡樓層加減調整。</p>
-      <a href="articles/rent-area-price-guide.html" style="color:var(--primary);font-weight:700;font-size:13px">閱讀全文 →</a>
+      <a href="../rent-map-calculator/articles/rent-area-price-guide.html" style="color:var(--primary);font-weight:700;font-size:13px">閱讀全文 →</a>
     </div>
     <div class="content-card">
       <h4>🧮 租金投報率試算</h4>
       <p style="font-size:13px;color:var(--text)">別只看毛報價：拆解毛租金報酬率、淨租金報酬率與閒置成本，自己動手算出真實報酬。</p>
-      <a href="articles/rent-yield-calculator.html" style="color:var(--primary);font-weight:700;font-size:13px">閱讀全文 →</a>
+      <a href="../rent-map-calculator/articles/rent-yield-calculator.html" style="color:var(--primary);font-weight:700;font-size:13px">閱讀全文 →</a>
     </div>
     <div class="content-card">
       <h4>🏠 租客比價與租補避雷</h4>
       <p style="font-size:13px;color:var(--text)">用行情地圖判斷有沒有租貴、看屋要確認哪些權狀與合約細節，以及申請租金補貼常見退件原因。</p>
-      <a href="articles/rent-subsidy-tips.html" style="color:var(--primary);font-weight:700;font-size:13px">閱讀全文 →</a>
+      <a href="../rent-map-calculator/articles/rent-subsidy-tips.html" style="color:var(--primary);font-weight:700;font-size:13px">閱讀全文 →</a>
     </div>
   </div>
 </section>
@@ -226,52 +418,52 @@ input,textarea,select{-webkit-user-select:text;-moz-user-select:text;-ms-user-se
       <span class="tool-tag">工具01</span>
       <div class="tool-icon">🔢</div>
       <h3>全臺租金智能試算器</h3>
-      <p>輸入參數即時計算結果，視覺化呈現數據。針對不動產領域最佳化，支援即時互動與數據視覺化。</p>
+      <p>輸入縣市、房型、坪數與月租金，算出每坪單價、該縣市合理行情區間與投報率，直接判斷有沒有租貴。</p>
     </div><div class="tool-card">
       <span class="tool-tag">工具02</span>
       <div class="tool-icon">📊</div>
       <h3>全臺租金數據可視化儀表板</h3>
-      <p>關鍵指標即時監控，圖表互動式呈現。針對不動產領域最佳化，支援即時互動與數據視覺化。</p>
+      <p>六都住宅平均每坪月租金並排長條圖，一眼看出台北與台中、高雄的價差有幾倍。</p>
     </div><div class="tool-card">
       <span class="tool-tag">工具03</span>
       <div class="tool-icon">⚖️</div>
       <h3>全臺租金比價/比較系統</h3>
-      <p>多方案並列比較，智能推薦最優選擇。針對不動產領域最佳化，支援即時互動與數據視覺化。</p>
+      <p>兩個物件各輸入租金與坪數，直接比每坪單價，避開「總價便宜但坪數虛」的陷阱。</p>
     </div><div class="tool-card">
       <span class="tool-tag">工具04</span>
       <div class="tool-icon">📈</div>
       <h3>進度追蹤器</h3>
-      <p>專案/流程進度可視化，里程碑提醒。針對不動產領域最佳化，支援即時互動與數據視覺化。</p>
+      <p>看屋六階段（蒐集→篩選→看屋→議價→簽約→入住）拖拉標記，知道自己現在卡在哪一關。</p>
     </div><div class="tool-card">
       <span class="tool-tag">工具05</span>
       <div class="tool-icon">📄</div>
       <h3>文件產生器</h3>
-      <p>一鍵產生專業文件/報告/合約範本。針對不動產領域最佳化，支援即時互動與數據視覺化。</p>
+      <p>把試算結果一鍵變成可貼給房東或同事的租金評估文字，附每坪單價與合理議價區間。</p>
     </div><div class="tool-card">
       <span class="tool-tag">工具06</span>
       <div class="tool-icon">⚠️</div>
       <h3>風險評估工具</h3>
-      <p>多維度風險分析，評分與建議。針對不動產領域最佳化，支援即時互動與數據視覺化。</p>
+      <p>屋況、契約、鄰里、租金負擔四維度拖拉評分，算出綜合風險等級與最該補的那一項。</p>
     </div><div class="tool-card">
       <span class="tool-tag">工具07</span>
       <div class="tool-icon">📅</div>
       <h3>時間軸/歷史查詢</h3>
-      <p>歷史數據查詢，時間軸視覺化。針對不動產領域最佳化，支援即時互動與數據視覺化。</p>
+      <p>拖拉 2018–2026 年份，看租金指數走勢，判斷現在是相對高點還是回檔。</p>
     </div><div class="tool-card">
       <span class="tool-tag">工具08</span>
       <div class="tool-icon">🔗</div>
       <h3>配對/媒合系統</h3>
-      <p>智能配對演算法，最佳匹配推薦。針對不動產領域最佳化，支援即時互動與數據視覺化。</p>
+      <p>選預算區間與需求房型，回報該條件的行情落點，先確認找不找得到再出門。</p>
     </div><div class="tool-card">
       <span class="tool-tag">工具09</span>
       <div class="tool-icon">⏰</div>
       <h3>提醒/通知排程</h3>
-      <p>自動化提醒排程，多重通知管道。針對不動產領域最佳化，支援即時互動與數據視覺化。</p>
+      <p>設定幾分鐘後提醒繳租或回電，時間到直接跳通知，不會漏掉。</p>
     </div><div class="tool-card">
       <span class="tool-tag">工具10</span>
       <div class="tool-icon">📤</div>
       <h3>匯出/分享工具</h3>
-      <p>一鍵匯出多種格式，社交分享。針對不動產領域最佳化，支援即時互動與數據視覺化。</p>
+      <p>把試算條件匯出 CSV／JSON 或複製本頁連結，傳給家人或同事一起看。</p>
     </div>
   </div>
 </section>
@@ -312,7 +504,7 @@ input,textarea,select{-webkit-user-select:text;-moz-user-select:text;-ms-user-se
 
 <!-- 10 大工具實作展示 -->
 <section class="section" id="toolsDemo">
-  <h2 class="section-title">🧰 工具實作展示（點擊上方工具卡片開啟對應功能）</h2>
+  <h2 class="section-title">🧰 工具實作展示（預設顯示工具 02，點上方任一工具卡可切換）</h2>
   <div class="content-grid" id="toolsDemoGrid">
 
     <div class="content-card tool-panel" id="tp2" data-tp="t2">
@@ -392,17 +584,7 @@ input,textarea,select{-webkit-user-select:text;-moz-user-select:text;-ms-user-se
     </div>
 
   </div>
-  <style>
-  .tool-panel{display:none}
-  .tool-panel.open{display:block}
-  .chart{display:flex;align-items:flex-end;gap:8px;height:150px;padding:10px 4px;border-bottom:2px solid var(--border)}
-  .chart .bar{flex:1;background:linear-gradient(180deg,var(--primary),var(--secondary));border-radius:6px 6px 0 0;min-width:14px;position:relative}
-  .chart .bar span{position:absolute;top:-18px;left:50%;transform:translateX(-50%);font-size:10px;color:var(--dark);font-weight:700;white-space:nowrap}
-  .chart-labels{display:flex;gap:8px;margin-top:4px}
-  .chart-labels div{flex:1;text-align:center;font-size:10px;color:var(--muted)}
-  .risk-row{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:13px;margin:6px 0}
-  .risk-row input{flex:1;max-width:220px}
-  </style>
+  
 </section>
 
 <script>
@@ -559,7 +741,7 @@ renderChart();progRun(0);riskRun();tlRun(2026);
     </div>
     <div class="content-card">
       <h4>🎯 平台定位</h4>
-      <p style="font-size:13px;line-height:1.8;color:var(--text)">全臺租金行情地圖與試算平臺是一個專注於不動產領域的智能系統平台，提供租金熱力圖、區域行情比較等核心功能，目標是為房東、租客、不動產投資人提供高效、專業、可執行的解決方案。</p>
+      <p style="font-size:13px;line-height:1.8;color:var(--text)">全臺租金行情地圖與試算平臺是一個專注於不動產領域的智慧系統，提供租金熱力圖、區域行情比較等核心功能，目標是為房東、租客、不動產投資人提供高效、專業、可執行的解決方案。</p>
     </div>
     <div class="content-card">
       <h4>🔄 自動化更新機制</h4>
@@ -610,15 +792,11 @@ renderChart();progRun(0);riskRun();tlRun(2026);
 </div>
 
 <!-- Footer -->
-<footer class="site-footer">
-  <p style="opacity:.75">© 2026 全臺租金行情地圖與試算平臺 — 全自動化智能系統平台</p>
-  <p style="margin-top:8px">規劃 | 設計 | 開發 | 整合行銷 : 舒安境工作室 /張書欣 Line: 331.today Tel: 0968-222201 <a href="mailto:10return.com@gmail.com">10return.com@gmail.com</a></p>
-  <p style="margin:10px auto 4px;font-size:12px;line-height:1.7;opacity:.75;text-align:center;max-width:920px;padding:0 20px">免責聲明：本站內容僅供參考與資訊交流之用，不構成任何投資、置產、合約或法律建議或要約；租金行情、市地重劃、都市更新、稅務等相關資訊，請以政府主管機關最新公告與專業人士意見為準。使用者依本站資訊所為之任何決定，應自行判斷並自負風險。</p>
-</footer>
+
 
 <script>
 // 防複製保護
-(function(){'use strict';return false});['copy','cut','paste'].forEach(function(evt){document.addEventListener(evt,function(e){e.preventDefault();return false})});document.addEventListener('keydown',function(e){var key=e.key||e.keyCode;var ctrl=e.ctrlKey||e.metaKey;if(key==='F12'||e.keyCode===123){e.preventDefault();return false}if(ctrl&&(key==='u'||key==='U'||e.keyCode===85)){e.preventDefault();return false}if(ctrl&&(key==='s'||key==='S'||e.keyCode===83)){e.preventDefault();return false}})})();
+(function(){'use strict';return false});document.addEventListener('keydown',function(e){var key=e.key||e.keyCode;var ctrl=e.ctrlKey||e.metaKey;if(key==='F12'||e.keyCode===123){e.preventDefault();return false}if(ctrl&&(key==='u'||key==='U'||e.keyCode===85)){e.preventDefault();return false}if(ctrl&&(key==='s'||key==='S'||e.keyCode===83)){e.preventDefault();return false}})})();
 
 // 平滑捲動
 document.querySelectorAll('a[href^="#"]').forEach(a=>{
@@ -881,7 +1059,7 @@ document.querySelectorAll('a[href^="#"]').forEach(a=>{
 <div class="fdd" id="fdd">
   <div class="fdd-panel" id="fddPanel">
     <h4>📍 目前位置</h4>
-    <nav class="fdd-crumb" id="fddCrumb"><a href="index.html#top">首頁</a> <span class="sep">›</span> <b>全臺租金行情地圖與試算平臺</b></nav>
+    
     <h4>⚙ 功能控制台</h4>
     <div class="fdd-grid">
       <button class="fdd-btn" onclick="fddBackTop()">↑ 回到頂部</button>
@@ -911,24 +1089,12 @@ document.querySelectorAll('a[href^="#"]').forEach(a=>{
 </script>
 
 <!-- ===== 浮動站內導覽（全站 6 主題 + 回首頁 + 上一頁）===== -->
-<style>
-.floating-nav{position:fixed;left:16px;bottom:16px;z-index:9999;font-family:"Noto Sans TC","Microsoft JhengHei",sans-serif}
-.floating-nav .fn-toggle{width:56px;height:56px;border-radius:50%;border:1px solid #e2e2e6;cursor:pointer;background:linear-gradient(135deg,#fff,#ececef);color:#2f3e2e;box-shadow:0 6px 18px rgba(0,0,0,.18);display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:700;transition:transform .2s}
-.floating-nav .fn-toggle:hover{transform:translateY(-2px)}
-.floating-nav .fn-panel{position:absolute;left:0;bottom:68px;width:252px;background:#fff;border:1px solid #e2e2e6;border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.16);padding:10px 6px;display:none;max-height:min(72vh,500px);overflow:auto}
-.floating-nav.open .fn-panel{display:block}
-.floating-nav .fn-title{font-size:11px;color:#8a8a92;font-weight:700;padding:4px 14px 6px;letter-spacing:.5px}
-.floating-nav a{display:flex;align-items:center;gap:8px;padding:9px 14px;border-radius:8px;color:#333;text-decoration:none;font-size:14px}
-.floating-nav a:hover{background:#f0f0f2}
-.floating-nav .fn-sep{height:1px;background:#e8e8ec;margin:6px 10px}
-.floating-nav a.fn-back{color:#7c6a3a;font-weight:600}
-@media(max-width:480px){.floating-nav .fn-panel{width:210px}}
-</style>
+
 <div class="floating-nav" id="floatingNav">
   <button class="fn-toggle" id="fnToggle" aria-label="站內導覽">導覽</button>
   <div class="fn-panel" id="fnPanel">
     <div class="fn-title">全站主題</div>
-    <a data-t="recalc/">九回算算網</a>
+    <a data-t="recalc/">小九試算</a>
     <a data-t="architecture-atlas/">世界建築史</a>
     <a data-t="姊妹站_不動產知識百科.html">不動產知識百科</a>
     <a data-t="rent-map-calculator/">租屋地圖</a>
@@ -953,41 +1119,10 @@ document.addEventListener('click',function(e){if(!nav.contains(e.target))nav.cla
 
 <!-- FAB9R: 9return.com 全站浮動導覽（回首頁 / 網站導覽 / Line） -->
 <div id="fab9r" class="fab9r" role="complementary" aria-label="9return.com 網站導覽">
-<style>
-.fab9r{position:fixed;right:14px;top:55%;z-index:2147483000;isolation:isolate;font-family:"Noto Sans TC","Microsoft JhengHei","PingFang TC",sans-serif}
-.fab9r *{box-sizing:border-box}
-.fab9r-btn{width:38px;height:38px;border:0;border-radius:50%;cursor:pointer;background:linear-gradient(145deg,#3d5c44,#2f4a35);color:#f4efe2;font-family:"Noto Serif TC","Microsoft JhengHei",serif;font-weight:900;font-size:17px;display:flex;align-items:center;justify-content:center;box-shadow:0 3px 10px rgba(47,74,53,.5),inset 0 1px 0 rgba(255,255,255,.25);transition:transform .18s;outline:none}
-.fab9r-btn:hover{transform:translateY(-2px)}
-.fab9r-btn:active{transform:translateY(0)}
-.fab9r-tip{position:absolute;right:0;bottom:calc(100% + 6px);background:#243028;color:#f4efe2;font-size:11px;line-height:1;padding:5px 8px;border-radius:6px;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .18s;box-shadow:0 2px 8px rgba(0,0,0,.3)}
-.fab9r-btn:hover + .fab9r-tip,.fab9r-btn:focus-visible + .fab9r-tip{opacity:1}
-.fab9r.open .fab9r-tip{opacity:0}
-.fab9r-menu{position:absolute;right:0;bottom:calc(100% + 10px);width:174px;max-width:calc(100vw - 28px);background:#243028;border:1px solid rgba(217,201,166,.35);border-radius:12px;padding:8px 6px;box-shadow:0 10px 28px rgba(0,0,0,.35);opacity:0;transform:translateY(6px);pointer-events:none;transition:opacity .18s,transform .18s}
-.fab9r.open .fab9r-menu{opacity:1;transform:translateY(0);pointer-events:auto}
-@media (max-width:640px){.fab9r-menu{width:166px}}
-.fab9r-brand{font-family:"Noto Serif TC","Microsoft JhengHei",serif;font-weight:700;font-size:12px;letter-spacing:.06em;color:#d9c9a6;padding:4px 10px 7px;border-bottom:1px solid rgba(217,201,166,.25);white-space:nowrap}
-.fab9r-label{font-size:10px;letter-spacing:.22em;color:#d9c9a6;font-weight:700;padding:8px 10px 4px;white-space:nowrap}
-.fab9r-menu a{display:flex;align-items:center;gap:8px;color:#f4efe2;text-decoration:none;font-size:12px;line-height:1.5;padding:5px 10px;border-radius:7px;white-space:nowrap;transition:background .15s,color .15s}
-.fab9r-menu a:hover{background:#3d5c44;color:#fff}
-.fab9r-home{font-weight:600}
-.fab9r-line{font-weight:600;color:#c8f7dc!important}
-.fab9r-line:hover{background:rgba(6,199,85,.18)!important;color:#eafff2!important}
-.fab9r-dot{width:7px;height:7px;border-radius:50%;background:#06c755;display:inline-block;flex:none}
-</style>
+
 <button class="fab9r-btn" type="button" aria-label="9return.com 網站導覽" aria-expanded="false">9</button>
 <div class="fab9r-tip">9return.com 網站導覽</div>
-<nav class="fab9r-menu" aria-label="9return.com 網站導覽選單">
-<div class="fab9r-brand">9return.com</div>
-<a class="fab9r-home" href="file:///D:/_WWW_325_public/9return.com/index.html">回首頁</a>
-<div class="fab9r-label">網站導覽</div>
-<a href="file:///D:/_WWW_325_public/9return.com/architecture-atlas/index.html">世界建築史</a>
-<a href="file:///D:/_WWW_325_public/9return.com/land-development-handbook/index.html">土地開發手冊</a>
-<a href="file:///D:/_WWW_325_public/9return.com/recalc/index.html">九回算算網</a>
-<a href="file:///D:/_WWW_325_public/9return.com/taichung_landzone/index.html">台中重劃區</a>
-<a href="file:///D:/_WWW_325_public/9return.com/taiwan-land-rezone/index.html">台灣22縣市重劃區地圖</a>
-<a href="file:///D:/_WWW_325_public/9return.com/urban-renewal/index.html">都市更新與危老重建</a>
-<a class="fab9r-line" href="https://line.me/ti/p/g-FTLSqJAR" target="_blank" rel="noopener"><span class="fab9r-dot"></span>Line 群組邀請</a>
-</nav>
+
 <script>
 (function(){
  var w=document.getElementById('fab9r');
@@ -1004,5 +1139,64 @@ document.addEventListener('click',function(e){if(!nav.contains(e.target))nav.cla
 </script>
 </div>
 <!-- /FAB9R -->
+
+<!-- PA-ENTRY:START -->
+<!-- PA-ENTRY:END --></div>
+</main>
+<footer class="v10-footer">
+  <div class="v10-footer-in">
+    <div class="v10-fgrid">
+      <div class="v10-fbrand">
+        <b>九回 9Return</b>
+        <p>從一塊地到一間房：都更危老、土地開發、重劃區、建築史、區段行情與不動產試算，把散在法規、簡報與話術裡的資訊整理成可以查證、可以複算的知識庫。</p>
+      </div>
+      <div>
+        <h4>主題</h4>
+        <ul class="v10-flist"><li><a href="../urban-renewal/index.html">都更危老</a></li><li><a href="../land-development-handbook/index.html">土地開發</a></li><li><a href="../taichung_landzone/index.html">台中重劃區</a></li><li><a href="../architecture-atlas/index.html">世界建築史</a></li><li><a href="../tools/index.html">不動產工具 50 種</a></li><li><a href="../recalc/index.html">進階試算</a></li><li><a href="../transaction-price-database/index.html">區段行情</a></li><li><a href="../rent-map-calculator/index.html">租金地圖</a></li><li><a href="../taiwan-land-rezone/index.html">重劃區資料庫</a></li><li><a href="../leasing/index.html">租賃</a></li><li><a href="../sale/index.html">買賣</a></li><li><a href="../knowledge/index.html">知識庫</a></li><li><a href="../blog/index.html">九回 BLOG</a></li></ul>
+      </div>
+      <div>
+        <h4>關於</h4>
+        <ul class="v10-flist">
+          <li><a href="../about.html">關於九回</a></li>
+          <li><a href="../cases.html">案例</a></li>
+          <li><a href="../services.html">服務項目</a></li>
+          <li><a href="../pricing.html">收費方式</a></li>
+          <li><a href="../seo.html">網站方法論</a></li>
+          <li><a href="../contact.html">聯絡我們</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>聯絡</h4>
+        <p style="font-size:.84rem;line-height:1.9;color:#D8CFBF">舒安境工作室<br>規劃 · 設計 · 開發 · 整合行銷<br>
+        <a href="tel:+886968222201">0968-222201</a><br>
+        <a href="mailto:10return.com@gmail.com">10return.com@gmail.com</a></p>
+        <p style="margin-top:.7rem"><a href="https://line.me/R/ti/p/~331.today" target="_blank" rel="noopener">Line：331.today</a></p>
+      </div>
+    </div>
+    <div class="v10-legal"><p>本站內容為不動產知識整理與試算參考，不構成投資、法律、稅務、估價或地政專業意見；實際權利義務以主管機關公告、地政機關登記資料及雙方簽署契約為準。九回 9Return（舒安境工作室）非不動產經紀業者，不從事居間仲介、代銷、代收定金或價款。</p><p class="v10-legal-l"><a href="../privacy.html">隱私權政策</a><i>·</i><a href="../terms.html">服務條款與免責</a></p></div>
+    <div class="v10-fbottom">
+      <span>© <span id="v10Year">2026</span> 九回 9Return｜全台不動產知識整合站</span>
+      <span class="v10-flinks"><a href="../index.html">首頁</a><a href="../recalc/index.html">試算</a><a href="../tools/index.html">工具</a><a href="../urban-renewal/index.html">都更危老</a><a href="../sitemap.xml">網站地圖</a></span>
+    </div>
+  </div>
+</footer>
+<button class="v10-top" id="v10Top" aria-label="回到頂部"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+<script>
+(function(){
+  
+  
+  });
+  sync();
+  var tp=document.getElementById('v10Top');
+  if(tp){
+    window.addEventListener('scroll',function(){ tp.classList.toggle('show', window.scrollY>600); },{passive:true});
+    tp.addEventListener('click',function(){ window.scrollTo({top:0,behavior:'smooth'}); });
+  }
+  var y=document.getElementById('v10Year'); if(y) y.textContent=new Date().getFullYear();
+})();
+</script>
+<script src="../assets/js/nav-link.js" defer></script>
+<script src="../assets/js/topic-tabs.js" defer></script>
+<script>document.addEventListener('DOMContentLoaded',function(){var t2=document.getElementById('tp2');if(t2){t2.classList.add('open');}});</script>
 </body>
 </html>

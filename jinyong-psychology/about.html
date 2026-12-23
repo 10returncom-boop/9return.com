@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>關於金庸人物房產學｜房商 EQ 怎麼算、限制在哪、資料從哪來｜九回說識</title>
+<meta name="description" content="把房商 EQ 的算法、四維定義、可複算範例、方法限制與資料來源一次講清楚。這是可驗算的評分模型，不是心理測驗，也不是投資建議。">
+<link rel="canonical" href="https://9return.com/jinyong-psychology/about.html">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="article">
+<meta property="og:title" content="關於金庸人物房產學｜房商 EQ 怎麼算、限制在哪、資料從哪來">
+<meta property="og:description" content="四維定義、加權公式、兩個可複算範例，以及這個模型不能做的事。">
+<meta property="og:url" content="https://9return.com/jinyong-psychology/about.html">
+<meta property="og:site_name" content="九回 9Return">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:image" content="https://9return.com/assets/og/og-jinyong-character-realestate-eq.webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://9return.com/assets/og/og-jinyong-character-realestate-eq.webp">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/favicon-180.png">
+<link rel="stylesheet" href="../assets/css/header-shared.css">
+<link rel="stylesheet" href="../assets/css/footer-shared.css">
+<link rel="stylesheet" href="../assets/css/site-rail.css">
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@600;700;900&family=Noto+Sans+SC:wght@400;500;700&display=swap">
+<style>
+:root{
+  --jy-ink:#121F1A; --jy-ink2:#1E332B; --jy-paper:#F4EDE0; --jy-paper2:#FBF6EC;
+  --jy-red:#A93226; --jy-gold:#C9A227; --jy-jade:#2E6B5E; --jy-line:rgba(18,31,26,.12);
+}
+body{background:var(--jy-paper);color:var(--jy-ink);font-family:"Noto Sans SC","PingFang TC","Microsoft JhengHei",sans-serif}
+.jy-wrap{max-width:1180px;margin:0 auto;padding:0 clamp(1rem,4vw,2rem)}
+
+/* hero */
+.jy-hero{position:relative;overflow:hidden;background:
+  radial-gradient(1200px 420px at 15% -10%, rgba(201,162,39,.20), transparent 70%),
+  radial-gradient(900px 400px at 95% 10%, rgba(46,107,94,.28), transparent 70%),
+  linear-gradient(160deg,#0E1A16 0%,#16302B 55%,#1B2B25 100%);
+  color:#F4EDE0;padding:clamp(3rem,7vw,5.6rem) 0 clamp(2.4rem,5vw,4rem)}
+.jy-hero::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:repeating-linear-gradient(90deg,rgba(244,237,224,.05) 0 1px,transparent 1px 72px);
+  mask-image:linear-gradient(180deg,#000,transparent 78%)}
+.jy-hero-in{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;position:relative;z-index:2}
+.jy-kick{display:inline-flex;align-items:center;gap:.5rem;padding:.35rem .8rem;border:1px solid rgba(201,162,39,.55);
+  border-radius:2px;color:#E7C765;font-size:.72rem;letter-spacing:.18em;font-weight:800}
+.jy-hero h1{margin:1.1rem 0 .9rem;font-family:"Noto Serif SC",serif;font-size:clamp(2rem,4.4vw,3.3rem);
+  line-height:1.28;font-weight:900;letter-spacing:-.01em}
+.jy-hero h1 em{font-style:normal;color:#E7C765;border-bottom:3px solid rgba(201,162,39,.55)}
+.jy-hero p.lead{margin:0;max-width:34em;color:#C9D6D0;font-size:clamp(.95rem,1.2vw,1.06rem);line-height:1.95}
+.jy-hero-nums{display:flex;gap:1.6rem;margin-top:1.7rem;flex-wrap:wrap}
+.jy-hero-nums div{border-left:2px solid rgba(201,162,39,.5);padding-left:.7rem}
+.jy-hero-nums b{display:block;font-size:1.5rem;color:#E7C765;font-family:"Noto Serif SC",serif}
+.jy-hero-nums span{font-size:.76rem;color:#9FB0A9;letter-spacing:.06em}
+.jy-hero-cta{margin-top:1.8rem;display:flex;gap:.7rem;flex-wrap:wrap}
+.jy-btn{display:inline-block;padding:.72rem 1.25rem;border-radius:2px;text-decoration:none;font-weight:800;font-size:.9rem}
+.jy-btn-1{background:#C9A227;color:#1A1206}
+.jy-btn-2{background:transparent;color:#F4EDE0;border:1px solid rgba(244,237,224,.4)}
+.jy-dial{width:100%;height:auto;filter:drop-shadow(0 18px 30px rgba(0,0,0,.35))}
+
+/* section 基本 */
+.jy-sec{padding:clamp(2.6rem,5vw,4.2rem) 0}
+.jy-sec.alt{background:var(--jy-paper2);border-top:1px solid var(--jy-line);border-bottom:1px solid var(--jy-line)}
+.jy-h2{margin:0 0 .5rem;font-family:"Noto Serif SC",serif;font-size:clamp(1.45rem,2.4vw,2rem);font-weight:900;letter-spacing:-.01em}
+.jy-h2 span{color:var(--jy-red)}
+.jy-sub{margin:0 0 1.8rem;color:#5A6B62;font-size:.96rem;line-height:1.9;max-width:52em}
+.jy-kicker{font-size:.72rem;letter-spacing:.2em;color:#A8792A;font-weight:900;margin-bottom:.5rem}
+
+/* 四維 */
+.jy-dims-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.jy-dim{background:#fff;border:1px solid var(--jy-line);border-radius:4px;padding:1.1rem 1.15rem}
+.jy-dim b{display:block;font-size:1rem;margin-bottom:.35rem}
+.jy-dim span{display:inline-block;font-size:.68rem;letter-spacing:.14em;color:#8A9A92;margin-bottom:.55rem}
+.jy-dim p{margin:0;font-size:.86rem;line-height:1.85;color:#4E5F57}
+.jy-band{margin-top:1.6rem;overflow-x:auto}
+.jy-band table{width:100%;border-collapse:collapse;font-size:.88rem;background:#fff}
+.jy-band th{background:#16302B;color:#E7C765;text-align:left;padding:.7rem .8rem;font-size:.78rem;letter-spacing:.1em}
+.jy-band td{padding:.68rem .8rem;border-bottom:1px solid var(--jy-line);vertical-align:top;color:#3D4F47}
+.jy-band td.num{font-family:"Noto Serif SC",serif;font-weight:900;font-size:1.05rem;color:var(--jy-jade)}
+
+/* 人物卡 */
+.jy-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.jy-card{background:#fff;border:1px solid var(--jy-line);border-radius:4px;padding:1.1rem 1.15rem 1.2rem;
+  box-shadow:0 14px 26px -24px rgba(18,31,26,.7);display:flex;flex-direction:column;gap:.8rem}
+.jy-card-top{display:flex;align-items:center;gap:.6rem}
+.jy-seal{width:36px;height:36px;flex:none;display:grid;place-items:center;border-radius:2px;
+  background:var(--jy-red);color:#FBF6EC;font-family:"Noto Serif SC",serif;font-size:1.1rem;font-weight:900}
+.jy-id b{display:block;font-size:1.02rem;font-family:"Noto Serif SC",serif}
+.jy-id span{display:block;font-size:.7rem;color:#8A9A92;letter-spacing:.06em}
+.jy-type{margin-left:auto;font-size:.7rem;font-weight:800;color:var(--jy-jade);background:rgba(46,107,94,.10);
+  padding:.22rem .55rem;border-radius:999px}
+.jy-eq{display:flex;align-items:center;gap:.55rem}
+.jy-eq-num{font-family:"Noto Serif SC",serif;font-size:1.55rem;font-weight:900;line-height:1}
+.jy-eq-num small{display:block;font-size:.62rem;color:#8A9A92;font-weight:700;letter-spacing:.08em;margin-top:.15rem}
+.jy-eq-bar{flex:1;height:6px;background:#EDE6D8;border-radius:99px;overflow:hidden}
+.jy-eq-bar i{display:block;height:100%;border-radius:99px}
+.jy-eq-tag{font-size:.7rem;font-weight:800}
+.jy-facts{margin:0;font-size:.85rem;line-height:1.8}
+.jy-facts dt{font-size:.68rem;letter-spacing:.14em;color:#A8792A;font-weight:900;margin-top:.5rem}
+.jy-facts dd{margin:.15rem 0 0;color:#41524A}
+.jy-dims{display:flex;gap:.4rem;flex-wrap:wrap;font-size:.68rem;color:#6C7C74}
+.jy-dims span{background:#F2EEE3;padding:.18rem .5rem;border-radius:3px}
+.jy-link{margin-top:auto;font-size:.8rem;font-weight:800;color:var(--jy-red);text-decoration:none}
+.jy-link:hover{text-decoration:underline}
+
+/* 測驗 */
+.jy-quiz{background:#fff;border:1px solid var(--jy-line);border-radius:4px;padding:clamp(1.2rem,3vw,2rem)}
+.jy-q{padding:.9rem 0;border-bottom:1px dashed var(--jy-line)}
+.jy-q p{margin:0 0 .6rem;font-size:.94rem;font-weight:700}
+.jy-q p b{color:var(--jy-gold);margin-right:.45rem;font-family:"Noto Serif SC",serif}
+.jy-opts{display:grid;grid-template-columns:repeat(2,1fr);gap:.5rem}
+.jy-opts label{display:flex;align-items:center;gap:.45rem;padding:.55rem .7rem;border:1px solid var(--jy-line);
+  border-radius:3px;font-size:.86rem;cursor:pointer;background:#FCFAF4}
+.jy-opts label:hover{border-color:var(--jy-gold)}
+.jy-opts input{accent-color:var(--jy-red)}
+.jy-quiz-act{margin-top:1.2rem;display:flex;gap:.7rem;align-items:center;flex-wrap:wrap}
+.jy-quiz-act button{padding:.7rem 1.4rem;border:none;border-radius:2px;background:var(--jy-ink);color:#F4EDE0;font-weight:800;cursor:pointer}
+.jy-quiz-act button:hover{background:var(--jy-red)}
+.jy-quiz-act span{font-size:.82rem;color:#7A8A82}
+.jy-result{display:none;margin-top:1.2rem;padding:1.1rem 1.2rem;border-left:4px solid var(--jy-gold);background:#FBF6EC}
+.jy-result.show{display:block}
+.jy-result b{font-size:1.15rem;font-family:"Noto Serif SC",serif}
+.jy-result .sc{font-family:"Noto Serif SC",serif;font-size:1.9rem;font-weight:900;color:var(--jy-jade);margin-left:.4rem}
+
+/* 對照表 */
+.jy-tbl{overflow-x:auto}
+.jy-tbl table{width:100%;border-collapse:collapse;font-size:.88rem;background:#fff}
+.jy-tbl th{background:#16302B;color:#E7C765;text-align:left;padding:.72rem .8rem;font-size:.76rem;letter-spacing:.1em;white-space:nowrap}
+.jy-tbl td{padding:.66rem .8rem;border-bottom:1px solid var(--jy-line);color:#3D4F47}
+.jy-tbl td small{display:block;font-size:.68rem;color:#8A9A92}
+.jy-tbl a{color:var(--jy-red);font-weight:700;text-decoration:none}
+.jy-tbl a:hover{text-decoration:underline}
+
+/* FAQ */
+.jy-faq details{border-bottom:1px solid var(--jy-line);padding:.85rem 0}
+.jy-faq summary{cursor:pointer;font-weight:800;font-size:.95rem;list-style:none}
+.jy-faq summary::-webkit-details-marker{display:none}
+.jy-faq summary::before{content:"＋";color:var(--jy-gold);margin-right:.5rem;font-weight:900}
+.jy-faq details[open] summary::before{content:"－"}
+.jy-faq p{margin:.55rem 0 0 1.4rem;font-size:.9rem;line-height:1.95;color:#4E5F57}
+
+.jy-cta{background:#16302B;color:#F4EDE0;padding:clamp(2rem,4vw,3rem) 0}
+.jy-cta-in{display:flex;justify-content:space-between;align-items:center;gap:1.4rem;flex-wrap:wrap}
+.jy-cta h3{margin:0;font-family:"Noto Serif SC",serif;font-size:clamp(1.2rem,2vw,1.6rem)}
+.jy-cta p{margin:.4rem 0 0;color:#A8BCB4;font-size:.9rem}
+
+.jy-crumb-bar{background:#F4EDE0;border-bottom:1px solid rgba(22,48,43,.08)}
+.jy-crumb{padding:.8rem 0;font-size:.78rem;color:#84938C;letter-spacing:.02em}
+.jy-crumb a{color:#4E5F57;text-decoration:none}
+.jy-crumb a:hover{color:#A93226}
+.jy-crumb i{font-style:normal;margin:0 .45rem;color:#BFC9C4}
+.jy-crumb b{color:#16302B;font-weight:800}
+
+.jy-fix{background:#EFE6D6;border-top:1px solid rgba(22,48,43,.10);padding:clamp(2rem,4vw,3rem) 0}
+.jy-fix-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1.4rem}
+.jy-fix-card{background:#FFFCF6;border:1px solid rgba(22,48,43,.13);border-radius:14px;padding:1.1rem 1rem;display:block;text-decoration:none;color:inherit;transition:transform .2s,box-shadow .2s,border-color .2s}
+.jy-fix-card:hover{transform:translateY(-3px);border-color:#C9A227;box-shadow:0 12px 26px rgba(22,48,43,.12)}
+.jy-fix-card i{font-style:normal;display:inline-block;font-size:.68rem;font-weight:900;letter-spacing:.08em;color:#A93226;border:1px solid rgba(169,50,38,.35);border-radius:999px;padding:.16rem .5rem;margin-bottom:.55rem}
+.jy-fix-card b{display:block;font-size:.95rem;color:#16302B;margin-bottom:.35rem;line-height:1.5}
+.jy-fix-card span{font-size:.78rem;color:#7C8A83;display:block;line-height:1.75}
+.jy-fix-card em{font-style:normal;display:inline-block;margin-top:.65rem;font-size:.78rem;font-weight:800;color:#A93226}
+
+@media(max-width:1024px){
+  .jy-hero-in{grid-template-columns:1fr}
+  .jy-dial{max-width:420px;margin:0 auto}
+  .jy-grid{grid-template-columns:repeat(2,1fr)}
+  .jy-dims-grid{grid-template-columns:repeat(2,1fr)}
+  .jy-fix-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:640px){
+  .jy-grid,.jy-opts,.jy-dims-grid,.jy-fix-grid{grid-template-columns:1fr}
+}
+</style>
+<script src="../assets/js/nav-dropdown.js?v=20261223h" defer></script>
+<link rel="stylesheet" href="../assets/css/table-fit.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;800;900&family=Noto+Serif+TC:wght@600;700;900&display=swap" rel="stylesheet"><link rel="stylesheet" href="../assets/css/font-system.css"></head>
+<body>
+<header class="v10-header">
+  <div class="v10-header-in">
+    <a class="v10-brand" href="../index.html" aria-label="九回 9Return 首頁">
+      <span class="v10-mark">九</span>
+      <span class="v10-brand-tx"><b>九回</b><span>9Return</span></span>
+    </a>
+    <nav class="v10-nav" aria-label="主要導覽"><a href="../transaction-price-database/index.html" title="小九說市｜區段行情與實價資料庫" data-col="c1">小九說市</a><a href="../land-development-handbook/index.html" title="小九田地｜土地開發全流程" data-col="c1">小九田地</a><a href="../tools/index.html" title="小九工具｜50 種線上試算" data-col="c4">小九工具</a><a href="../knowledge/index.html" title="九回說識｜知識庫與名詞庫" data-col="c3">九回說識</a><a href="../blog/index.html" title="九回BLOG｜每月三篇觀察與算式" data-col="c3">九回BLOG</a></nav>
+    <div class="v10-hact">
+      <a class="v10-cta" href="../contact.html">預約評估</a>
+      <button class="v10-iconbtn" id="v10MegaBtn" aria-label="開啟全站選單" aria-expanded="false" aria-controls="v10Mega"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M3.5 6.5h17M3.5 12h17M3.5 17.5h17"/></svg></button>
+    </div>
+  </div>
+  <div class="v10-mega" id="v10Mega">
+    <div class="v10-mega-in">
+      <div class="v10-mega-grid"><div class="v10-mega-col" data-col="c1"><a class="v10-mega-h" href="../transaction-price-database/index.html" data-col="c1"><span>不動產開發</span><i aria-hidden="true">→</i></a><a href="../transaction-price-database/index.html"><b>區段行情資料庫</b><small>以區段為單位比價</small></a><a href="../sale/index.html"><b>買賣八步與費用</b><small>從開價到交屋、稅費與貸款</small></a><a href="../land-development-handbook/index.html"><b>土地開發全流程</b><small>從尋地到使照十個階段</small></a><a href="../urban-renewal/index.html"><b>都市更新與危老重建</b><small>容積獎勵、同意比率與流程</small></a><a href="../urban-renewal-roi-calculator/index.html"><b>都更投報率試算</b><small>共同負擔與分回比例</small></a><a href="../leasing/index.html"><b>租賃與包租代管</b><small>租金行情、投報與合約</small></a></div><div class="v10-mega-col" data-col="c2"><a class="v10-mega-h" href="../taichung_landzone/index.html" data-col="c2"><span>重劃區 · 名詞庫</span><i aria-hidden="true">→</i></a><a href="../taichung_landzone/index.html"><b>台中重劃區指南</b><small>22 個重劃區、58 個建案</small></a><a href="../taiwan-land-rezone/index.html"><b>全台重劃區資料庫</b><small>各縣市重劃區與建案索引</small></a><a href="../rent-map-calculator/index.html"><b>租金行情地圖</b><small>全臺租金與投報率</small></a><a href="../taiwan-real-estate-glossary/index.html"><b>不動產名詞庫</b><small>504 詞、16 分類</small></a></div><div class="v10-mega-col" data-col="c3"><a class="v10-mega-h" href="../knowledge/index.html" data-col="c3"><span>九回說識</span><i aria-hidden="true">→</i></a><a href="../architecture-atlas/index.html"><b>世界建築史圖鑑</b><small>30 種風格、100 篇內文</small></a><a href="../jinyong-psychology/index.html"><b>金庸人物房產學</b><small>從個性看不動產喜好</small></a><a href="../land-development-handbook/articles/index.html"><b>土地開發文章</b><small>容積、建蔽與稅務解析</small></a><a href="../urban-renewal/articles/index.html"><b>都更文章</b><small>權利變換與合作模式</small></a><a href="../blog/index.html"><b>九回 BLOG</b><small>每月三篇：數據、制度與算式</small></a></div><div class="v10-mega-col v10-mega-tools" data-col="c4"><a class="v10-mega-h" href="../tools/index.html" data-col="c4"><span>小九工具</span><i aria-hidden="true">→</i></a><a href="../tools/index.html"><b>工具總覽</b><small>50 種試算，分 7 大類</small></a><a href="../tools/loan-monthly-payment/index.html"><b>房貸月付金</b><small>含寬限期與總利息</small></a><a href="../tools/buy-total-cost/index.html"><b>買方總支出</b><small>頭期、稅費、裝修</small></a><a href="../tools/rent-net-yield/index.html"><b>淨租金投報</b><small>扣空置、代管、修繕</small></a><a href="../tools/renewal-cost-share/index.html"><b>都更共同負擔</b><small>地主分回比例</small></a><a href="../tools/dev-buildable/index.html"><b>可建坪數</b><small>容積、公設、戶數</small></a></div><div class="v10-mega-col" data-col="c5"><a class="v10-mega-h" href="../recalc/index.html" data-col="c5"><span>九回服務</span><i aria-hidden="true">→</i></a><a href="../recalc/index.html"><b>小九試算</b><small>進階試算與圖表</small></a><a href="../services.html"><b>服務項目</b><small>都更、開發與整合行銷</small></a><a href="../pricing.html"><b>收費方式</b><small>評估與顧問方案</small></a><a href="../about.html"><b>關於九回</b><small>團隊與方法</small></a></div></div>
+      <div class="v10-mega-foot">
+        <span>九回 9Return · 全台不動產知識整合站</span>
+        <a href="../about.html">關於九回</a><a href="../cases.html">案例</a>
+        <a href="../pricing.html">收費</a><a href="../seo.html">網站方法論</a>
+        <a href="../contact.html">聯絡</a>
+      </div>
+    </div>
+  </div>
+</header>
+<div class="jy-crumb-bar"><div class="jy-wrap"><nav class="jy-crumb" aria-label="麵包屑">
+<a href="../index.html">首頁</a><i>›</i><a href="../knowledge/index.html">九回說識</a><i>›</i><a href="index.html">金庸人物房產學</a><i>›</i><b>關於與方法</b>
+</nav></div></div>
+
+<main id="main">
+<section class="jy-sec">
+  <div class="jy-wrap">
+    <p class="jy-kicker">ABOUT · 單元說明</p>
+    <h1 class="jy-h2">這個單元在做什麼，<span>不能做什麼</span></h1>
+    <p class="jy-sub">一句話：把「買房常犯的錯」變成可以看見的四個維度，再用十二個好記的人物當座標。它不是心理測驗，也不是投資建議，而是一套可以複算的評分模型——你算出 66 分，換別人用同一組數字算，也會得到 66 分。</p>
+  </div>
+</section>
+
+<section class="jy-sec alt">
+  <div class="jy-wrap">
+    <p class="jy-kicker">DIMENSIONS · 四維定義</p>
+    <h2 class="jy-h2">四個維度，<span>各有可觀察的行為</span></h2>
+    <p class="jy-sub">每一維都用「行為」定義，不用形容詞。行為才能被觀察、被記錄、被別人指證。</p>
+    <div class="jy-dims-grid">
+      <div class="jy-dim"><span>DIMENSION 01 · 權重 20%</span><b>決策穩定</b><p>看的是「從第一次看屋到簽約，中間隔多久、價格有沒有被情緒推高」。理想值 65 分。太慢（低於 40）代表決策癱瘓，太快（高於 90）代表在接待中心就下決定。</p></div>
+      <div class="jy-dim"><span>DIMENSION 02 · 權重 15%</span><b>風險校準</b><p>看的是「自備款、月付金、可動用現金的比率是否說得出來」。理想值 60 分。低於 40 會錯過負擔得起的標的，高於 85 通常是把槓桿開到現金流斷點。</p></div>
+      <div class="jy-dim"><span>DIMENSION 03 · 權重 30%</span><b>議價紀律</b><p>看的是「有沒有先寫下上限、有沒有在第一次見面就透露喜好」。這是四維裡唯一可以靠流程補救的項目：把上限寫在紙上，帶進接待中心。</p></div>
+      <div class="jy-dim"><span>DIMENSION 04 · 權重 35%</span><b>資訊查證</b><p>看的是「簽約前查了幾件事」：實價登錄備註、管委會修繕紀錄、使照與謄本、使用分區。權重最高，因為它能在付錢前擋掉大部分的錯。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="jy-sec">
+  <div class="jy-wrap">
+    <p class="jy-kicker">FORMULA · 公式與複算</p>
+    <h2 class="jy-h2">同一組數字，<span>任何人都算得出同一個結果</span></h2>
+    <p class="jy-sub">決策穩定與風險校準不直接加權，而是先換算成「離理想值多遠」，再乘上權重。這是為了讓「中庸」得到高分，而不是讓「極端」得分。</p>
+    <div class="jy-band">
+      <table>
+        <thead><tr><th>步驟</th><th>算法</th><th>說明</th></tr></thead>
+        <tbody>
+          <tr><td class="num">1</td><td>決策穩定分 = 100 − |決策值 − 65| × 1.2</td><td>離 65 分越遠扣越多，最低 0 分</td></tr>
+          <tr><td class="num">2</td><td>風險校準分 = 100 − |風險值 − 60| × 1.1</td><td>離 60 分越遠扣越多，最低 0 分</td></tr>
+          <tr><td class="num">3</td><td>房商 EQ = 0.35 × 查證 + 0.30 × 議價 + 0.20 × 決策穩定分 + 0.15 × 風險校準分</td><td>四項加總後四捨五入</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="jy-band">
+      <table>
+        <thead><tr><th>複算範例</th><th>原始四維</th><th>代入計算</th><th>結果</th></tr></thead>
+        <tbody>
+          <tr><td><b>郭靖</b>（守成型）</td><td>決策 55／風險 30／議價 40／查證 75</td><td>0.35×75 + 0.30×40 + 0.20×(100−|55−65|×1.2) + 0.15×(100−|30−60|×1.1)<br>= 26.25 + 12 + 17.6 + 10.05</td><td class="num">66</td></tr>
+          <tr><td><b>黃蓉</b>（精算型）</td><td>決策 85／風險 70／議價 95／查證 90</td><td>0.35×90 + 0.30×95 + 0.20×(100−|85−65|×1.2) + 0.15×(100−|70−60|×1.1)<br>= 31.5 + 28.5 + 15.2 + 13.35</td><td class="num">89</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="jy-sub" style="margin-top:1.2rem">八題測驗用的是同一組權重：每題選項給某一個維度 +50 分（兩題一維，滿分 100），四維算出後用歐氏距離找最接近的人物，公式與上表完全一致。所以「測出來 78 分」和「趙敏的 78 分」是同一個尺度。</p>
+  </div>
+</section>
+
+<section class="jy-sec alt">
+  <div class="jy-wrap">
+    <p class="jy-kicker">LIMITS · 使用限制</p>
+    <h2 class="jy-h2">這個模型<span>刻意不做的事</span></h2>
+    <div class="jy-fix-grid">
+      <div class="jy-fix-card"><i>不是心理測驗</i><b>沒有信效度檢定</b><span>八題只是把你的偏好快速分類，沒有經過心理計量驗證。它的用途是開啟對話，不是貼標籤。</span></div>
+      <div class="jy-fix-card"><i>不是投資建議</i><b>不預測房價</b><span>四維只看行為，不看市場。房價會漲會跌與你的分數無關，進場與否仍要自己判斷。</span></div>
+      <div class="jy-fix-card"><i>人物是敘事原型</i><b>不是真實人物評估</b><span>分數是依原著敘事給的設定值，用來當對照座標，並非對虛構角色做人格測量。</span></div>
+      <div class="jy-fix-card"><i>地區限制</i><b>以台灣制度為準</b><span>稅制、貸款成數、都更危老門檻都以台灣現行規定為基礎，其他地區請自行換算。</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="jy-sec">
+  <div class="jy-wrap">
+    <p class="jy-kicker">SOURCE · 資料與更新</p>
+    <h2 class="jy-h2">數字從哪來，<span>什麼時候更新的</span></h2>
+    <div class="jy-band">
+      <table>
+        <thead><tr><th>項目</th><th>依據</th><th>可驗證方式</th></tr></thead>
+        <tbody>
+          <tr><td>人物性格與行為</td><td>金庸原著敘事（以角色在書中的實際選擇為依據）</td><td>對照原著情節，例如郭靖在襄陽的守城決策</td></tr>
+          <tr><td>稅制與費用</td><td>房地合一稅、契稅、規費等現行規定</td><td>至本站對應試算工具逐項輸入驗算</td></tr>
+          <tr><td>都更危老門檻</td><td>危老條例與地方自治規則</td><td>見「都更危老」單元的規則整理</td></tr>
+          <tr><td>試算金額範例</td><td>以 40 坪、管理費每坪 90 元、30 年持有期間試算</td><td>用「持有成本」工具改參數即可複算</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="jy-sub" style="margin-top:1.2rem">本頁最後更新：2026 年 12 月 23 日。法規或稅制若有修正，對應的門檻與範例會同步更新；人物分數屬設計值，不隨市場變動調整。</p>
+  </div>
+</section>
+
+<section class="jy-cta">
+  <div class="jy-wrap jy-cta-in">
+    <div>
+      <h3>先測一次，再回來看方法</h3>
+      <p>八題、兩分鐘。測完再讀這一頁，會更清楚自己的分數是怎麼被算出來的。</p>
+    </div>
+    <div style="display:flex;gap:.7rem;flex-wrap:wrap">
+      <a class="jy-btn jy-btn-1" href="index.html">回首頁測房商 EQ →</a>
+      <a class="jy-btn jy-btn-2" href="../knowledge/index.html">看九回說識</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="v10-footer">
+  <div class="v10-footer-in">
+    <div class="v10-fgrid">
+      <div class="v10-fbrand">
+        <b>九回 9Return</b>
+        <p>從一塊地到一間房：都更危老、土地開發、重劃區、建築史、區段行情與不動產試算，把散在法規、簡報與話術裡的資訊整理成可以查證、可以複算的知識庫。</p>
+      </div>
+      <div>
+        <h4>主題</h4>
+        <ul class="v10-flist"><li><a href="../urban-renewal/index.html">都更危老</a></li><li><a href="../land-development-handbook/index.html">土地開發</a></li><li><a href="../taichung_landzone/index.html">台中重劃區</a></li><li><a href="../architecture-atlas/index.html">世界建築史</a></li><li><a href="../tools/index.html">不動產工具 50 種</a></li><li><a href="../recalc/index.html">進階試算</a></li><li><a href="../transaction-price-database/index.html">區段行情</a></li><li><a href="../rent-map-calculator/index.html">租金地圖</a></li><li><a href="../taiwan-land-rezone/index.html">重劃區資料庫</a></li><li><a href="../leasing/index.html">租賃</a></li><li><a href="../sale/index.html">買賣</a></li><li><a href="../knowledge/index.html">知識庫</a></li><li><a href="../blog/index.html">九回 BLOG</a></li></ul>
+      </div>
+      <div>
+        <h4>關於</h4>
+        <ul class="v10-flist">
+          <li><a href="../about.html">關於九回</a></li>
+          <li><a href="../cases.html">案例</a></li>
+          <li><a href="../services.html">服務項目</a></li>
+          <li><a href="../pricing.html">收費方式</a></li>
+          <li><a href="../seo.html">網站方法論</a></li>
+          <li><a href="../contact.html">聯絡我們</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>聯絡</h4>
+        <p style="font-size:.84rem;line-height:1.9;color:#D8CFBF">舒安境工作室<br>規劃 · 設計 · 開發 · 整合行銷<br>
+        <a href="tel:+886968222201">0968-222201</a><br>
+        <a href="mailto:10return.com@gmail.com">10return.com@gmail.com</a></p>
+        <p style="margin-top:.7rem"><a href="https://line.me/R/ti/p/~331.today" target="_blank" rel="noopener">Line：331.today</a></p>
+      </div>
+    </div>
+    <div class="v10-legal"><p>本站內容為不動產知識整理與試算參考，不構成投資、法律、稅務、估價或地政專業意見；實際權利義務以主管機關公告、地政機關登記資料及雙方簽署契約為準。九回 9Return（舒安境工作室）非不動產經紀業者，不從事居間仲介、代銷、代收定金或價款。</p><p class="v10-legal-l"><a href="../privacy.html">隱私權政策</a><i>·</i><a href="../terms.html">服務條款與免責</a></p></div>
+    <div class="v10-fbottom">
+      <span>© <span id="v10Year">2026</span> 九回 9Return｜全台不動產知識整合站</span>
+      <span class="v10-flinks"><a href="../index.html">首頁</a><a href="../recalc/index.html">試算</a><a href="../tools/index.html">工具</a><a href="../urban-renewal/index.html">都更危老</a><a href="../sitemap.xml">網站地圖</a></span>
+    </div>
+  </div>
+</footer>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "AboutPage", "name": "關於金庸人物房產學", "description": "房商 EQ 的四維定義、加權公式、可複算範例、方法限制與資料來源。", "url": "https://9return.com/jinyong-psychology/about.html", "inLanguage": "zh-TW", "isPartOf": {"@type": "WebSite", "name": "九回 9Return", "url": "https://9return.com/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首頁", "item": "https://9return.com/"}, {"@type": "ListItem", "position": 2, "name": "九回說識", "item": "https://9return.com/knowledge/"}, {"@type": "ListItem", "position": 3, "name": "金庸人物房產學", "item": "https://9return.com/jinyong-psychology/"}, {"@type": "ListItem", "position": 4, "name": "關於與方法"}]}]}</script>
+<script src="../assets/js/nav-link.js" defer></script>
+<script src="../assets/js/table-fit.js" defer></script>
+</body>
+</html>

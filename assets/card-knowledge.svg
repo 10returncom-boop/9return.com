@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-label="知識庫：書架、索引卡與放大鏡的 2D 插圖">
+<defs>
+  <linearGradient id="kg1" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#edf1f3"/><stop offset="1" stop-color="#dde5e9"/>
+  </linearGradient>
+</defs>
+<rect width="640" height="400" fill="url(#kg1)"/>
+<circle cx="530" cy="90" r="80" fill="#ffffff" opacity=".5"/>
+<!-- 書架 -->
+<g transform="translate(70,110)">
+  <rect x="0" y="0" width="300" height="230" rx="8" fill="#ffffff" stroke="#d9cfbc" stroke-width="2"/>
+  <rect x="0" y="96" width="300" height="8" fill="#e3d8c4"/>
+  <rect x="0" y="186" width="300" height="8" fill="#e3d8c4"/>
+  <g>
+    <rect x="18" y="26" width="26" height="70" rx="3" fill="#17334c"/>
+    <rect x="50" y="36" width="22" height="60" rx="3" fill="#c26b2e"/>
+    <rect x="78" y="22" width="30" height="74" rx="3" fill="#2a5a74"/>
+    <rect x="114" y="40" width="20" height="56" rx="3" fill="#b98a3f"/>
+    <rect x="140" y="30" width="26" height="66" rx="3" fill="#17334c" opacity=".75"/>
+    <rect x="172" y="44" width="24" height="52" rx="3" fill="#8fa6b2"/>
+    <rect x="202" y="24" width="28" height="72" rx="3" fill="#c26b2e" opacity=".8"/>
+  </g>
+  <g>
+    <rect x="18" y="118" width="24" height="68" rx="3" fill="#b98a3f"/>
+    <rect x="48" y="126" width="28" height="60" rx="3" fill="#17334c"/>
+    <rect x="82" y="114" width="22" height="72" rx="3" fill="#2a5a74"/>
+    <rect x="110" y="132" width="30" height="54" rx="3" fill="#c26b2e" opacity=".7"/>
+    <rect x="146" y="120" width="24" height="66" rx="3" fill="#8fa6b2"/>
+    <rect x="176" y="128" width="26" height="58" rx="3" fill="#17334c" opacity=".7"/>
+  </g>
+  <g>
+    <rect x="18" y="206" width="26" height="14" rx="3" fill="#17334c" opacity=".85"/>
+    <rect x="52" y="206" width="52" height="14" rx="3" fill="#c9d2d8"/>
+    <rect x="112" y="206" width="72" height="14" rx="3" fill="#17334c" opacity=".55"/>
+    <rect x="192" y="206" width="40" height="14" rx="3" fill="#b98a3f"/>
+  </g>
+</g>
+<!-- 索引卡 -->
+<g transform="translate(392,120) rotate(-6)">
+  <rect width="150" height="96" rx="8" fill="#ffffff" stroke="#d9cfbc" stroke-width="2"/>
+  <rect x="0" y="0" width="10" height="96" rx="5" fill="#c26b2e"/>
+  <g fill="#c9d2d8">
+    <rect x="24" y="24" width="96" height="8" rx="4"/><rect x="24" y="44" width="72" height="8" rx="4"/>
+    <rect x="24" y="64" width="88" height="8" rx="4"/>
+  </g>
+</g>
+<!-- 放大鏡 -->
+<g transform="translate(452,268)">
+  <circle r="46" fill="#ffffff" opacity=".85" stroke="#17334c" stroke-width="7"/>
+  <rect x="30" y="30" width="16" height="52" rx="8" transform="rotate(45 38 56)" fill="#b98a3f"/>
+  <path d="M-16 0 L-6 14 L18 -18" fill="none" stroke="#b3382e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity=".8"/>
+</g>
+
+</svg>

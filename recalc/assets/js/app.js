@@ -56,14 +56,14 @@
   function pageTitle() {
     if (state.page === 'tool') {
       var t = findTool(state.tool);
-      return (t ? t.name : '工具') + '｜九回算算網';
+      return (t ? t.name : '工具') + '｜小九試算';
     }
-    if (state.page === 'list') return '全部工具清單｜九回算算網';
+    if (state.page === 'list') return '全部工具清單｜小九試算';
     if (state.page === 'cat') {
       var c = findCat(state.cat);
-      return (c ? c.name : '分類') + '｜九回算算網';
+      return (c ? c.name : '分類') + '｜小九試算';
     }
-    return '九回算算網｜' + RECalc.total + ' 種專業試算工具';
+    return '小九試算｜' + RECalc.total + ' 種專業試算工具';
   }
 
   function route() {

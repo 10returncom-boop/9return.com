@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 470" role="img" aria-label="土地開發 48 個月時程甘特圖">
+<defs><linearGradient id="gA" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2f6fb3"/><stop offset="1" stop-color="#7fb2df"/></linearGradient><linearGradient id="gB" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#7fb2df" stop-opacity=".15"/><stop offset="1" stop-color="#2f6fb3" stop-opacity=".38"/></linearGradient><linearGradient id="gC" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c9a45a"/><stop offset="1" stop-color="#e6cf9a"/></linearGradient></defs>
+<rect width="980" height="470" fill="#f4f8fd"/>
+<text x="40" y="42" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="18" font-weight="800" fill="#0f2b45" text-anchor="start">土地開發全流程甘特：從尋地到交屋，48 個月是常態</text>
+<text x="40" y="66" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="12.5" font-weight="400" fill="#54697f" text-anchor="start">橫軸為月數（0–48）。並行的模組代表可以同時推進，重疊越多、資金效率越高，風險也越集中。</text>
+<line x1="40" y1="78" x2="940" y2="78" stroke="#c7d8ea" stroke-width="1.5"/>
+<line x1="250.0" y1="102" x2="250.0" y2="412" stroke="#e6eef7"/>
+<text x="250.0" y="430" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="11" font-weight="400" fill="#8aa2b8" text-anchor="middle">0</text>
+<line x1="332.5" y1="102" x2="332.5" y2="412" stroke="#e6eef7"/>
+<text x="332.5" y="430" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="11" font-weight="400" fill="#8aa2b8" text-anchor="middle">6</text>
+<line x1="415.0" y1="102" x2="415.0" y2="412" stroke="#e6eef7"/>
+<text x="415.0" y="430" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="11" font-weight="400" fill="#8aa2b8" text-anchor="middle">12</text>
+<line x1="497.5" y1="102" x2="497.5" y2="412" stroke="#e6eef7"/>
+<text x="497.5" y="430" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="11" font-weight="400" fill="#8aa2b8" text-anchor="middle">18</text>
+<line x1="580.0" y1="102" x2="580.0" y2="412" stroke="#e6eef7"/>
+<text x="580.0" y="430" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="11" font-weight="400" fill="#8aa2b8" text-anchor="middle">24</text>
+<line x1="662.5" y1="102" x2="662.5" y2="412" stroke="#e6eef7"/>
+<text x="662.5" y="430" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="11" font-weight="400" fill="#8aa2b8" text-anchor="middle">30</text>
+<line x1="745.0" y1="102" x2="745.0" y2="412" stroke="#e6eef7"/>
+<text x="745.0" y="430" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="11" font-weight="400" fill="#8aa2b8" text-anchor="middle">36</text>
+<line x1="827.5" y1="102" x2="827.5" y2="412" stroke="#e6eef7"/>
+<text x="827.5" y="430" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="11" font-weight="400" fill="#8aa2b8" text-anchor="middle">42</text>
+<line x1="910.0" y1="102" x2="910.0" y2="412" stroke="#e6eef7"/>
+<text x="910.0" y="430" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="11" font-weight="400" fill="#8aa2b8" text-anchor="middle">48</text>
+<text x="580.0" y="448" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="11" font-weight="400" fill="#8aa2b8" text-anchor="middle">月</text>
+<text x="236" y="124" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="12.5" font-weight="end" fill="#0f2b45" text-anchor="700">尋地與地主拜訪</text>
+<rect x="250.0" y="113" width="41.2" height="16" rx="8" fill="#2f6fb3"/>
+<text x="297.25" y="125" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="10.8" font-weight="400" fill="#54697f" text-anchor="start">3 月</text>
+<text x="236" y="154" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="12.5" font-weight="end" fill="#0f2b45" text-anchor="700">盡職調查 DD</text>
+<rect x="277.5" y="143" width="27.5" height="16" rx="8" fill="#7fb2df"/>
+<text x="311.0" y="155" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="10.8" font-weight="400" fill="#54697f" text-anchor="start">2 月</text>
+<text x="236" y="184" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="12.5" font-weight="end" fill="#0f2b45" text-anchor="700">用地變更／都更報核</text>
+<rect x="291.2" y="173" width="165.0" height="16" rx="8" fill="#c9a45a"/>
+<text x="462.25" y="185" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="10.8" font-weight="400" fill="#54697f" text-anchor="start">12 月</text>
+<text x="236" y="214" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="12.5" font-weight="end" fill="#0f2b45" text-anchor="700">規畫設計</text>
+<rect x="360.0" y="203" width="82.5" height="16" rx="8" fill="#3f8f6f"/>
+<text x="448.5" y="215" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="10.8" font-weight="400" fill="#54697f" text-anchor="start">6 月</text>
+<text x="236" y="244" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="12.5" font-weight="end" fill="#0f2b45" text-anchor="700">建照申請</text>
+<rect x="428.8" y="233" width="68.8" height="16" rx="8" fill="#6fa8c9"/>
+<text x="503.5" y="245" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="10.8" font-weight="400" fill="#54697f" text-anchor="start">5 月</text>
+<text x="236" y="274" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="12.5" font-weight="end" fill="#0f2b45" text-anchor="700">發包與開工</text>
+<rect x="483.8" y="263" width="27.5" height="16" rx="8" fill="#9fb3c9"/>
+<text x="517.25" y="275" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="10.8" font-weight="400" fill="#54697f" text-anchor="start">2 月</text>
+<text x="236" y="304" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="12.5" font-weight="end" fill="#0f2b45" text-anchor="700">施工</text>
+<rect x="497.5" y="293" width="330.0" height="16" rx="8" fill="#0f2b45"/>
+<text x="833.5" y="305" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="10.8" font-weight="400" fill="#54697f" text-anchor="start">24 月</text>
+<text x="236" y="334" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="12.5" font-weight="end" fill="#0f2b45" text-anchor="700">使用執照</text>
+<rect x="813.8" y="323" width="41.2" height="16" rx="8" fill="#6fa8c9"/>
+<text x="861.0" y="335" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="10.8" font-weight="400" fill="#54697f" text-anchor="start">3 月</text>
+<text x="236" y="364" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="12.5" font-weight="end" fill="#0f2b45" text-anchor="700">銷售</text>
+<rect x="662.5" y="353" width="220.0" height="16" rx="8" fill="#c9a45a"/>
+<text x="888.5" y="365" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="10.8" font-weight="400" fill="#54697f" text-anchor="start">16 月</text>
+<text x="236" y="394" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="12.5" font-weight="end" fill="#0f2b45" text-anchor="700">交屋與保固</text>
+<rect x="855.0" y="383" width="55.0" height="16" rx="8" fill="#3f8f6f"/>
+<text x="916.0" y="395" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="10.8" font-weight="400" fill="#54697f" text-anchor="start">4 月</text>
+<text x="40" y="452" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="12.5" font-weight="400" fill="#43596f" text-anchor="start">重點：用地變更與都更報核（3–18 月）是最常延誤的一段；建照與施工則決定資金曲線的陡度。</text>
+</svg>

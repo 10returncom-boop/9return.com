@@ -1,0 +1,17 @@
+functions
+shop/functions
+shop/_pay-inline.js
+_backup*
+_存檔
+_shots
+_backup
+.DS_Store
+Thumbs.db
+*.log
+node_modules
+.git*
+.archive
+.wrangler
+_pw.out
+_pt.out
+_tw.*

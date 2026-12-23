@@ -1,0 +1,90 @@
+/* 九回 9Return — 共用 footer（給 legacy 頁用，只含 footer 與 design tokens）
+   由 _build/unify_header_footer.py 自 v10.css / header-shared.css 抽出，勿直接手改 */
+/* ---------- Tokens ---------- */
+:root{
+color-scheme: light;
+  --paper:#FBF7EF;
+  --paper-2:#F3EBDC;
+  --paper-3:#EADFCB;
+  --ink:#1A1613;
+  --ink-2:#574E42;
+  --ink-3:#8A7E6C;
+  --line:#DFD3BE;
+  --line-2:#CBBBA0;
+  --brass:#A8792A;
+  --brass-2:#C79B45;
+  --brass-soft:rgba(168,121,42,.10);
+  --deep:#152230;
+  --deep-2:#1D2E40;
+  --green:#2E5D50;
+  --rust:#9C4A2F;
+  --white:#FFFFFF;
+  --radius:4px;
+  --radius-lg:10px;
+  --shadow-s:0 1px 2px rgba(26,22,19,.06),0 6px 16px -10px rgba(26,22,19,.18);
+  --shadow-m:0 18px 44px -26px rgba(26,22,19,.42);
+  --serif:"Noto Serif TC",Georgia,"Songti TC",serif;
+  --sans:"Noto Sans TC",-apple-system,"Segoe UI",system-ui,sans-serif;
+  --wrap:1200px;
+  --header-h:66px;
+  --ease:cubic-bezier(.22,.61,.36,1);
+}
+.v10-footer{
+  color-scheme: light;
+  --paper:#FBF7EF;
+  --paper-2:#F3EBDC;
+  --paper-3:#EADFCB;
+  --ink:#1A1613;
+  --ink-2:#574E42;
+  --ink-3:#8A7E6C;
+  --line:#DFD3BE;
+  --line-2:#CBBBA0;
+  --brass:#A8792A;
+  --brass-2:#C79B45;
+  --brass-soft:rgba(168,121,42,.10);
+  --deep:#152230;
+  --deep-2:#1D2E40;
+  --green:#2E5D50;
+  --rust:#9C4A2F;
+  --white:#FFFFFF;
+  --radius:4px;
+  --radius-lg:10px;
+  --shadow-s:0 1px 2px rgba(26,22,19,.06),0 6px 16px -10px rgba(26,22,19,.18);
+  --shadow-m:0 18px 44px -26px rgba(26,22,19,.42);
+  --serif:"Noto Serif TC",Georgia,"Songti TC",serif;
+  --sans:"Noto Sans TC",-apple-system,"Segoe UI",system-ui,sans-serif;
+  --wrap:1200px;
+  --header-h:66px;
+  --ease:cubic-bezier(.22,.61,.36,1);
+}
+
+.v10-footer,.v10-footer *{box-sizing:border-box}
+.v10-footer{font-family:"Noto Sans TC",-apple-system,"Segoe UI",system-ui,sans-serif;line-height:1.75;color:#D8CFBF}
+.v10-footer :where(a){color:#D8CFBF;text-decoration:none}
+.v10-footer :where(img,svg){max-width:100%;height:auto;display:block}
+.v10-footer :where(ul){list-style:none;margin:0;padding:0}
+.v10-footer :where(h4){margin:0}
+.v10-footer :where(p){margin:0}
+
+.v10-footer{background:var(--deep);color:#D8CFBF;border-top:1px solid var(--deep-2);margin-top:0}
+.v10-footer-in{max-width:var(--wrap);margin-inline:auto;padding:clamp(2.4rem,5vw,3.6rem) clamp(1rem,4vw,2.4rem) 1.4rem}
+.v10-fgrid{display:grid;gap:2rem;grid-template-columns:1fr}
+@media(min-width:760px){.v10-fgrid{grid-template-columns:1.5fr 1fr 1fr 1.2fr}}
+.v10-footer h4{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:#9AA7B3;margin-bottom:.9rem;font-weight:700}
+.v10-footer a{color:#D8CFBF;font-size:.84rem;transition:.18s;display:inline-block;padding:.16rem 0}
+.v10-footer a:hover{color:var(--brass-2)}
+.v10-fbrand b{font-family:var(--serif);font-size:1.25rem;letter-spacing:.05em;color:#F5EFE3;display:block}
+.v10-fbrand p{font-size:.82rem;line-height:1.85;color:#9AA7B3;margin-top:.7rem;max-width:38ch}
+.v10-flist li{margin-bottom:.1rem}
+.v10-fbottom{
+  margin-top:2.2rem;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.1);
+  display:flex;flex-wrap:wrap;gap:.6rem 1.2rem;justify-content:space-between;font-size:.74rem;color:#8B98A4;
+}
+.v10-flinks{display:flex;flex-wrap:wrap;gap:1rem}
+
+/* legacy 頁常有 footer{padding/…;text-align:center} 全域規則，這裡拉回與主站一致 */
+.v10-footer{padding:0;margin:0;max-width:none;text-align:left;border-top:1px solid var(--deep-2)}
+.v10-footer :where(li){margin:0}
+/* 有固定側欄的 app 型頁面（如 recalc）：避開 sidebar 寬度 */
+.v10-footer--app{margin-left:0}
+@media(min-width:1025px){.v10-footer--app{margin-left:276px;width:calc(100% - 276px)}}

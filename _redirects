@@ -1,3 +1,5 @@
-/shop/api/*   /shop/api/:splat   200
-/shop/*       /shop/index.html    200
-/architecture-atlas/knowledge/knowledge/*  /architecture-atlas/knowledge/:splat  301
+# 2026-12-20 決定：重劃區站不拆分，留在 /taiwan-land-rezone/ 原路徑（保流量、保權重）
+# 因此「舊路徑 301 回首頁」已全部撤除，嚴禁再加回，否則 4 萬頁流量歸零
+
+# 商城（noindex，僅保留入口；Functions 已由 functions/shop/api 接管）
+/shop                   /shop/   301

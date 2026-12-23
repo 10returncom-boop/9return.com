@@ -1,0 +1,11 @@
+/* chart-2d v1 — 純 SVG 圖表卡片樣式（sale / leasing 等文章頁共用） */
+.c2dc{margin:0;padding:1rem 1.1rem 1.1rem;border-radius:18px;background:linear-gradient(165deg,#FFFFFF,#F4F7FA);border:1px solid rgba(21,34,48,.08);box-shadow:0 16px 30px -26px rgba(21,34,48,.5),inset 0 1px 0 #fff;color:#152230}
+.c2dc svg{width:100%;height:auto;display:block}
+.c2dc figcaption{margin-top:.6rem;font-size:.9rem;font-weight:700;color:#152230}
+.c2dc-tag{display:inline-block;margin-bottom:.5rem;padding:.2rem .55rem;border-radius:999px;background:rgba(47,111,158,.12);color:#2F6F9E;font-size:.72rem;font-weight:800;letter-spacing:.06em}
+.c2dgrid{display:grid;grid-template-columns:1fr 1fr;gap:1.3rem;margin:1.2rem 0 2rem}
+.c2dgrid .wide{grid-column:1 / -1}
+.c2dc-note{margin:.4rem 0 0;font-size:.84rem;line-height:1.8;color:#4E5F6D}
+[data-theme="dark"] .c2dc{background:linear-gradient(165deg,#1A2531,#141D27);border-color:rgba(255,255,255,.09)}
+[data-theme="dark"] .c2dc-note{color:#B9C7D2}
+@media(max-width:860px){.c2dgrid{grid-template-columns:1fr}}

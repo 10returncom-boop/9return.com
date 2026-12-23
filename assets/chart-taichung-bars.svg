@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 724" role="img" aria-label="台中 22 區中古大樓單價">
+<defs><linearGradient id="gA" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2f6fb3"/><stop offset="1" stop-color="#7fb2df"/></linearGradient><linearGradient id="gB" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#7fb2df" stop-opacity=".15"/><stop offset="1" stop-color="#2f6fb3" stop-opacity=".38"/></linearGradient><linearGradient id="gC" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c9a45a"/><stop offset="1" stop-color="#e6cf9a"/></linearGradient></defs>
+<rect width="980" height="724" fill="#f4f8fd"/>
+<text x="40" y="42" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="18" font-weight="800" fill="#0f2b45" text-anchor="start">台中 22 區中古電梯大樓單價：最貴與最便宜差 1.9 倍</text>
+<text x="40" y="66" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="12.5" font-weight="400" fill="#54697f" text-anchor="start">2026 年觀察區間中位值，單位萬元／坪，已假設車位分拆；非個案報價。</text>
+<line x1="40" y1="78" x2="940" y2="78" stroke="#c7d8ea" stroke-width="1.5"/>
+<text x="118" y="115" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="13" font-weight="400" fill="#0f2b45" text-anchor="end">西屯</text>
+<rect x="130" y="103" width="660" height="17" rx="8" fill="#e8f1fa"/>
+<rect x="130" y="103" width="635.2" height="17" rx="8" fill="#2f6fb3"/>
+<text x="757.25" y="116" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="11.5" font-weight="400" fill="#fff" text-anchor="end">38.5</text>
+<text x="118" y="141" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="13" font-weight="400" fill="#0f2b45" text-anchor="end">南屯</text>
+<rect x="130" y="129" width="660" height="17" rx="8" fill="#e8f1fa"/>
+<rect x="130" y="129" width="594.0" height="17" rx="8" fill="#2f6fb3"/>
+<text x="716.0" y="142" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="11.5" font-weight="400" fill="#fff" text-anchor="end">36.0</text>
+<text x="118" y="167" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="13" font-weight="400" fill="#0f2b45" text-anchor="end">西區</text>
+<rect x="130" y="155" width="660" height="17" rx="8" fill="#e8f1fa"/>
+<rect x="130" y="155" width="544.5" height="17" rx="8" fill="#2f6fb3"/>
+<text x="666.5" y="168" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="11.5" font-weight="400" fill="#fff" text-anchor="end">33.0</text>
+<text x="118" y="193" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="13" font-weight="400" fill="#0f2b45" text-anchor="end">北屯</text>
+<rect x="130" y="181" width="660" height="17" rx="8" fill="#e8f1fa"/>
+<rect x="130" y="181" width="544.5" height="17" rx="8" fill="#2f6fb3"/>
+<text x="666.5" y="194" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="11.5" font-weight="400" fill="#fff" text-anchor="end">33.0</text>
+<text x="118" y="219" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="13" font-weight="400" fill="#0f2b45" text-anchor="end">北區</text>
+<rect x="130" y="207" width="660" height="17" rx="8" fill="#e8f1fa"/>
+<rect x="130" y="207" width="486.8" height="17" rx="8" fill="#7fb2df"/>
+<text x="608.75" y="220" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="11.5" font-weight="400" fill="#fff" text-anchor="end">29.5</text>
+<text x="118" y="245" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="13" font-weight="400" fill="#0f2b45" text-anchor="end">南區</text>
+<rect x="130" y="233" width="660" height="17" rx="8" fill="#e8f1fa"/>
+<rect x="130" y="233" width="478.5" height="17" rx="8" fill="#7fb2df"/>
+<text x="600.5" y="246" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="11.5" font-weight="400" fill="#fff" text-anchor="end">29.0</text>
+<text x="118" y="271" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="13" font-weight="400" fill="#0f2b45" text-anchor="end">東區</text>
+<rect x="130" y="259" width="660" height="17" rx="8" fill="#e8f1fa"/>
+<rect x="130" y="259" width="462.0" height="17" rx="8" fill="#7fb2df"/>
+<text x="584.0" y="272" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="11.5" font-weight="400" fill="#fff" text-anchor="end">28.0</text>
+<text x="118" y="297" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="13" font-weight="400" fill="#0f2b45" text-anchor="end">烏日</text>
+<rect x="130" y="285" width="660" height="17" rx="8" fill="#e8f1fa"/>
+<rect x="130" y="285" width="429.0" height="17" rx="8" fill="#7fb2df"/>
+<text x="551.0" y="298" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="11.5" font-weight="400" fill="#fff" text-anchor="end">26.0</text>
+<text x="118" y="323" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="13" font-weight="400" fill="#0f2b45" text-anchor="end">中區</text>
+<rect x="130" y="311" width="660" height="17" rx="8" fill="#e8f1fa"/>
+<rect x="130" y="311" width="429.0" height="17" rx="8" fill="#7fb2df"/>
+<text x="551.0" y="324" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="11.5" font-weight="400" fill="#fff" text-anchor="end">26.0</text>
+<text x="118" y="349" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="13" font-weight="400" fill="#0f2b45" text-anchor="end">太平</text>
+<rect x="130" y="337" width="660" height="17" rx="8" fill="#e8f1fa"/>
+<rect x="130" y="337" width="420.8" height="17" rx="8" fill="#7fb2df"/>
+<text x="542.75" y="350" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="11.5" font-weight="400" fill="#fff" text-anchor="end">25.5</text>
+<text x="118" y="375" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="13" font-weight="400" fill="#0f2b45" text-anchor="end">大里</text>
+<rect x="130" y="363" width="660" height="17" rx="8" fill="#e8f1fa"/>
+<rect x="130" y="363" width="420.8" height="17" rx="8" fill="#7fb2df"/>
+<text x="542.75" y="376" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="11.5" font-weight="400" fill="#fff" text-anchor="end">25.5</text>
+<text x="118" y="401" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="13" font-weight="400" fill="#0f2b45" text-anchor="end">潭子</text>
+<rect x="130" y="389" width="660" height="17" rx="8" fill="#e8f1fa"/>
+<rect x="130" y="389" width="404.2" height="17" rx="8" fill="#7fb2df"/>
+<text x="526.25" y="402" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="11.5" font-weight="400" fill="#fff" text-anchor="end">24.5</text>
+<text x="118" y="427" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="13" font-weight="400" fill="#0f2b45" text-anchor="end">大雅</text>
+<rect x="130" y="415" width="660" height="17" rx="8" fill="#e8f1fa"/>
+<rect x="130" y="415" width="396.0" height="17" rx="8" fill="#dbe8f7"/>
+<text x="518.0" y="428" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="11.5" font-weight="400" fill="#0f2b45" text-anchor="end">24.0</text>
+<text x="118" y="453" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="13" font-weight="400" fill="#0f2b45" text-anchor="end">豐原</text>
+<rect x="130" y="441" width="660" height="17" rx="8" fill="#e8f1fa"/>
+<rect x="130" y="441" width="387.8" height="17" rx="8" fill="#dbe8f7"/>
+<text x="509.75" y="454" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="11.5" font-weight="400" fill="#0f2b45" text-anchor="end">23.5</text>
+<text x="118" y="479" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="13" font-weight="400" fill="#0f2b45" text-anchor="end">沙鹿</text>
+<rect x="130" y="467" width="660" height="17" rx="8" fill="#e8f1fa"/>
+<rect x="130" y="467" width="387.8" height="17" rx="8" fill="#dbe8f7"/>
+<text x="509.75" y="480" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="11.5" font-weight="400" fill="#0f2b45" text-anchor="end">23.5</text>
+<text x="118" y="505" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="13" font-weight="400" fill="#0f2b45" text-anchor="end">神岡</text>
+<rect x="130" y="493" width="660" height="17" rx="8" fill="#e8f1fa"/>
+<rect x="130" y="493" width="363.0" height="17" rx="8" fill="#dbe8f7"/>
+<text x="485.0" y="506" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="11.5" font-weight="400" fill="#0f2b45" text-anchor="end">22.0</text>
+<text x="118" y="531" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="13" font-weight="400" fill="#0f2b45" text-anchor="end">龍井</text>
+<rect x="130" y="519" width="660" height="17" rx="8" fill="#e8f1fa"/>
+<rect x="130" y="519" width="346.5" height="17" rx="8" fill="#dbe8f7"/>
+<text x="468.5" y="532" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="11.5" font-weight="400" fill="#0f2b45" text-anchor="end">21.0</text>
+<text x="118" y="557" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="13" font-weight="400" fill="#0f2b45" text-anchor="end">霧峰</text>
+<rect x="130" y="545" width="660" height="17" rx="8" fill="#e8f1fa"/>
+<rect x="130" y="545" width="346.5" height="17" rx="8" fill="#dbe8f7"/>
+<text x="468.5" y="558" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="11.5" font-weight="400" fill="#0f2b45" text-anchor="end">21.0</text>
+<text x="118" y="583" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="13" font-weight="400" fill="#0f2b45" text-anchor="end">清水</text>
+<rect x="130" y="571" width="660" height="17" rx="8" fill="#e8f1fa"/>
+<rect x="130" y="571" width="330.0" height="17" rx="8" fill="#dbe8f7"/>
+<text x="452.0" y="584" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="11.5" font-weight="400" fill="#0f2b45" text-anchor="end">20.0</text>
+<text x="118" y="609" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="13" font-weight="400" fill="#0f2b45" text-anchor="end">梧棲</text>
+<rect x="130" y="597" width="660" height="17" rx="8" fill="#e8f1fa"/>
+<rect x="130" y="597" width="330.0" height="17" rx="8" fill="#dbe8f7"/>
+<text x="452.0" y="610" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="11.5" font-weight="400" fill="#0f2b45" text-anchor="end">20.0</text>
+<text x="118" y="635" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="13" font-weight="400" fill="#0f2b45" text-anchor="end">大肚</text>
+<rect x="130" y="623" width="660" height="17" rx="8" fill="#e8f1fa"/>
+<rect x="130" y="623" width="330.0" height="17" rx="8" fill="#dbe8f7"/>
+<text x="452.0" y="636" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="11.5" font-weight="400" fill="#0f2b45" text-anchor="end">20.0</text>
+<text x="118" y="661" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="13" font-weight="400" fill="#0f2b45" text-anchor="end">后里</text>
+<rect x="130" y="649" width="660" height="17" rx="8" fill="#e8f1fa"/>
+<rect x="130" y="649" width="330.0" height="17" rx="8" fill="#dbe8f7"/>
+<text x="452.0" y="662" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="11.5" font-weight="400" fill="#0f2b45" text-anchor="end">20.0</text>
+<text x="40" y="698" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="12.5" font-weight="400" fill="#43596f" text-anchor="start">讀法：這是「行政區平均」，同一區內的七期與中古巷弄可差 1.5 倍以上；比價請用同社區同樓層帶。</text>
+</svg>

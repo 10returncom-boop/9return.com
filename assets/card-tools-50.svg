@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-label="50 種不動產試算工具：計算機、圖表與工具卡的 2D 插圖">
+<defs>
+  <linearGradient id="t50bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eef2f4"/><stop offset="1" stop-color="#dbe4e9"/></linearGradient>
+  <linearGradient id="t50scr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d4a63"/><stop offset="1" stop-color="#17334c"/></linearGradient>
+</defs>
+<rect width="640" height="400" fill="url(#t50bg)"/>
+<circle cx="96" cy="72" r="86" fill="#ffffff" opacity=".45"/>
+<circle cx="566" cy="330" r="70" fill="#ffffff" opacity=".35"/>
+<!-- 計算機 -->
+<g transform="translate(58,96)">
+  <rect x="0" y="0" width="196" height="248" rx="18" fill="#ffffff" stroke="#cfd8de" stroke-width="2"/>
+  <rect x="14" y="16" width="168" height="66" rx="10" fill="url(#t50scr)"/>
+  <text x="98" y="62" font-family="Georgia,serif" font-size="34" font-weight="700" fill="#9fd8e6" text-anchor="middle" letter-spacing="2">50</text>
+  <g fill="#e7dcc6">
+    <rect x="16" y="98" width="38" height="30" rx="7"/><rect x="62" y="98" width="38" height="30" rx="7"/><rect x="108" y="98" width="38" height="30" rx="7"/><rect x="154" y="98" width="28" height="30" rx="7"/>
+    <rect x="16" y="138" width="38" height="30" rx="7"/><rect x="62" y="138" width="38" height="30" rx="7"/><rect x="108" y="138" width="38" height="30" rx="7"/><rect x="154" y="138" width="28" height="30" rx="7"/>
+    <rect x="16" y="178" width="38" height="30" rx="7"/><rect x="62" y="178" width="38" height="30" rx="7"/><rect x="108" y="178" width="38" height="30" rx="7"/>
+  </g>
+  <rect x="154" y="178" width="28" height="70" rx="7" fill="#c79b45"/>
+  <rect x="16" y="216" width="130" height="32" rx="7" fill="#2f6b5c"/>
+</g>
+<!-- 工具卡格 -->
+<g transform="translate(292,70)">
+  <g>
+    <rect x="0" y="0" width="118" height="104" rx="12" fill="#ffffff" stroke="#d7dee3" stroke-width="2"/><rect x="0" y="0" width="118" height="7" rx="3" fill="#2f6b5c"/>
+    <path d="M28 74V50l18-14 18 14v24z" fill="none" stroke="#2f6b5c" stroke-width="4" stroke-linejoin="round"/><rect x="42" y="60" width="10" height="14" fill="#2f6b5c"/>
+  </g>
+  <g transform="translate(136,0)">
+    <rect x="0" y="0" width="118" height="104" rx="12" fill="#ffffff" stroke="#d7dee3" stroke-width="2"/><rect x="0" y="0" width="118" height="7" rx="3" fill="#c79b45"/>
+    <rect x="26" y="60" width="14" height="24" fill="#c79b45"/><rect x="48" y="46" width="14" height="38" fill="#b08636"/><rect x="70" y="32" width="14" height="52" fill="#8a6a2f"/>
+  </g>
+  <g transform="translate(0,122)">
+    <rect x="0" y="0" width="118" height="104" rx="12" fill="#ffffff" stroke="#d7dee3" stroke-width="2"/><rect x="0" y="0" width="118" height="7" rx="3" fill="#8c4a38"/>
+    <circle cx="42" cy="58" r="20" fill="none" stroke="#8c4a38" stroke-width="4"/><path d="M56 72l14 14" stroke="#8c4a38" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(136,122)">
+    <rect x="0" y="0" width="118" height="104" rx="12" fill="#ffffff" stroke="#d7dee3" stroke-width="2"/><rect x="0" y="0" width="118" height="7" rx="3" fill="#2f5d7c"/>
+    <rect x="26" y="34" width="66" height="42" rx="6" fill="none" stroke="#2f5d7c" stroke-width="4"/><path d="M26 48h66" stroke="#2f5d7c" stroke-width="4"/><circle cx="38" cy="64" r="4" fill="#2f5d7c"/>
+  </g>
+</g>
+</svg>

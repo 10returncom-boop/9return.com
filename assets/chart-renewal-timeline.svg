@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 420" role="img" aria-label="危老條例時程獎勵遞減時間軸">
+<defs><linearGradient id="gA" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2f6fb3"/><stop offset="1" stop-color="#7fb2df"/></linearGradient><linearGradient id="gB" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#7fb2df" stop-opacity=".15"/><stop offset="1" stop-color="#2f6fb3" stop-opacity=".38"/></linearGradient><linearGradient id="gC" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c9a45a"/><stop offset="1" stop-color="#e6cf9a"/></linearGradient></defs>
+<rect width="980" height="420" fill="#f4f8fd"/>
+<text x="40" y="42" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="18" font-weight="800" fill="#0f2b45" text-anchor="start">危老時程獎勵：從 10% 一路歸零，2027 落日前的三種走法</text>
+<text x="40" y="66" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="12.5" font-weight="400" fill="#54697f" text-anchor="start">2017 公布上路至今的獎勵變化，以及 2025 歸零、2026 修法、2027 原定落日三個節點。</text>
+<line x1="40" y1="78" x2="940" y2="78" stroke="#c7d8ea" stroke-width="1.5"/>
+<rect x="86.0" y="135.7" width="8" height="8" rx="2" fill="#c9a45a"/>
+<path d="M90.0,141.7 H296.2 V163.3" fill="none" stroke="#2f6fb3" stroke-width="3"/>
+<rect x="292.2" y="157.3" width="8" height="8" rx="2" fill="#c9a45a"/>
+<path d="M296.2,163.3 H365.0 V185.0" fill="none" stroke="#2f6fb3" stroke-width="3"/>
+<rect x="361.0" y="179.0" width="8" height="8" rx="2" fill="#c9a45a"/>
+<path d="M365.0,185.0 H433.8 V206.7" fill="none" stroke="#2f6fb3" stroke-width="3"/>
+<rect x="429.8" y="200.7" width="8" height="8" rx="2" fill="#c9a45a"/>
+<path d="M433.8,206.7 H502.5 V228.3" fill="none" stroke="#2f6fb3" stroke-width="3"/>
+<rect x="498.5" y="222.3" width="8" height="8" rx="2" fill="#c9a45a"/>
+<path d="M502.5,228.3 H640.0 V250.0" fill="none" stroke="#2f6fb3" stroke-width="3"/>
+<rect x="636.0" y="244.0" width="8" height="8" rx="2" fill="#c9a45a"/>
+<rect x="90" y="250.0" width="550" height="0.0" fill="none"/>
+<text x="90.0" y="272" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="11.5" font-weight="400" fill="#3f5a74" text-anchor="middle">2017</text>
+<text x="227.5" y="272" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="11.5" font-weight="400" fill="#3f5a74" text-anchor="middle">2019</text>
+<text x="365.0" y="272" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="11.5" font-weight="400" fill="#3f5a74" text-anchor="middle">2021</text>
+<text x="502.5" y="272" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="11.5" font-weight="400" fill="#3f5a74" text-anchor="middle">2023</text>
+<text x="640.0" y="272" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="11.5" font-weight="400" fill="#3f5a74" text-anchor="middle">2025</text>
+<text x="76" y="145.66666666666669" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="11" font-weight="400" fill="#8aa2b8" text-anchor="end">10%</text>
+<text x="76" y="254.0" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="11" font-weight="400" fill="#8aa2b8" text-anchor="end">0%</text>
+<text x="40" y="300" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="12.5" font-weight="400" fill="#0f2b45" text-anchor="800">時程獎勵</text>
+<rect x="670" y="110" width="270" height="86" rx="12" fill="#dbe8f7" stroke="#cfdcea"/>
+<text x="686" y="134" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="12.5" font-weight="400" fill="#2f6fb3" text-anchor="800">2025/05/12</text>
+<text x="686" y="156" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="13.5" font-weight="800" fill="#0f2b45" text-anchor="start">時程獎勵歸零</text>
+<text x="686" y="174" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="10.8" font-weight="400" fill="#43596f" text-anchor="start">只剩規模獎勵（200㎡ 起 2%，每 10</text>
+<text x="686" y="189" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="10.8" font-weight="400" fill="#43596f" text-anchor="start">0㎡ +0.5%，上限 10%，1,800</text>
+<rect x="670" y="206" width="270" height="86" rx="12" fill="#fffbe9" stroke="#cfdcea"/>
+<text x="686" y="230" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="12.5" font-weight="400" fill="#6b5a1e" text-anchor="800">2026/07/16</text>
+<text x="686" y="252" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="13.5" font-weight="800" fill="#0f2b45" text-anchor="start">政院通過修正草案</text>
+<text x="686" y="270" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="10.8" font-weight="400" fill="#43596f" text-anchor="start">刪 2027/5/31 落日、更名「重建修</text>
+<text x="686" y="285" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="10.8" font-weight="400" fill="#43596f" text-anchor="start">繕促進條例」、新增全案管理</text>
+<rect x="670" y="302" width="270" height="86" rx="12" fill="#fdeeea" stroke="#cfdcea"/>
+<text x="686" y="326" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="12.5" font-weight="400" fill="#2f6fb3" text-anchor="800">2027/05/31</text>
+<text x="686" y="348" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="13.5" font-weight="800" fill="#0f2b45" text-anchor="start">原定落日</text>
+<text x="686" y="366" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="10.8" font-weight="400" fill="#43596f" text-anchor="start">若草案未完成立法，危老條例將屆期失效——這</text>
+<text x="686" y="381" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="10.8" font-weight="400" fill="#43596f" text-anchor="start">是現在送件最大的時間風險</text>
+<text x="40" y="392" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="12.5" font-weight="400" fill="#43596f" text-anchor="start">結論：時程獎勵已經結束，現在能拿的是規模、耐震、綠建築與原容積獎勵——先算獎勵總量，再決定走危老還是都更。</text>
+</svg>

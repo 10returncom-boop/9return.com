@@ -1,0 +1,230 @@
+/* ==========================================================
+   全站表格自適應可讀（table-fit.css）2026-12-23
+   目的：多欄表格在手機不再被擠成一字一行，改為保底寬度 + 橫向滑動
+   與 v10.css 的 .tbl-scroll 規則一致（斷點 760px），可安全疊加
+   ========================================================== */
+.tbl-scroll{
+  overflow-x:auto;
+  -webkit-overflow-scrolling:touch;
+  max-width:100%;
+  padding-bottom:.3rem;
+  border-radius:14px;
+}
+.tbl-scroll>table{margin:0}
+.tbl-scroll>table th,
+.tbl-scroll>table td{overflow-wrap:anywhere;word-break:normal}
+
+/* 可橫向滑動時的右側漸層提示 + 捲軸 */
+.tbl-scroll.is-scrollable{
+  background:linear-gradient(to left,rgba(0,0,0,.07),rgba(0,0,0,0) 26px) right center/26px 100% no-repeat;
+}
+.tbl-scroll::-webkit-scrollbar{height:8px}
+.tbl-scroll::-webkit-scrollbar-thumb{background:#cbbfa8;border-radius:4px}
+.tbl-scroll::-webkit-scrollbar-track{background:rgba(0,0,0,.04);border-radius:4px}
+.tbl-scroll{scrollbar-width:thin;scrollbar-color:#cbbfa8 rgba(0,0,0,.04)}
+
+@media(max-width:760px){
+  .tbl-scroll.is-scrollable::before{
+    content:"← 左右滑動看完整表格 →";
+    display:block;font-size:.72rem;font-weight:600;color:#9a8f79;
+    padding:.2rem 0 .45rem;letter-spacing:.02em;
+  }
+  .tbl-scroll>table{min-width:520px;width:100%}
+  .tbl-scroll>table th,
+  .tbl-scroll>table td{font-size:.78rem;padding:.5rem .55rem;line-height:1.65}
+  .tbl-scroll>table th{white-space:nowrap}
+}
+@media(max-width:560px){
+  .tbl-scroll>table{min-width:500px}
+  .tbl-scroll>table th,
+  .tbl-scroll>table td{font-size:.76rem;padding:.45rem .5rem}
+}
+/* 列印時不滾動、不裁切 */
+@media print{
+  .tbl-scroll{overflow:visible!important;background:none!important}
+  .tbl-scroll>table{min-width:0!important;width:100%!important}
+  .tbl-scroll>table th,
+  .tbl-scroll>table td{font-size:9pt!important;padding:3pt 4pt!important}
+}
+
+
+/* ==========================================================
+   全站表格多顏色主題（2026-12-23）
+   六色循環表頭 + 首欄色條 + 斑馬列 + 正負值著色
+   ========================================================== */
+:root{
+  --tt-a:#23443C;   /* 深墨綠 */
+  --tt-b:#8A6A2F;   /* 赭金 */
+  --tt-c:#8C4A38;   /* 磚紅 */
+  --tt-d:#2F5D7C;   /* 靛藍 */
+  --tt-e:#5B4A6B;   /* 紫灰 */
+  --tt-f:#4F5B32;   /* 橄欖 */
+  --tt-txt:#FFF9EF;
+  --tt-stripe:rgba(35,68,60,.045);
+  --tt-hover:rgba(199,155,69,.13);
+}
+
+/* 表頭：每欄一色（只作用在有 th 的資料表，版面用表格不受影響） */
+table:has(th) > thead > tr > th,
+table:has(th) > tbody > tr:first-child > th,
+table:has(th) > tr:first-child > th{
+  color:var(--tt-txt) !important;
+  font-weight:800 !important;
+  letter-spacing:.02em;
+  border-bottom:2px solid rgba(0,0,0,.18) !important;
+  border-right:1px solid rgba(255,255,255,.14);
+}
+table:has(th) > thead > tr > th:nth-child(6n+1),
+table:has(th) > tbody > tr:first-child > th:nth-child(6n+1),
+table:has(th) > tr:first-child > th:nth-child(6n+1){background:var(--tt-a) !important}
+table:has(th) > thead > tr > th:nth-child(6n+2),
+table:has(th) > tbody > tr:first-child > th:nth-child(6n+2),
+table:has(th) > tr:first-child > th:nth-child(6n+2){background:var(--tt-b) !important}
+table:has(th) > thead > tr > th:nth-child(6n+3),
+table:has(th) > tbody > tr:first-child > th:nth-child(6n+3),
+table:has(th) > tr:first-child > th:nth-child(6n+3){background:var(--tt-c) !important}
+table:has(th) > thead > tr > th:nth-child(6n+4),
+table:has(th) > tbody > tr:first-child > th:nth-child(6n+4),
+table:has(th) > tr:first-child > th:nth-child(6n+4){background:var(--tt-d) !important}
+table:has(th) > thead > tr > th:nth-child(6n+5),
+table:has(th) > tbody > tr:first-child > th:nth-child(6n+5),
+table:has(th) > tr:first-child > th:nth-child(6n+5){background:var(--tt-e) !important}
+table:has(th) > thead > tr > th:nth-child(6n),
+table:has(th) > tbody > tr:first-child > th:nth-child(6n),
+table:has(th) > tr:first-child > th:nth-child(6n){background:var(--tt-f) !important}
+
+/* 首欄色條：與列序六色循環，形成左側色彩索引 */
+table:has(th) > tbody > tr > td:first-child,
+table:has(th) > tr > td:first-child{
+  border-left:3px solid transparent;
+  font-weight:600;
+}
+table:has(th) > tbody > tr:nth-child(6n+1) > td:first-child{border-left-color:var(--tt-a)}
+table:has(th) > tbody > tr:nth-child(6n+2) > td:first-child{border-left-color:var(--tt-b)}
+table:has(th) > tbody > tr:nth-child(6n+3) > td:first-child{border-left-color:var(--tt-c)}
+table:has(th) > tbody > tr:nth-child(6n+4) > td:first-child{border-left-color:var(--tt-d)}
+table:has(th) > tbody > tr:nth-child(6n+5) > td:first-child{border-left-color:var(--tt-e)}
+table:has(th) > tbody > tr:nth-child(6n) > td:first-child{border-left-color:var(--tt-f)}
+
+/* 斑馬列與 hover */
+table:has(th) > tbody > tr:nth-child(even) > td{background:var(--tt-stripe)}
+table:has(th) > tbody > tr:hover > td{background:var(--tt-hover);transition:background .16s}
+
+/* 數值欄（JS 判定）與正負值 */
+table td.tt-num{text-align:right;font-variant-numeric:tabular-nums;font-feature-settings:"tnum" 1;white-space:nowrap}
+table td.tt-pos{color:#256243;font-weight:800}
+table td.tt-neg{color:#A13724;font-weight:800}
+
+/* 儲存格內距略增，六色表頭更好讀 */
+table:has(th) > thead > tr > th,
+table:has(th) > tr:first-child > th{padding-top:.62rem;padding-bottom:.62rem}
+
+/* 列印：回到白底黑字 */
+@media print{
+  table:has(th) > thead > tr > th,
+  table:has(th) > tr:first-child > th,
+  table:has(th) > tbody > tr > td{background:#fff !important;color:#000 !important;border-color:#bbb !important}
+  table:has(th) > tbody > tr > td:first-child{border-left-color:#bbb !important}
+}
+
+/* 手機：縮小表頭字級、保留色帶 */
+@media(max-width:760px){
+  table:has(th) > thead > tr > th,
+  table:has(th) > tr:first-child > th{font-size:.74rem !important;padding:.48rem .5rem !important}
+  table:has(th) > tbody > tr > td:first-child{border-left-width:2px}
+}
+
+/* ==========================================================
+   手機表格卡片化（2026-12-23 追加）
+   <=760px 三欄以上資料表不再橫向滑動，改為一列一張卡
+   表頭欄名 → 卡片內小標籤（data-label）；首欄 → 卡片標題
+   ========================================================== */
+@media(max-width:760px){
+  /* 卡片化的表：關掉橫滑容器與提示 */
+  .tbl-scroll:has(> table.tf-stackable){overflow:visible!important}
+  .tbl-scroll:has(> table.tf-stackable).is-scrollable{
+    background:none!important;
+  }
+  .tbl-scroll.is-scrollable:has(> table.tf-stackable)::before{content:none!important}
+
+  table.tf-stackable{
+    display:block!important;
+    min-width:0!important;
+    width:100%!important;
+    border:none!important;
+    background:none!important;
+    box-shadow:none!important;
+  }
+  table.tf-stackable>thead{display:none!important}
+  table.tf-stackable>tbody{display:block!important;width:100%}
+  table.tf-stackable>tbody>tr.tf-headrow{display:none!important}
+
+  table.tf-stackable>tbody>tr{
+    display:block!important;
+    background:#fff;
+    border:1px solid #E6DCC9;
+    border-left:4px solid var(--tt-a);
+    border-radius:14px;
+    margin:0 0 .68rem;
+    padding:.52rem 0 .4rem;
+    box-shadow:0 2px 8px rgba(35,68,60,.06);
+    overflow:hidden;
+  }
+  table.tf-stackable>tbody>tr:nth-child(6n+1){border-left-color:var(--tt-a)}
+  table.tf-stackable>tbody>tr:nth-child(6n+2){border-left-color:var(--tt-b)}
+  table.tf-stackable>tbody>tr:nth-child(6n+3){border-left-color:var(--tt-c)}
+  table.tf-stackable>tbody>tr:nth-child(6n+4){border-left-color:var(--tt-d)}
+  table.tf-stackable>tbody>tr:nth-child(6n+5){border-left-color:var(--tt-e)}
+  table.tf-stackable>tbody>tr:nth-child(6n){border-left-color:var(--tt-f)}
+
+  /* 卡片標題（原首欄） */
+  table.tf-stackable>tbody>tr>td:first-child{
+    display:block!important;
+    border:none!important;
+    border-bottom:1px dashed #EDE3D2!important;
+    background:none!important;
+    padding:.18rem .85rem .5rem!important;
+    margin:0 0 .3rem;
+    font-size:.92rem!important;
+    font-weight:800!important;
+    line-height:1.5;
+    color:#2B2A26;
+    white-space:normal!important;
+  }
+  table.tf-stackable>tbody>tr>td:first-child::before{display:none!important}
+
+  /* 其餘欄位：左右兩欄式（標籤／數值） */
+  table.tf-stackable>tbody>tr>td{
+    display:flex!important;
+    align-items:flex-start;
+    gap:.6rem;
+    border:none!important;
+    background:none!important;
+    padding:.34rem .85rem!important;
+    font-size:.82rem!important;
+    line-height:1.6;
+    white-space:normal!important;
+    text-align:left!important;
+  }
+  table.tf-stackable>tbody>tr>td::before{
+    content:attr(data-label);
+    flex:0 0 5.4em;
+    max-width:5.4em;
+    color:#8E2721;
+    font-weight:700;
+    font-size:.74rem;
+    line-height:1.75;
+    letter-spacing:.01em;
+  }
+  /* 數值欄在卡片內靠右對齊，方便上下比對 */
+  table.tf-stackable>tbody>tr>td.tt-num{
+    justify-content:flex-start;
+    font-variant-numeric:tabular-nums;
+  }
+  table.tf-stackable>tbody>tr>td.tt-pos::before,
+  table.tf-stackable>tbody>tr>td.tt-neg::before{color:inherit!important}
+}
+@media(max-width:400px){
+  table.tf-stackable>tbody>tr>td::before{flex:0 0 4.6em;max-width:4.6em;font-size:.72rem}
+  table.tf-stackable>tbody>tr>td{padding:.3rem .7rem!important;font-size:.8rem!important}
+}

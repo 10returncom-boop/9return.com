@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 400" role="img" aria-label="買方交易成本結構">
+<defs><linearGradient id="gA" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2f6fb3"/><stop offset="1" stop-color="#7fb2df"/></linearGradient><linearGradient id="gB" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#7fb2df" stop-opacity=".15"/><stop offset="1" stop-color="#2f6fb3" stop-opacity=".38"/></linearGradient><linearGradient id="gC" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c9a45a"/><stop offset="1" stop-color="#e6cf9a"/></linearGradient></defs>
+<rect width="980" height="400" fill="#f4f8fd"/>
+<text x="40" y="42" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="18" font-weight="800" fill="#0f2b45" text-anchor="start">買方交易成本結構：以 1,000 萬成交、貸 7 成為例</text>
+<text x="40" y="66" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="12.5" font-weight="400" fill="#54697f" text-anchor="start">比重為「買方現金支出」的相對占比，實際金額依評定現值、貸款條件與服務費率而異。</text>
+<line x1="40" y1="78" x2="940" y2="78" stroke="#c7d8ea" stroke-width="1.5"/>
+<path d="M250.0,132.0 A118,118 0 0 1 345.5,319.4 L305.0,290.0 A68,68 0 0 0 250.0,182.0 Z" fill="#2f6fb3" stroke="#f4f8fd" stroke-width="2"/>
+<path d="M345.5,319.4 A118,118 0 0 1 154.5,319.4 L195.0,290.0 A68,68 0 0 0 305.0,290.0 Z" fill="#7fb2df" stroke="#f4f8fd" stroke-width="2"/>
+<path d="M154.5,319.4 A118,118 0 0 1 137.8,213.5 L185.3,229.0 A68,68 0 0 0 195.0,290.0 Z" fill="#3f8f6f" stroke="#f4f8fd" stroke-width="2"/>
+<path d="M137.8,213.5 A118,118 0 0 1 180.6,154.5 L210.0,195.0 A68,68 0 0 0 185.3,229.0 Z" fill="#c9a45a" stroke="#f4f8fd" stroke-width="2"/>
+<path d="M180.6,154.5 A118,118 0 0 1 250.0,132.0 L250.0,182.0 A68,68 0 0 0 210.0,195.0 Z" fill="#9fb3c9" stroke="#f4f8fd" stroke-width="2"/>
+<text x="250" y="248" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="20" font-weight="900" fill="#0f2b45" text-anchor="middle">約 45 萬</text>
+<text x="250" y="270" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="11.5" font-weight="400" fill="#54697f" text-anchor="middle">1,000 萬案例</text>
+<rect x="450" y="117" width="16" height="16" rx="5" fill="#2f6fb3"/>
+<text x="476" y="130" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="13.5" font-weight="400" fill="#0f2b45" text-anchor="800">契稅</text>
+<text x="700" y="130" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="13.5" font-weight="400" fill="#2f6fb3" text-anchor="800">35%</text>
+<text x="760" y="130" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="12.5" font-weight="400" fill="#54697f" text-anchor="start">約 15.8 萬</text>
+<rect x="450" y="151" width="16" height="16" rx="5" fill="#7fb2df"/>
+<text x="476" y="164" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="13.5" font-weight="400" fill="#0f2b45" text-anchor="800">仲介服務費</text>
+<text x="700" y="164" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="13.5" font-weight="400" fill="#2f6fb3" text-anchor="800">30%</text>
+<text x="760" y="164" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="12.5" font-weight="400" fill="#54697f" text-anchor="start">約 13.5 萬</text>
+<rect x="450" y="185" width="16" height="16" rx="5" fill="#3f8f6f"/>
+<text x="476" y="198" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="13.5" font-weight="400" fill="#0f2b45" text-anchor="800">代書費</text>
+<text x="700" y="198" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="13.5" font-weight="400" fill="#2f6fb3" text-anchor="800">15%</text>
+<text x="760" y="198" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="12.5" font-weight="400" fill="#54697f" text-anchor="start">約 6.8 萬</text>
+<rect x="450" y="219" width="16" height="16" rx="5" fill="#c9a45a"/>
+<text x="476" y="232" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="13.5" font-weight="400" fill="#0f2b45" text-anchor="800">規費與印花稅</text>
+<text x="700" y="232" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="13.5" font-weight="400" fill="#2f6fb3" text-anchor="800">10%</text>
+<text x="760" y="232" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="12.5" font-weight="400" fill="#54697f" text-anchor="start">約 4.5 萬</text>
+<rect x="450" y="253" width="16" height="16" rx="5" fill="#9fb3c9"/>
+<text x="476" y="266" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="13.5" font-weight="400" fill="#0f2b45" text-anchor="800">貸款相關費用</text>
+<text x="700" y="266" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="13.5" font-weight="400" fill="#2f6fb3" text-anchor="800">10%</text>
+<text x="760" y="266" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="12.5" font-weight="400" fill="#54697f" text-anchor="start">約 4.5 萬</text>
+<text x="40" y="384" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="12.5" font-weight="400" fill="#43596f" text-anchor="start">結論：買方現金支出裡，真正的大項是契稅與服務費；殺價 1% 等於省下 10 萬，比計較代書費有效得多。</text>
+</svg>
