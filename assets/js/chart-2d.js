@@ -17,8 +17,18 @@
       return { name: g.slice(0, i), values: num(g.slice(i + 1).replace(/,/g, '|')) };
     });
   }
+  function cleanPoints(str) {
+    var arr = String(str || '').trim().split(/\s+/), out = [];
+    for (var i = 0; i < arr.length; i++) {
+      var pr = arr[i].split(',');
+      var x = parseFloat(pr[0]), y = parseFloat(pr[1]);
+      if (isFinite(x) && isFinite(y)) out.push(x + ',' + y);
+    }
+    return out.join(' ');
+  }
   function el(tag, attrs, inner) {
     var a = '';
+    if (attrs && typeof attrs.points !== 'undefined') attrs.points = cleanPoints(attrs.points);
     for (var k in attrs) a += ' ' + k + '="' + attrs[k] + '"';
     return '<' + tag + a + '>' + (inner || '') + '</' + tag + '>';
   }
@@ -142,7 +152,12 @@
 
   /* ---------- 雷達 ---------- */
   function radar(cfg) {
-    var L = labs(cfg.labels), V = num(cfg.values), W = 640, H = 400, cx = 300, cy = 200, R = 130, n = L.length, mx = Math.max.apply(null, V) * 1.1, out = '';
+    var L = labs(cfg.labels), V = num(cfg.values), W = 640, H = 400, cx = 300, cy = 200, R = 130, n = L.length, out = '';
+    if (!n) return svgWrap(W, H, '', cfg.title);
+    while (V.length < n) V.push(0);
+    V = V.slice(0, n).map(function (v) { return isFinite(v) ? v : 0; });
+    var mx = Math.max.apply(null, V) * 1.1;
+    if (!isFinite(mx) || mx <= 0) mx = 1;
     for (var ring = 1; ring <= 4; ring++) {
       var pts = [];
       for (var i = 0; i < n; i++) {
@@ -166,7 +181,7 @@
 
   /* ---------- 散佈 ---------- */
   function scatter(cfg) {
-    var pts = (cfg.points || '').split(';').filter(Boolean).map(function (p) { var a = p.split(','); return [parseFloat(a[0]), parseFloat(a[1])]; });
+    var pts = (cfg.points || '').split(';').filter(Boolean).map(function (p) { var a = p.split(','); return [parseFloat(a[0]), parseFloat(a[1])]; }).filter(function (p) { return isFinite(p[0]) && isFinite(p[1]); });
     var W = 640, H = 380, L0 = 62, R = 26, T = 28, B = 56, pw = W - L0 - R, ph = H - T - B;
     var xs = pts.map(function (p) { return p[0]; }), ys = pts.map(function (p) { return p[1]; });
     var x0 = Math.min.apply(null, xs) * .95, x1 = Math.max.apply(null, xs) * 1.05;
