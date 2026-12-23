@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html><head><title>body x=0 w=1425 | .v10-header x=0 w=1425 | .v10-header-in x=113 w=1200 | .v10-nav x=277 w=397 | .v10-hact x=699 w=192 | .ss-rail x=0 w=224</title></head><body style="margin:0">
+<iframe id="f" src="tools/index.html" style="width:1440px;height:900px;border:0"></iframe>
+<script>
+setTimeout(function(){
+ try{
+  var d=document.getElementById('f').contentDocument;
+  function r(sel){var e=d.querySelector(sel); if(!e) return sel+'=無'; var b=e.getBoundingClientRect(); return sel+' x='+Math.round(b.left)+' w='+Math.round(b.width);}
+  document.title=[r('body'),r('.v10-header'),r('.v10-header-in'),r('.v10-nav'),r('.v10-hact'),r('.ss-rail')].join(' | ');
+ }catch(e){document.title='ERR '+e.message}
+},4000);
+</script></body></html>

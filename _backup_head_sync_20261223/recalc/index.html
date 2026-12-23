@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小九試算｜不動產 × 財務管理 113 種專業試算工具</title>
+<meta name="description" content="史上最完整的專業試算網站：60 種不動產試算（房貸、購屋、稅務、投資槓桿、坪數建物、持有管理）與 53 種財務管理試算（儲蓄、投資、退休、貸款、稅務、財務分析），每支工具皆可實際計算並附圖表視覺化，響應式設計（RWD）、離線使用。">
+<meta name="keywords" content="房貸試算,購屋能力,複利計算,退休規劃,所得稅,不動產投資,財務分析,台灣不動產,小九試算">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="theme-color" content="#0D5C7A">
+<link rel="canonical" href="https://9return.com/recalc/">
+
+<!-- Open Graph -->
+<meta property="og:title" content="小九試算｜不動產 × 財務管理 113 種專業試算工具"/>
+<meta property="og:description" content="60 種不動產試算 + 53 種財務管理試算，輸入參數立即得到結果與圖表視覺化。"/>
+<meta property="og:type" content="website"/>
+<meta property="og:url" content="https://9return.com/recalc/"/>
+<meta property="og:locale" content="zh_TW"/>
+<meta property="og:site_name" content="9return.com"/>
+<meta property="og:image" content="https://9return.com/recalc/img/og-recalc.jpg"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta property="og:image:alt" content="小九試算 — 不動產 × 財務管理 113 種專業試算工具，上升折線圖與柱狀圖可視化">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="小九試算｜113 種專業試算工具"/>
+<meta name="twitter:description" content="房貸、複利、退休、稅務一站式試算，附圖表視覺化。"/>
+<meta name="twitter:image" content="https://9return.com/recalc/img/og-recalc.jpg"/>
+
+<!-- JSON-LD 結構化資料：WebSite + WebApplication + FAQ (AEO/GEO) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "9return.com 小九試算",
+  "url": "https://9return.com/recalc/",
+  "description": "不動產 × 財務管理 113 種專業試算工具",
+  "inLanguage": "zh-Hant",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://9return.com/recalc/#/list?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "小九試算",
+  "url": "https://9return.com/recalc/",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Web",
+  "browserRequirements": "現代瀏覽器",
+  "description": "提供 113 種不動產與財務管理試算工具，包含房貸攤還、購屋能力、複利成長、退休規劃、稅務計算等，輸入參數立即得到結果與圖表視覺化。",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "TWD" },
+  "featureList": [
+    "60 種不動產試算：房貸、購屋、稅務、投資槓桿、坪數建物、持有管理",
+    "53 種財務管理試算：儲蓄、投資、退休、貸款、稅務、財務分析",
+    "ECharts 圖表視覺化",
+    "響應式設計 RWD",
+    "離線可用"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "小九試算提供哪些試算工具？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "小九試算提供 113 種專業試算工具，分為兩大領域：不動產類 60 種（房貸試算、購屋規劃、投資槓桿、稅務費用、坪數建物、持有管理）與財務管理類 53 種（存款儲蓄、預算記帳、貸款負債、保險規劃、退休規劃、投資理財、財務分析、稅務試算）。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "房貸本息均攤怎麼計算？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "本息均攤（等额本息）是每個月償還固定金額，包含本金與利息。使用小九試算的房貸本息均攤試算工具，輸入貸款金額、年限與年利率，即可立即算出每月還款金額、總繳利息與歷年本金利息結構圖表。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "複利與單利有什麼差異？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "單利只對本金計算利息，複利則將每期利息滾入本金繼續計息。長期投資下複利效果驚人。使用複利試算工具可比較兩者差異，並依不同複利頻率（每月、每季、每年）計算期末本利和。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "試算結果可以做為投資依據嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "小九試算的試算結果僅供參考與教育用途，不構成任何投資、財務或稅務建議。實際利率、稅率與法規請以官方公告與專業人士意見為準。"
+      }
+    }
+  ]
+}
+</script>
+
+<link rel="icon" type="image/svg+xml" href="../recalc/assets/favicon.svg">
+<link rel="stylesheet" href="../assets/css/header-shared.css">
+<link rel="stylesheet" href="../assets/css/footer-shared.css">
+
+<link rel="stylesheet" href="../recalc/assets/css/main.css">
+<style>
+.hero{background-image:linear-gradient(to right,#ffffff 0%,#f3f8ff 52%,rgba(243,248,255,0) 78%),url("img/bg.webp");background-size:auto,cover;background-position:0 0,right center;background-repeat:no-repeat,no-repeat;background-color:#f6faff;min-height:400px}
+@media(max-width:640px){.hero{background-image:linear-gradient(to bottom,rgba(255,255,255,.88) 0%,rgba(243,248,255,.7) 100%),url("img/bg.webp");background-size:auto,cover;background-position:0 0,center center;min-height:300px}}
+.domain-card{background:linear-gradient(135deg,#eaf3ff 0%,#ffffff 55%,#f3f9ff 100%);box-shadow:0 10px 26px rgba(96,148,216,.18),0 2px 6px rgba(96,148,216,.10)}
+.domain-card:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(96,148,216,.28)}
+/* 分類下拉選單（取代日夜切換） */
+.head-dd{position:relative}
+.head-dd-menu{position:absolute;right:0;top:calc(100% + 8px);display:none;flex-direction:column;gap:2px;min-width:210px;max-width:min(240px,calc(100vw - 24px));max-height:min(60vh,520px);overflow-y:auto;padding:8px;background:var(--surface);border:1px solid var(--border);border-radius:12px;box-shadow:var(--shadow-lg);z-index:300}
+.head-dd.open .head-dd-menu{display:flex}
+.head-dd-menu .dd-head{font-size:11px;font-weight:700;letter-spacing:.14em;color:var(--text-3);padding:6px 10px 4px;text-transform:uppercase}
+.head-dd-menu .dd-item{display:flex;align-items:center;gap:9px;padding:8px 10px;border-radius:8px;font-size:13px;color:var(--text-2);text-decoration:none;transition:background .15s,color .15s}
+.head-dd-menu .dd-item:hover{background:var(--surface-2);color:var(--primary)}
+.head-dd-menu .dd-item .dd-ic{width:16px;height:16px;flex:none;opacity:.85}
+.head-dd-menu .dd-item .dd-cnt{margin-left:auto;font-size:11px;color:var(--text-3);flex:none}
+.cat-dd-btn{display:inline-flex;align-items:center;gap:6px}
+.cat-dd-label{font-size:13px;font-weight:600;white-space:nowrap}
+.cat-dd-chev{width:14px;height:14px;flex:none;transition:transform .18s}
+.head-dd.open .cat-dd-chev{transform:rotate(180deg)}
+/* topbar 漢堡選單鈕 */
+.topbar-menu{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:10px;background:var(--surface-2,rgba(0,0,0,.04));border:1px solid var(--border,rgba(0,0,0,.08));cursor:pointer;flex:none}
+.topbar-menu svg{width:20px;height:20px;stroke:var(--text-1,#333)}
+.topbar-menu:hover{background:rgba(13,92,122,.08)}
+</style>
+<script>
+/* 白天模式固定（已移除黑夜模式） */
+(function () { document.documentElement.setAttribute('data-theme', 'light'); })();
+</script>
+<script>/* 9r-local-preview */(function(){if(location.protocol!=="file:")return;var P="../";function f(){var as=document.querySelectorAll('a[href^="/"]');for(var i=0;i<as.length;i++){var h=as[i].getAttribute("href");if(h.slice(0,2)==="//")continue;var p=h.slice(1);if(p===""||p.slice(-1)==="/")p+="index.html";as[i].setAttribute("href",P+p);}}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",f);else f();})();</script>
+<link rel="stylesheet" href="../assets/css/topic-tabs.css">
+</head>
+<body data-root="../">
+<div id="v10SharedHead">
+<header class="v10-header">
+  <div class="v10-header-in">
+    <a class="v10-brand" href="../index.html" aria-label="九回 9Return 首頁">
+      <span class="v10-mark">九</span>
+      <span class="v10-brand-tx"><b>九回</b><span>9Return</span></span>
+    </a>
+    <nav class="v10-nav" aria-label="主要導覽"><a href="../transaction-price-database/index.html" title="小九說市｜區段行情與實價資料庫" data-col="c1">小九說市</a><a href="../sale/index.html" title="小九出行｜買賣八步與費用表" data-col="c1">小九出行</a><a href="../land-development-handbook/index.html" title="小九田地｜土地開發全流程" data-col="c1">小九田地</a><a href="../tools/index.html" title="小九工具｜50 種線上試算" class="is-active" data-col="c4">小九工具</a><a href="../knowledge/index.html" title="九回說識｜知識庫與名詞庫" data-col="c3">九回說識</a><a href="../blog/index.html" title="九回BLOG｜每月三篇觀察與算式" data-col="c3">九回BLOG</a></nav>
+    <div class="v10-hact">
+      <a class="v10-cta" href="../contact.html">預約評估</a>
+      <button class="v10-iconbtn" id="v10MegaBtn" aria-label="開啟全站選單" aria-expanded="false" aria-controls="v10Mega"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M3.5 6.5h17M3.5 12h17M3.5 17.5h17"/></svg></button>
+      <button class="v10-iconbtn" id="v10ThemeBtn" aria-label="切換深色模式"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a6.6 6.6 0 0 0 9.8 9.8Z"/></svg></button>
+    </div>
+  </div>
+  <div class="v10-mega" id="v10Mega">
+    <div class="v10-mega-in">
+      <div class="v10-mega-grid"><div class="v10-mega-col" data-col="c1"><a class="v10-mega-h" href="../transaction-price-database/index.html" data-col="c1"><span>不動產開發</span><i aria-hidden="true">→</i></a><a href="../transaction-price-database/index.html"><b>區段行情資料庫</b><small>以區段為單位比價</small></a><a href="../sale/index.html"><b>買賣八步與費用</b><small>從開價到交屋、稅費與貸款</small></a><a href="../land-development-handbook/index.html"><b>土地開發全流程</b><small>從尋地到使照十個階段</small></a><a href="../urban-renewal/index.html"><b>都市更新與危老重建</b><small>容積獎勵、同意比率與流程</small></a><a href="../urban-renewal-roi-calculator/index.html"><b>都更投報率試算</b><small>共同負擔與分回比例</small></a><a href="../leasing/index.html"><b>租賃與包租代管</b><small>租金行情、投報與合約</small></a></div><div class="v10-mega-col" data-col="c2"><a class="v10-mega-h" href="../taichung_landzone/index.html" data-col="c2"><span>重劃區 · 名詞庫</span><i aria-hidden="true">→</i></a><a href="../taichung_landzone/index.html"><b>台中重劃區指南</b><small>22 個重劃區、58 個建案</small></a><a href="../taiwan-land-rezone/index.html"><b>全台重劃區資料庫</b><small>各縣市重劃區與建案索引</small></a><a href="../rent-map-calculator/index.html"><b>租金行情地圖</b><small>全臺租金與投報率</small></a><a href="../taiwan-real-estate-glossary/index.html"><b>不動產名詞庫</b><small>504 詞、16 分類</small></a></div><div class="v10-mega-col" data-col="c3"><a class="v10-mega-h" href="../knowledge/index.html" data-col="c3"><span>九回說識</span><i aria-hidden="true">→</i></a><a href="../architecture-atlas/index.html"><b>世界建築史圖鑑</b><small>30 種風格、100 篇內文</small></a><a href="../jinyong-psychology/index.html"><b>金庸人物房產學</b><small>從個性看不動產喜好</small></a><a href="../land-development-handbook/articles/index.html"><b>土地開發文章</b><small>容積、建蔽與稅務解析</small></a><a href="../urban-renewal/articles/index.html"><b>都更文章</b><small>權利變換與合作模式</small></a><a href="../blog/index.html"><b>九回 BLOG</b><small>每月三篇：數據、制度與算式</small></a></div><div class="v10-mega-col v10-mega-tools" data-col="c4"><a class="v10-mega-h" href="../tools/index.html" data-col="c4"><span>小九工具</span><i aria-hidden="true">→</i></a><a href="../tools/index.html"><b>工具總覽</b><small>50 種試算，分 7 大類</small></a><a href="../tools/loan-monthly-payment/index.html"><b>房貸月付金</b><small>含寬限期與總利息</small></a><a href="../tools/buy-total-cost/index.html"><b>買方總支出</b><small>頭期、稅費、裝修</small></a><a href="../tools/rent-net-yield/index.html"><b>淨租金投報</b><small>扣空置、代管、修繕</small></a><a href="../tools/renewal-cost-share/index.html"><b>都更共同負擔</b><small>地主分回比例</small></a><a href="../tools/dev-buildable/index.html"><b>可建坪數</b><small>容積、公設、戶數</small></a></div><div class="v10-mega-col" data-col="c5"><a class="v10-mega-h" href="../recalc/index.html" data-col="c5"><span>九回服務</span><i aria-hidden="true">→</i></a><a href="../recalc/index.html"><b>小九試算</b><small>進階試算與圖表</small></a><a href="../services.html"><b>服務項目</b><small>都更、開發與整合行銷</small></a><a href="../pricing.html"><b>收費方式</b><small>評估與顧問方案</small></a><a href="../about.html"><b>關於九回</b><small>團隊與方法</small></a></div></div>
+      <div class="v10-mega-foot">
+        <span>九回 9Return · 全台不動產知識整合站</span>
+        <a href="../about.html">關於九回</a><a href="../cases.html">案例</a>
+        <a href="../pricing.html">收費</a><a href="../seo.html">網站方法論</a>
+        <a href="../contact.html">聯絡</a>
+      </div>
+    </div>
+  </div>
+</header>
+</div>
+<style>
+/* 側欄固定定位要讓開共用 header */
+.sidebar{top:var(--header-h);height:auto}
+.app{min-height:calc(100vh - var(--header-h))}
+</style>
+<h1 style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap">小九試算</h1>
+<!-- ===== SVG 圖示系統（symbol sprite，全站共用） ===== -->
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 9.8V20h13V9.8"/><path d="M10 20v-5.5h4V20"/></symbol>
+  <symbol id="i-house" viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 9.8V20h13V9.8"/><path d="M10 20v-5.5h4V20"/></symbol>
+  <symbol id="i-key" viewBox="0 0 24 24"><circle cx="8.5" cy="12" r="4"/><path d="M11.3 14.8 20 23.5"/><path d="M16.2 19.5 19 16.7"/><path d="M13.2 16.5 14.9 18.2"/></symbol>
+  <symbol id="i-coins" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="16" cy="15.5" r="5.2"/><path d="M9.5 9.5h5"/><path d="M12 8v3"/></symbol>
+  <symbol id="i-percent" viewBox="0 0 24 24"><path d="M19 5 5 19"/><circle cx="6.8" cy="6.8" r="2.2"/><circle cx="17.2" cy="17.2" r="2.2"/></symbol>
+  <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v4"/><path d="M5 7h14"/><path d="M5 7 2.5 13.5a3.2 3.2 0 0 0 5 0L5 7z"/><path d="M19 7l-2.5 6.5a3.2 3.2 0 0 0 5 0L19 7z"/><path d="M12 21v-2"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 2.8V11c0 4.6-3 8.1-7 10-4-1.9-7-5.4-7-10V5.8L12 3z"/><path d="M9 11.6l2.1 2.1 4-4.2"/></symbol>
+  <symbol id="i-car" viewBox="0 0 24 24"><path d="M3.5 11.5 5.5 6.5h13l2 5V16a1 1 0 0 1-1 1h-1.2"/><path d="M3.5 12.5V16a1 1 0 0 0 1 1h1.7"/><path d="M6.8 17h10.4"/><circle cx="7.5" cy="17.2" r="1.8"/><circle cx="16.5" cy="17.2" r="1.8"/><path d="M3.5 11.5h17"/></symbol>
+  <symbol id="i-tree" viewBox="0 0 24 24"><path d="M12 13 5.5 5.5h13L12 13z"/><path d="M12 13v6"/><path d="M4.5 21h15"/></symbol>
+  <symbol id="i-building" viewBox="0 0 24 24"><path d="M5 21V6a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v15"/><path d="M13 10.5h3a1 1 0 0 1 1 1V21"/><path d="M3 21h18"/><path d="M8 8h2M8 12h2M8 16h2"/></symbol>
+  <symbol id="i-ruler" viewBox="0 0 24 24"><path d="M3.5 8 8 3.5l12.5 12.5L16 20.5 3.5 8z"/><path d="M9.5 5.5l2 2"/><path d="M7 8l1.5 1.5"/><path d="M12 10l2 2"/><path d="M14.5 12.5l2 2"/></symbol>
+  <symbol id="i-plane" viewBox="0 0 24 24"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4 20-7z"/></symbol>
+  <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 3.5S18 9.5 18 14.5a6 6 0 0 1-12 0C6 9.5 12 3.5 12 3.5z"/></symbol>
+  <symbol id="i-fire" viewBox="0 0 24 24"><path d="M12 21.5c3.3 0 6-2.7 6-6 0-3.2-1.8-5.1-2.9-6.6-.4 1-1.2 1.8-2.3 2-.2-2.7-.8-5-1.8-6.9-.4 2.3-1.5 4.3-2.9 5.9-.9 1-2.1 2.6-2.1 5.6a6 6 0 0 0 6 6z"/></symbol>
+  <symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21V4"/><path d="M5 5h13.5l-3 4 3 4H5"/></symbol>
+  <symbol id="i-wallet" viewBox="0 0 24 24"><path d="M3 7.5V18a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2H5a2 2 0 0 1-2-2 2 2 0 0 1 2-2h13"/><circle cx="16.5" cy="13.5" r="1.3"/></symbol>
+  <symbol id="i-bank" viewBox="0 0 24 24"><path d="M3 9.5 12 4l9 5.5"/><path d="M4 9.5h16"/><path d="M5.5 9.5v8M9.5 9.5v8M14.5 9.5v8M18.5 9.5v8"/><path d="M3 20.5h18"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V13"/><path d="M10 20V5"/><path d="M16 20v-8"/><path d="M3 20.5h18"/></symbol>
+  <symbol id="i-chart2" viewBox="0 0 24 24"><path d="M4 19V5"/><path d="M4 19.5h16"/><path d="M7 15l4-5.5 3 3 5-7.5"/></symbol>
+  <symbol id="i-piggy" viewBox="0 0 24 24"><path d="M12 6.5a5 5 0 0 0-4.6 6.9L6.5 17.5h11l-.9-4.1A5 5 0 0 0 12 6.5z"/><path d="M16.5 9c2.6.6 4.3 2.2 4.8 4.4.3 1.4.2 2.8-.4 4.1h-2.6"/><path d="M12 5V3.5"/><path d="M12 3.5H9"/><circle cx="9.6" cy="12" r=".5"/><path d="M7 19.5v1.5M17 19.5v1.5"/></symbol>
+  <symbol id="i-umbrella" viewBox="0 0 24 24"><path d="M5 12.5a7 7 0 0 1 14 0"/><path d="M3.2 12.5h17.6"/><path d="M12 12.5v4.8a2.4 2.4 0 0 1-4.8 0"/></symbol>
+  <symbol id="i-ring" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 6.5v11"/><path d="M6.5 12h11"/><circle cx="12" cy="12" r="1.6"/></symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2.5 4 14h6.5l-1 7.5L19 10h-6.5l.5-7.5z"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24"><path d="M14 3H7a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1V7.5L14 3z"/><path d="M14 3v4.5h4.5"/><path d="M9 12h6M9 16h6"/></symbol>
+  <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7" rx="1.2"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.2"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.2"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.2"/></symbol>
+  <symbol id="i-land" viewBox="0 0 24 24"><path d="M3 21h18"/><path d="M3 10.5 8.5 5l4 4.5L17 6l4 4.5"/><path d="M4.5 21V11"/><path d="M19.5 21V11"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3.5 14.6 9 20.5 9.7 16.2 13.8 17.2 19.5 12 16.5 6.8 19.5 7.8 13.8 3.5 9.7 9.4 9 12 3.5z"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4.5" y="10.5" width="15" height="10" rx="2"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/><path d="M12 14.5v2.5"/></symbol>
+  <symbol id="i-card" viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="2.2"/><path d="M2.5 10h19"/><path d="M6.5 15h4"/></symbol>
+  <symbol id="i-gift" viewBox="0 0 24 24"><path d="M4 9.5h16V20a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V9.5z"/><path d="M4 9.5l1.8-4h12.4L20 9.5"/><path d="M12 5.5V21"/><path d="M12 9.5 9 6.5M12 9.5l3-3"/></symbol>
+  <symbol id="i-swap" viewBox="0 0 24 24"><path d="M4 7.5h13l-3-3"/><path d="M20 16.5H7l3 3"/><path d="M4 7.5V5.5M20 16.5v2"/></symbol>
+  <symbol id="i-paint" viewBox="0 0 24 24"><path d="M4.5 20c3.6 0 5.5-1.8 8.8-5.1l-3.2-3.2C7 15 5.2 16.9 4.5 20z"/><path d="M12.5 11.5 17.5 6.5a2.4 2.4 0 0 1 3.4 3.4l-5 5"/><path d="M8 16l2-2"/></symbol>
+  <symbol id="i-box" viewBox="0 0 24 24"><path d="M21 8.2 12 3.5 3 8.2v7.6l9 4.7 9-4.7V8.2z"/><path d="M3 8.2l9 4.7 9-4.7"/><path d="M12 12.9V20"/></symbol>
+  <symbol id="i-lot" viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="17" height="15" rx="2.2"/><path d="M9.5 15.5V8.5h2.6a2.6 2.6 0 0 1 0 5.2H9.5"/></symbol>
+  <symbol id="i-store" viewBox="0 0 24 24"><path d="M3 6.5h18l-2 4H5l-2-4z"/><path d="M5.5 10.5V20h13v-9.5"/><path d="M9.5 20v-5.5h5V20"/></symbol>
+  <symbol id="i-office" viewBox="0 0 24 24"><path d="M3 21V5a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v16"/><path d="M15 11h4a1 1 0 0 1 1 1v9"/><path d="M2 21h20"/><path d="M7 8h3M7 12h3M7 16h3"/></symbol>
+  <symbol id="i-farm" viewBox="0 0 24 24"><path d="M4 10.5 12 5l8 5.5"/><path d="M6 9.5V20h12V9.5"/><path d="M10 20v-5h4v5"/></symbol>
+  <symbol id="i-trend" viewBox="0 0 24 24"><path d="M3 17.5l6.5-6.5 4 4 7.5-7.5"/><path d="M15.5 7.5H21V13"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 4l1.9 4.8L18.5 11l-4.6 2.2L12 18l-1.9-4.8L5.5 11l4.6-2.2L12 4z"/></symbol>
+  <symbol id="i-calc" viewBox="0 0 24 24"><rect x="4.5" y="3" width="15" height="18" rx="2"/><path d="M8 7h8"/><path d="M8 11h.01M12 11h.01M16 11h.01M8 15h.01M12 15h.01M16 15h.01M8 18.5h.01M12 18.5h.01M16 18.5h.01"/></symbol>
+  <symbol id="i-cash" viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.6"/><path d="M5.8 12h.01M18.2 12h.01"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15.5H6.5A2.5 2.5 0 0 0 4 21V5.5z"/><path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H20"/><path d="M8.5 7.5h7M8.5 11h5"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20.5s-7-4.6-7-9.2A3.9 3.9 0 0 1 12 9a3.9 3.9 0 0 1 7 2.3c0 4.6-7 9.2-7 9.2z"/></symbol>
+  <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5.5 19.5C5.5 10.5 12 4.5 20 4.5c0 8.5-6 15-14.5 15z"/><path d="M5.5 19.5C8.5 14 12.5 10.5 16.5 7.5"/></symbol>
+  <symbol id="i-wheel" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v2.5M12 18.5V21M3 12h2.5M18.5 12H21M5.6 5.6l1.8 1.8M16.6 16.6l1.8 1.8M18.4 5.6l-1.8 1.8M7.4 16.6l-1.8 1.8"/></symbol>
+  <symbol id="i-ticket" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v3a2 2 0 0 0 0 4v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-3a2 2 0 0 0 0-4V7z"/><path d="M14.5 5.5v13"/><path d="M14.5 12h.01"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M4.8 4.8l1.8 1.8M17.4 17.4l1.8 1.8M19.2 4.8l-1.8 1.8M6.6 17.4l-1.8 1.8"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></symbol>
+  <symbol id="i-monitor" viewBox="0 0 24 24"><rect x="2.5" y="4" width="19" height="13" rx="1.6"/><path d="M9 20.5h6M12 17v3.5"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3.5 6.5h17M3.5 12h17M3.5 17.5h17"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></symbol>
+  <symbol id="i-chevron" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
+  <symbol id="i-chevronD" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
+  <symbol id="i-arrowR" viewBox="0 0 24 24"><path d="M4.5 12h15"/><path d="M13 6.5l5.5 5.5-5.5 5.5"/></symbol>
+  <symbol id="i-arrowL" viewBox="0 0 24 24"><path d="M19.5 12h-15"/><path d="M11 6.5 5.5 12l5.5 5.5"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M4.5 12.5l5 5 10-11"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3.5 2.8 20h18.4L12 3.5z"/><path d="M12 9.5v4.5M12 16.8h.01"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5.5M12 7.5h.01"/></symbol>
+  <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.8-6"/><path d="M20.5 4v5h-5"/></symbol>
+  <symbol id="i-printer" viewBox="0 0 24 24"><path d="M6.5 8.5V4.5h11v4"/><path d="M6.5 17.5H4.5a1 1 0 0 1-1-1v-6a1 1 0 0 1 1-1h15a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1h-2"/><rect x="6.5" y="14" width="11" height="5.5" rx="1"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12.5" height="12.5" rx="2"/><path d="M16 8V5.5a2 2 0 0 0-2-2H5.5a2 2 0 0 0-2 2V14a2 2 0 0 0 2 2H8"/></symbol>
+</svg>
+
+<!-- ===== 應用外殼 ===== -->
+<div class="app">
+  <aside class="sidebar" id="sidebar" aria-label="工具分類導覽">
+    <div class="sidebar-head">
+      <a href="../recalc#/index.html" class="brand" id="brandLink">
+        <span class="brand-mark"><svg viewBox="0 0 24 24"><use href="#i-home"></use></svg></span>
+        <span class="brand-text">
+          <strong>小九試算</strong>
+          <small>不動產 × 財務管理</small>
+        </span>
+      </a>
+    </div>
+    <nav class="sidebar-nav" id="sidebarNav" aria-label="工具分類"></nav>
+    <div class="sidebar-foot">
+      <span id="sidebarStat">載入中…</span>
+    </div>
+  </aside>
+  <div class="sidebar-backdrop" id="sidebarBackdrop" hidden></div>
+
+  <div class="main">
+    <header class="topbar">
+      <button class="icon-btn topbar-menu" id="menuBtn" aria-label="開啟分類導覽" title="分類導覽">
+        <svg viewBox="0 0 24 24"><use href="#i-menu"></use></svg>
+      </button>
+      <nav class="breadcrumb" id="breadcrumb" aria-label="麵包屑導覽"></nav>
+      <div class="topbar-right">
+        <div class="search-box">
+          <svg viewBox="0 0 24 24" class="search-icon"><use href="#i-search"></use></svg>
+          <input type="search" id="globalSearch" placeholder="搜尋 113 種工具…" autocomplete="off" aria-label="搜尋工具">
+        </div>
+        <div class="head-dd" id="catDD">
+          <button class="icon-btn cat-dd-btn" id="catDDbtn" title="分類目錄" aria-label="分類目錄" aria-expanded="false">
+            <svg viewBox="0 0 24 24" width="17" height="17"><use href="#i-menu"></use></svg>
+            <span class="cat-dd-label">工具總覽</span>
+            <svg viewBox="0 0 24 24" class="cat-dd-chev"><use href="#i-chevronD"></use></svg>
+          </button>
+          <div class="head-dd-menu" id="catDDmenu" role="menu" aria-label="工具分類目錄"></div>
+        </div>
+      </div>
+    </header>
+<nav class="tp-tabs" aria-label="本站分類"><div class="tp-tabs-in"><span class="tp-lbl">本站分類</span><a class="tp-tab is-on" href="#">不動產類 60 種</a><a class="tp-tab" href="#">財務管理類 53 種</a><a class="tp-tab" href="#">熱門工具</a><a class="tp-tab" href="#">工具清單</a></div></nav>
+
+
+    <main id="view" class="view" tabindex="-1"></main>
+
+    <footer class="footer">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <strong>小九試算</strong>
+          <span>v1.0.0</span>
+        </div>
+        <p class="footer-disclaimer">
+          本網站之試算結果僅供參考與教育用途，不構成任何投資、財務或稅務建議。實際利率、稅率與法規請以官方公告與專業人士意見為準；各稅制計算採簡化模型，實際申報金額可能不同。
+        </p>
+        <p class="footer-note">113 種專業試算工具 ・ 離線可用 ・ 響應式設計</p>
+        <p class="footer-credit">規劃 | 設計 | 開發 | 整合行銷 : 舒安境工作室 Line: 331.today Tel: 0968-222201 <a href="mailto:10return.com@gmail.com">10return.com@gmail.com</a></p>
+      </div>
+    </footer>
+  </div>
+</div>
+
+<div class="toast-wrap" id="toastWrap" aria-live="polite"></div>
+
+<script src="../recalc/assets/libs/echarts.min.js" defer></script>
+<script src="../recalc/assets/js/utils/format.js" defer></script>
+<script src="../recalc/assets/js/utils/theme.js" defer></script>
+<script src="../recalc/assets/js/utils/dom.js" defer></script>
+<script src="../recalc/assets/js/utils/chart.js" defer></script>
+<script src="../recalc/assets/js/service/math.js" defer></script>
+<script src="../recalc/assets/js/service/engine.js" defer></script>
+<script src="../recalc/assets/js/config/categories.js" defer></script>
+<script src="../recalc/assets/js/config/tools-seed.js" defer></script>
+<script src="../recalc/assets/js/config/tools-re-a.js" defer></script>
+<script src="../recalc/assets/js/config/tools-re-b.js" defer></script>
+<script src="../recalc/assets/js/config/tools-re-c.js" defer></script>
+<script src="../recalc/assets/js/config/tools-fin-a.js" defer></script>
+<script src="../recalc/assets/js/config/tools-fin-b.js" defer></script>
+<script src="../recalc/assets/js/config/tools-index.js" defer></script>
+<script src="../recalc/assets/js/service/seed.js" defer></script>
+<script src="../recalc/assets/js/service/realestate-a.js" defer></script>
+<script src="../recalc/assets/js/service/realestate-b.js" defer></script>
+<script src="../recalc/assets/js/service/realestate-c.js" defer></script>
+<script src="../recalc/assets/js/service/finance-a.js" defer></script>
+<script src="../recalc/assets/js/service/finance-b.js" defer></script>
+<script src="../recalc/assets/js/app.js" defer></script>
+
+<!-- FAB9R: 9return.com 浮動按鈕（點擊直接回首頁） -->
+<div id="fab9r" class="fab9r" role="complementary" aria-label="9return.com 回首頁">
+<style>
+.fab9r{position:fixed;right:14px;top:55%;z-index:2147483000;isolation:isolate;font-family:"Noto Sans TC","Microsoft JhengHei","PingFang TC",sans-serif}
+.fab9r *{box-sizing:border-box}
+.fab9r-btn{width:44px;height:44px;border:0;border-radius:50%;cursor:pointer;background:linear-gradient(145deg,#3d5c44,#2f4a35);color:#f4efe2;font-family:"Noto Serif TC","Microsoft JhengHei",serif;font-weight:900;font-size:19px;display:flex;align-items:center;justify-content:center;box-shadow:0 3px 12px rgba(47,74,53,.5),inset 0 1px 0 rgba(255,255,255,.25);transition:transform .18s;outline:none;text-decoration:none;position:relative}
+.fab9r-btn:hover{transform:translateY(-2px)}
+.fab9r-btn:active{transform:translateY(0)}
+.fab9r-tip{position:absolute;right:0;bottom:calc(100% + 6px);background:#243028;color:#f4efe2;font-size:11px;line-height:1;padding:5px 8px;border-radius:6px;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .18s;box-shadow:0 2px 8px rgba(0,0,0,.3)}
+.fab9r-btn:hover + .fab9r-tip,.fab9r-btn:focus-visible + .fab9r-tip{opacity:1}
+</style>
+<a class="fab9r-btn" href="../." aria-label="9return.com 回首頁">9</a>
+<div class="fab9r-tip">回首頁 9return.com</div>
+</div>
+<!-- /FAB9R -->
+<script>
+/* 全域錯誤捕捉：顯示在畫面上方便除錯 */
+window.__errLog = [];
+window.addEventListener('error', function (e) {
+  window.__errLog.push(e.message + ' @ ' + (e.filename || '').split('\\').pop() + ':' + e.lineno);
+  var d = document.getElementById('__debugBar');
+  if (!d) {
+    d = document.createElement('div');
+    d.id = '__debugBar';
+    d.style.cssText = 'position:fixed;bottom:0;left:0;right:0;background:#c24141;color:#fff;font-size:12px;padding:6px 14px;z-index:99999;max-height:120px;overflow:auto;font-family:monospace';
+    document.body.appendChild(d);
+  }
+  d.innerHTML = '<b>JS 錯誤：</b>' + window.__errLog.join('<br>');
+});
+window.addEventListener('DOMContentLoaded', function () {
+  /* 等待所有 deferred 腳本就緒後再初始化下拉選單 */
+  var dd = document.getElementById('catDD');
+  if (!dd || dd.__cat) return;
+  var btn = document.getElementById('catDDbtn');
+  var menu = document.getElementById('catDDmenu');
+  function close() { dd.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); }
+  btn.addEventListener('click', function (e) {
+    e.stopPropagation();
+    if (dd.classList.contains('open')) { close(); }
+    else { dd.classList.add('open'); btn.setAttribute('aria-expanded', 'true'); }
+  });
+  document.addEventListener('click', close);
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
+
+  /* 嘗試填入分類選單（可能已由 app.js 處理，這裡是備援） */
+  function populateMenu() {
+    var CATS = window.RECalcCategories || [];
+    if (menu && CATS.length && !menu.children.length) {
+      var head = document.createElement('div');
+      head.className = 'dd-head'; head.textContent = '工具分類';
+      menu.appendChild(head);
+      CATS.forEach(function (c) {
+        var a = document.createElement('a');
+        a.className = 'dd-item'; a.href = '#/cat/' + c.id; a.setAttribute('role', 'menuitem');
+        a.innerHTML = '<svg class="dd-ic" viewBox="0 0 24 24"><use href="#i-' + c.icon + '"></use></svg><span>' + c.name + '</span>';
+        menu.appendChild(a);
+      });
+      menu.addEventListener('click', close);
+    }
+  }
+  populateMenu();
+  /* 再等 300ms 重試一次（defer 腳本可能還在載入） */
+  setTimeout(populateMenu, 300);
+  setTimeout(populateMenu, 1000);
+
+  dd.__cat = true;
+});
+</script>
+
+<!-- PA-ENTRY:START -->
+<!-- PA-ENTRY:END -->
+<script src="../assets/js/nav-link.js" defer></script>
+<footer class="v10-footer v10-footer--app">
+  <div class="v10-footer-in">
+    <div class="v10-fgrid">
+      <div class="v10-fbrand">
+        <b>九回 9Return</b>
+        <p>從一塊地到一間房：都更危老、土地開發、重劃區、建築史、區段行情與不動產試算，把散在法規、簡報與話術裡的資訊整理成可以查證、可以複算的知識庫。</p>
+      </div>
+      <div>
+        <h4>主題</h4>
+        <ul class="v10-flist"><li><a href="../urban-renewal/index.html">都更危老</a></li><li><a href="../land-development-handbook/index.html">土地開發</a></li><li><a href="../taichung_landzone/index.html">台中重劃區</a></li><li><a href="../architecture-atlas/index.html">世界建築史</a></li><li><a href="../tools/index.html">不動產工具 50 種</a></li><li><a href="../recalc/index.html">進階試算</a></li><li><a href="../transaction-price-database/index.html">區段行情</a></li><li><a href="../rent-map-calculator/index.html">租金地圖</a></li><li><a href="../taiwan-land-rezone/index.html">重劃區資料庫</a></li><li><a href="../leasing/index.html">租賃</a></li><li><a href="../sale/index.html">買賣</a></li><li><a href="../knowledge/index.html">知識庫</a></li><li><a href="../blog/index.html">九回 BLOG</a></li></ul>
+      </div>
+      <div>
+        <h4>關於</h4>
+        <ul class="v10-flist">
+          <li><a href="../about.html">關於九回</a></li>
+          <li><a href="../cases.html">案例</a></li>
+          <li><a href="../services.html">服務項目</a></li>
+          <li><a href="../pricing.html">收費方式</a></li>
+          <li><a href="../seo.html">網站方法論</a></li>
+          <li><a href="../contact.html">聯絡我們</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>聯絡</h4>
+        <p style="font-size:.84rem;line-height:1.9;color:#D8CFBF">舒安境工作室<br>規劃 · 設計 · 開發 · 整合行銷<br>
+        <a href="tel:+886968222201">0968-222201</a><br>
+        <a href="mailto:10return.com@gmail.com">10return.com@gmail.com</a></p>
+        <p style="margin-top:.7rem"><a href="https://line.me/R/ti/p/~331.today" target="_blank" rel="noopener">Line：331.today</a></p>
+      </div>
+    </div>
+    <div class="v10-fbottom">
+      <span>© <span id="v10Year">2026</span> 九回 9Return｜全台不動產知識整合站</span>
+      <span class="v10-flinks"><a href="../index.html">首頁</a><a href="../recalc/index.html">試算</a><a href="../tools/index.html">工具</a><a href="../urban-renewal/index.html">都更危老</a><a href="../sitemap.xml">網站地圖</a></span>
+    </div>
+  </div>
+</footer>
+<script>try{document.getElementById("v10Year").textContent=new Date().getFullYear()}catch(e){}</script>
+<script src="../assets/js/topic-tabs.js" defer></script>
+</body>
+</html>

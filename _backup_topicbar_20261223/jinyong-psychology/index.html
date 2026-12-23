@@ -1,0 +1,734 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>【九回說識】金庸人物房商EQ</title>
+<meta name="description" content="十二位金庸人物的個性換算成房商 EQ 四維分數：郭靖守成、黃蓉精算、韋小寶投機。附八題測驗與對應試算工具，算完就知道你買房最容易在哪裡繳學費。">
+<link rel="canonical" href="https://9return.com/jinyong-psychology/">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="article">
+<meta property="og:title" content="【九回說識】金庸人物房商EQ">
+<meta property="og:description" content="十二位金庸人物的個性換算成房商 EQ 四維分數：郭靖守成、黃蓉精算、韋小寶投機。附八題測驗與對應試算工具，算完就知道你買房最容易在哪裡繳學費。">
+<meta property="og:url" content="https://9return.com/jinyong-psychology/">
+<meta property="og:site_name" content="九回 9Return">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:image" content="https://9return.com/assets/og/og-jinyong-character-realestate-eq.webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/webp">
+<meta property="og:image:alt" content="金庸人物房產學：12 位人物、4 個維度、8 題測驗算出你的房商 EQ">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="【九回說識】金庸人物房商EQ">
+<meta name="twitter:description" content="十二位金庸人物的個性換算成房商 EQ 四維分數：郭靖守成、黃蓉精算、韋小寶投機。附八題測驗與對應試算工具，算完就知道你買房最容易在哪裡繳學費。">
+<meta name="twitter:image" content="https://9return.com/assets/og/og-jinyong-character-realestate-eq.webp">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/favicon-180.png">
+<link rel="stylesheet" href="../assets/css/header-shared.css">
+<link rel="stylesheet" href="../assets/css/footer-shared.css">
+<link rel="stylesheet" href="../assets/css/topic-tabs.css">
+<link rel="stylesheet" href="../assets/css/site-rail.css">
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@600;700;900&family=Noto+Sans+SC:wght@400;500;700&display=swap">
+<style>
+:root{
+  --jy-ink:#121F1A; --jy-ink2:#1E332B; --jy-paper:#F4EDE0; --jy-paper2:#FBF6EC;
+  --jy-red:#A93226; --jy-gold:#C9A227; --jy-jade:#2E6B5E; --jy-line:rgba(18,31,26,.12);
+}
+body{background:var(--jy-paper);color:var(--jy-ink);font-family:"Noto Sans SC","PingFang TC","Microsoft JhengHei",sans-serif}
+.jy-wrap{max-width:1180px;margin:0 auto;padding:0 clamp(1rem,4vw,2rem)}
+
+/* hero */
+.jy-hero{position:relative;overflow:hidden;background:
+  radial-gradient(1200px 420px at 15% -10%, rgba(201,162,39,.20), transparent 70%),
+  radial-gradient(900px 400px at 95% 10%, rgba(46,107,94,.28), transparent 70%),
+  linear-gradient(160deg,#0E1A16 0%,#16302B 55%,#1B2B25 100%);
+  color:#F4EDE0;padding:clamp(3rem,7vw,5.6rem) 0 clamp(2.4rem,5vw,4rem)}
+.jy-hero::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:repeating-linear-gradient(90deg,rgba(244,237,224,.05) 0 1px,transparent 1px 72px);
+  mask-image:linear-gradient(180deg,#000,transparent 78%)}
+.jy-hero-in{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;position:relative;z-index:2}
+.jy-kick{display:inline-flex;align-items:center;gap:.5rem;padding:.35rem .8rem;border:1px solid rgba(201,162,39,.55);
+  border-radius:2px;color:#E7C765;font-size:.72rem;letter-spacing:.18em;font-weight:800}
+.jy-hero h1{margin:1.1rem 0 .9rem;font-family:"Noto Serif SC",serif;font-size:clamp(2rem,4.4vw,3.3rem);
+  line-height:1.28;font-weight:900;letter-spacing:-.01em}
+.jy-hero h1 em{font-style:normal;color:#E7C765;border-bottom:3px solid rgba(201,162,39,.55)}
+.jy-hero p.lead{margin:0;max-width:34em;color:#C9D6D0;font-size:clamp(.95rem,1.2vw,1.06rem);line-height:1.95}
+.jy-hero-cta{margin-top:1.8rem;display:flex;gap:.7rem;flex-wrap:wrap}
+.jy-btn{display:inline-block;padding:.72rem 1.25rem;border-radius:2px;text-decoration:none;font-weight:800;font-size:.9rem}
+.jy-btn-1{background:#C9A227;color:#1A1206}
+.jy-btn-2{background:transparent;color:#F4EDE0;border:1px solid rgba(244,237,224,.4)}
+.jy-dial{width:100%;height:auto;filter:drop-shadow(0 18px 30px rgba(0,0,0,.35))}
+
+/* section 基本 */
+.jy-sec{padding:clamp(2.6rem,5vw,4.2rem) 0}
+.jy-sec.alt{background:var(--jy-paper2);border-top:1px solid var(--jy-line);border-bottom:1px solid var(--jy-line)}
+.jy-h2{margin:0 0 .5rem;font-family:"Noto Serif SC",serif;font-size:clamp(1.45rem,2.4vw,2rem);font-weight:900;letter-spacing:-.01em}
+.jy-h2 span{color:var(--jy-red)}
+.jy-sub{margin:0 0 1.8rem;color:#5A6B62;font-size:.96rem;line-height:1.9;max-width:52em}
+.jy-kicker{font-size:.72rem;letter-spacing:.2em;color:#A8792A;font-weight:900;margin-bottom:.5rem}
+
+/* 四維 */
+.jy-dims-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.jy-dim{background:#fff;border:1px solid var(--jy-line);border-radius:4px;padding:1.1rem 1.15rem}
+.jy-dim b{display:block;font-size:1rem;margin-bottom:.35rem}
+.jy-dim span{display:inline-block;font-size:.68rem;letter-spacing:.14em;color:#8A9A92;margin-bottom:.55rem}
+.jy-dim p{margin:0;font-size:.86rem;line-height:1.85;color:#4E5F57}
+.jy-band{margin-top:1.6rem;overflow-x:auto}
+.jy-band table{width:100%;border-collapse:collapse;font-size:.88rem;background:#fff}
+.jy-band th{background:#16302B;color:#E7C765;text-align:left;padding:.7rem .8rem;font-size:.78rem;letter-spacing:.1em}
+.jy-band td{padding:.68rem .8rem;border-bottom:1px solid var(--jy-line);vertical-align:top;color:#3D4F47}
+.jy-band td.num{font-family:"Noto Serif SC",serif;font-weight:900;font-size:1.05rem;color:var(--jy-jade)}
+
+/* 人物卡 */
+.jy-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.jy-card{background:#fff;border:1px solid var(--jy-line);border-radius:4px;padding:1.1rem 1.15rem 1.2rem;
+  box-shadow:0 14px 26px -24px rgba(18,31,26,.7);display:flex;flex-direction:column;gap:.8rem}
+
+/* 人物頭像（統一 64×64） */
+.jy-ava{width:64px;height:64px;flex:none;border-radius:6px;overflow:hidden;border:1px solid rgba(201,162,39,.45);background:rgba(201,162,39,.08);display:grid;place-items:center}
+.jy-ava img{width:100%;height:100%;object-fit:cover;object-position:50% 16%;display:block}
+.jy-ava--seal{background:var(--jy-red);color:#FBF6EC;font-family:"Noto Serif SC",serif;font-size:1.45rem;font-weight:900;border-radius:4px}
+.jy-card-top{display:flex;align-items:center;gap:.6rem}
+.jy-seal{width:36px;height:36px;flex:none;display:grid;place-items:center;border-radius:2px;
+  background:var(--jy-red);color:#FBF6EC;font-family:"Noto Serif SC",serif;font-size:1.1rem;font-weight:900}
+.jy-id b{display:block;font-size:1.02rem;font-family:"Noto Serif SC",serif}
+.jy-id span{display:block;font-size:.7rem;color:#8A9A92;letter-spacing:.06em}
+.jy-type{margin-left:auto;font-size:.7rem;font-weight:800;color:var(--jy-jade);background:rgba(46,107,94,.10);
+  padding:.22rem .55rem;border-radius:999px}
+.jy-eq{display:flex;align-items:center;gap:.55rem}
+.jy-eq-num{font-family:"Noto Serif SC",serif;font-size:1.55rem;font-weight:900;line-height:1}
+.jy-eq-num small{display:block;font-size:.62rem;color:#8A9A92;font-weight:700;letter-spacing:.08em;margin-top:.15rem}
+.jy-eq-bar{flex:1;height:6px;background:#EDE6D8;border-radius:99px;overflow:hidden}
+.jy-eq-bar i{display:block;height:100%;border-radius:99px}
+.jy-eq-tag{font-size:.7rem;font-weight:800}
+.jy-facts{margin:0;font-size:.85rem;line-height:1.8}
+.jy-facts dt{font-size:.68rem;letter-spacing:.14em;color:#A8792A;font-weight:900;margin-top:.5rem}
+.jy-facts dd{margin:.15rem 0 0;color:#41524A}
+.jy-dims{display:flex;gap:.4rem;flex-wrap:wrap;font-size:.68rem;color:#6C7C74}
+.jy-dims span{background:#F2EEE3;padding:.18rem .5rem;border-radius:3px}
+.jy-link{margin-top:auto;font-size:.8rem;font-weight:800;color:var(--jy-red);text-decoration:none}
+.jy-link:hover{text-decoration:underline}
+
+/* 測驗 */
+.jy-quiz{background:#fff;border:1px solid var(--jy-line);border-radius:4px;padding:clamp(1.2rem,3vw,2rem)}
+.jy-q{padding:.9rem 0;border-bottom:1px dashed var(--jy-line)}
+.jy-q p{margin:0 0 .6rem;font-size:.94rem;font-weight:700}
+.jy-q p b{color:var(--jy-gold);margin-right:.45rem;font-family:"Noto Serif SC",serif}
+.jy-opts{display:grid;grid-template-columns:repeat(2,1fr);gap:.5rem}
+.jy-opts label{display:flex;align-items:center;gap:.45rem;padding:.55rem .7rem;border:1px solid var(--jy-line);
+  border-radius:3px;font-size:.86rem;cursor:pointer;background:#FCFAF4}
+.jy-opts label:hover{border-color:var(--jy-gold)}
+.jy-opts input{accent-color:var(--jy-red)}
+.jy-quiz-act{margin-top:1.2rem;display:flex;gap:.7rem;align-items:center;flex-wrap:wrap}
+.jy-quiz-act button{padding:.7rem 1.4rem;border:none;border-radius:2px;background:var(--jy-ink);color:#F4EDE0;font-weight:800;cursor:pointer}
+.jy-quiz-act button:hover{background:var(--jy-red)}
+.jy-quiz-act span{font-size:.82rem;color:#7A8A82}
+.jy-result{display:none;margin-top:1.2rem;padding:1.1rem 1.2rem;border-left:4px solid var(--jy-gold);background:#FBF6EC}
+.jy-result.show{display:block}
+.jy-result b{font-size:1.15rem;font-family:"Noto Serif SC",serif}
+.jy-result .sc{font-family:"Noto Serif SC",serif;font-size:1.9rem;font-weight:900;color:var(--jy-jade);margin-left:.4rem}
+
+/* 對照表 */
+.jy-tbl{overflow-x:auto}
+.jy-tbl table{width:100%;border-collapse:collapse;font-size:.88rem;background:#fff}
+.jy-tbl th{background:#16302B;color:#E7C765;text-align:left;padding:.72rem .8rem;font-size:.76rem;letter-spacing:.1em;white-space:nowrap}
+.jy-tbl td{padding:.66rem .8rem;border-bottom:1px solid var(--jy-line);color:#3D4F47}
+.jy-tbl td small{display:block;font-size:.68rem;color:#8A9A92}
+.jy-tbl a{color:var(--jy-red);font-weight:700;text-decoration:none}
+.jy-tbl a:hover{text-decoration:underline}
+
+/* FAQ */
+.jy-faq details{border-bottom:1px solid var(--jy-line);padding:.85rem 0}
+.jy-faq summary{cursor:pointer;font-weight:800;font-size:.95rem;list-style:none}
+.jy-faq summary::-webkit-details-marker{display:none}
+.jy-faq summary::before{content:"＋";color:var(--jy-gold);margin-right:.5rem;font-weight:900}
+.jy-faq details[open] summary::before{content:"－"}
+.jy-faq p{margin:.55rem 0 0 1.4rem;font-size:.9rem;line-height:1.95;color:#4E5F57}
+
+.jy-cta{background:#16302B;color:#F4EDE0;padding:clamp(2rem,4vw,3rem) 0}
+.jy-cta-in{display:flex;justify-content:space-between;align-items:center;gap:1.4rem;flex-wrap:wrap}
+.jy-cta h3{margin:0;font-family:"Noto Serif SC",serif;font-size:clamp(1.2rem,2vw,1.6rem)}
+.jy-cta p{margin:.4rem 0 0;color:#A8BCB4;font-size:.9rem}
+
+.jy-crumb-bar{background:#F4EDE0;border-bottom:1px solid rgba(22,48,43,.08)}
+.jy-crumb{padding:.8rem 0;font-size:.78rem;color:#84938C;letter-spacing:.02em}
+.jy-crumb a{color:#4E5F57;text-decoration:none}
+.jy-crumb a:hover{color:#A93226}
+.jy-crumb i{font-style:normal;margin:0 .45rem;color:#BFC9C4}
+.jy-crumb b{color:#16302B;font-weight:800}
+
+.jy-fix{background:#EFE6D6;border-top:1px solid rgba(22,48,43,.10);padding:clamp(2rem,4vw,3rem) 0}
+.jy-fix-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1.4rem}
+.jy-fix-card{background:#FFFCF6;border:1px solid rgba(22,48,43,.13);border-radius:14px;padding:1.1rem 1rem;display:block;text-decoration:none;color:inherit;transition:transform .2s,box-shadow .2s,border-color .2s}
+.jy-fix-card:hover{transform:translateY(-3px);border-color:#C9A227;box-shadow:0 12px 26px rgba(22,48,43,.12)}
+.jy-fix-card i{font-style:normal;display:inline-block;font-size:.68rem;font-weight:900;letter-spacing:.08em;color:#A93226;border:1px solid rgba(169,50,38,.35);border-radius:999px;padding:.16rem .5rem;margin-bottom:.55rem}
+.jy-fix-card b{display:block;font-size:.95rem;color:#16302B;margin-bottom:.35rem;line-height:1.5}
+.jy-fix-card span{font-size:.78rem;color:#7C8A83;display:block;line-height:1.75}
+.jy-fix-card em{font-style:normal;display:inline-block;margin-top:.65rem;font-size:.78rem;font-weight:800;color:#A93226}
+
+@media(max-width:1024px){
+  .jy-hero-in{grid-template-columns:1fr}
+  .jy-dial{max-width:420px;margin:0 auto}
+  .jy-grid{grid-template-columns:repeat(2,1fr)}
+  .jy-dims-grid{grid-template-columns:repeat(2,1fr)}
+  .jy-fix-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:640px){
+  .jy-grid,.jy-opts,.jy-dims-grid,.jy-fix-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<header class="v10-header">
+  <div class="v10-header-in">
+    <a class="v10-brand" href="../index.html" aria-label="九回 9Return 首頁">
+      <span class="v10-mark">九</span>
+      <span class="v10-brand-tx"><b>九回</b><span>9Return</span></span>
+    </a>
+    <nav class="v10-nav" aria-label="主要導覽"><a href="../transaction-price-database/index.html" title="小九說市｜區段行情與實價資料庫" data-col="c1">小九說市</a><a href="../sale/index.html" title="小九出行｜買賣八步與費用表" data-col="c1">小九出行</a><a href="../land-development-handbook/index.html" title="小九田地｜土地開發全流程" data-col="c1">小九田地</a><a href="../tools/index.html" title="小九工具｜50 種線上試算" data-col="c4">小九工具</a><a href="../knowledge/index.html" title="九回說識｜知識庫與名詞庫" data-col="c3">九回說識</a><a href="../blog/index.html" title="九回BLOG｜每月三篇觀察與算式" data-col="c3">九回BLOG</a></nav>
+    <div class="v10-hact">
+      <a class="v10-cta" href="../contact.html">預約評估</a>
+      <button class="v10-iconbtn" id="v10MegaBtn" aria-label="開啟全站選單" aria-expanded="false" aria-controls="v10Mega"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M3.5 6.5h17M3.5 12h17M3.5 17.5h17"/></svg></button>
+      <button class="v10-iconbtn" id="v10ThemeBtn" aria-label="切換深色模式"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a6.6 6.6 0 0 0 9.8 9.8Z"/></svg></button>
+    </div>
+  </div>
+  <div class="v10-mega" id="v10Mega">
+    <div class="v10-mega-in">
+      <div class="v10-mega-grid"><div class="v10-mega-col" data-col="c1"><a class="v10-mega-h" href="../transaction-price-database/index.html" data-col="c1"><span>不動產開發</span><i aria-hidden="true">→</i></a><a href="../transaction-price-database/index.html"><b>區段行情資料庫</b><small>以區段為單位比價</small></a><a href="../sale/index.html"><b>買賣八步與費用</b><small>從開價到交屋、稅費與貸款</small></a><a href="../land-development-handbook/index.html"><b>土地開發全流程</b><small>從尋地到使照十個階段</small></a><a href="../urban-renewal/index.html"><b>都市更新與危老重建</b><small>容積獎勵、同意比率與流程</small></a><a href="../urban-renewal-roi-calculator/index.html"><b>都更投報率試算</b><small>共同負擔與分回比例</small></a><a href="../leasing/index.html"><b>租賃與包租代管</b><small>租金行情、投報與合約</small></a></div><div class="v10-mega-col" data-col="c2"><a class="v10-mega-h" href="../taichung_landzone/index.html" data-col="c2"><span>重劃區 · 名詞庫</span><i aria-hidden="true">→</i></a><a href="../taichung_landzone/index.html"><b>台中重劃區指南</b><small>22 個重劃區、58 個建案</small></a><a href="../taiwan-land-rezone/index.html"><b>全台重劃區資料庫</b><small>各縣市重劃區與建案索引</small></a><a href="../rent-map-calculator/index.html"><b>租金行情地圖</b><small>全臺租金與投報率</small></a><a href="../taiwan-real-estate-glossary/index.html"><b>不動產名詞庫</b><small>504 詞、16 分類</small></a></div><div class="v10-mega-col" data-col="c3"><a class="v10-mega-h" href="../knowledge/index.html" data-col="c3"><span>九回說識</span><i aria-hidden="true">→</i></a><a href="../architecture-atlas/index.html"><b>世界建築史圖鑑</b><small>30 種風格、100 篇內文</small></a><a href="../jinyong-psychology/index.html"><b>金庸人物房產學</b><small>從個性看不動產喜好</small></a><a href="../land-development-handbook/articles/index.html"><b>土地開發文章</b><small>容積、建蔽與稅務解析</small></a><a href="../urban-renewal/articles/index.html"><b>都更文章</b><small>權利變換與合作模式</small></a><a href="../blog/index.html"><b>九回 BLOG</b><small>每月三篇：數據、制度與算式</small></a></div><div class="v10-mega-col v10-mega-tools" data-col="c4"><a class="v10-mega-h" href="../tools/index.html" data-col="c4"><span>小九工具</span><i aria-hidden="true">→</i></a><a href="../tools/index.html"><b>工具總覽</b><small>50 種試算，分 7 大類</small></a><a href="../tools/loan-monthly-payment/index.html"><b>房貸月付金</b><small>含寬限期與總利息</small></a><a href="../tools/buy-total-cost/index.html"><b>買方總支出</b><small>頭期、稅費、裝修</small></a><a href="../tools/rent-net-yield/index.html"><b>淨租金投報</b><small>扣空置、代管、修繕</small></a><a href="../tools/renewal-cost-share/index.html"><b>都更共同負擔</b><small>地主分回比例</small></a><a href="../tools/dev-buildable/index.html"><b>可建坪數</b><small>容積、公設、戶數</small></a></div><div class="v10-mega-col" data-col="c5"><a class="v10-mega-h" href="../recalc/index.html" data-col="c5"><span>九回服務</span><i aria-hidden="true">→</i></a><a href="../recalc/index.html"><b>小九試算</b><small>進階試算與圖表</small></a><a href="../services.html"><b>服務項目</b><small>都更、開發與整合行銷</small></a><a href="../pricing.html"><b>收費方式</b><small>評估與顧問方案</small></a><a href="../about.html"><b>關於九回</b><small>團隊與方法</small></a></div></div>
+      <div class="v10-mega-foot">
+        <span>九回 9Return · 全台不動產知識整合站</span>
+        <a href="../about.html">關於九回</a><a href="../cases.html">案例</a>
+        <a href="../pricing.html">收費</a><a href="../seo.html">網站方法論</a>
+        <a href="../contact.html">聯絡</a>
+      </div>
+    </div>
+  </div>
+</header>
+<nav class="tp-tabs" aria-label="本站分類"><div class="tp-tabs-in">
+<span class="tp-lbl">本站分類</span>
+<a class="tp-tab is-on" href="#people">十二人物</a>
+<a class="tp-tab" href="#model">房商 EQ 四維</a>
+<a class="tp-tab" href="#quiz">八題測驗</a>
+<a class="tp-tab" href="#table">人物對照表</a>
+<a class="tp-tab" href="#faq">常見問題</a>
+</div></nav>
+
+<div class="jy-crumb-bar"><div class="jy-wrap"><nav class="jy-crumb" aria-label="麵包屑">
+<a href="../index.html">首頁</a><i>›</i><a href="../knowledge/index.html">九回說識</a><i>›</i><b>金庸人物房產學</b>
+</nav></div></div>
+
+<main id="main">
+<section class="jy-hero">
+  <div class="jy-wrap jy-hero-in">
+    <div>
+      <span class="jy-kick">九回說識 · 人物不動產學</span>
+      <h1>個性決定你<em>買哪一種房</em><br>也決定你<em>繳多少學費</em></h1>
+      <p class="lead">同一間房，郭靖會問「繳不繳得起」，黃蓉會問「車位能不能拆算」，韋小寶會問「三個月後能不能換約」。這頁把十二位金庸人物的個性，翻成十二種買房行為，再用四個維度算出他們的<strong>房商 EQ</strong>——讓你先認出自己是誰，再決定下一步該算什麼。</p>
+      
+      <div class="jy-hero-cta">
+        <a class="jy-btn jy-btn-1" href="#quiz">先測你的房商 EQ →</a>
+        <a class="jy-btn jy-btn-2" href="#people">直接看十二人物</a>
+      </div>
+    </div>
+    <div><svg class="jy-dial" viewBox="0 0 420 420" role="img" aria-label="房商 EQ 四維羅盤：決策、風險、議價、查證">
+<defs>
+  <radialGradient id="jc" cx="50%" cy="45%" r="60%">
+    <stop offset="0" stop-color="#F3D98B"/><stop offset="1" stop-color="#C9A227"/>
+  </radialGradient>
+  <linearGradient id="jsq" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#2E6B5E"/><stop offset="1" stop-color="#16302B"/>
+  </linearGradient>
+</defs>
+<circle cx="210" cy="210" r="186" fill="none" stroke="rgba(201,162,39,.28)" stroke-width="1"/>
+<circle cx="210" cy="210" r="140" fill="none" stroke="rgba(244,237,224,.16)" stroke-width="1"/>
+<circle cx="210" cy="210" r="94" fill="none" stroke="rgba(244,237,224,.16)" stroke-width="1"/>
+<circle cx="210" cy="210" r="48" fill="none" stroke="rgba(244,237,224,.16)" stroke-width="1"/>
+<path d="M210 24 L210 396 M24 210 L396 210" stroke="rgba(244,237,224,.14)" stroke-width="1"/>
+<polygon points="210,86 334,210 210,334 86,210" fill="url(#jsq)" fill-opacity=".55" stroke="#2E6B5E" stroke-width="1.5"/>
+<polygon points="210,120 300,210 210,300 120,210" fill="none" stroke="rgba(201,162,39,.5)" stroke-width="1" stroke-dasharray="4 5"/>
+<circle cx="210" cy="210" r="30" fill="url(#jc)"/>
+<text x="210" y="217" text-anchor="middle" font-size="15" font-weight="800" fill="#1A1206" font-family="serif">EQ</text>
+<text x="210" y="42" text-anchor="middle" font-size="13" fill="#E7C765" font-weight="800">決策</text>
+<text x="210" y="388" text-anchor="middle" font-size="13" fill="#E7C765" font-weight="800">議價</text>
+<text x="44" y="214" text-anchor="middle" font-size="13" fill="#E7C765" font-weight="800">風險</text>
+<text x="376" y="214" text-anchor="middle" font-size="13" fill="#E7C765" font-weight="800">查證</text>
+<g font-size="11" fill="#9FB0A9">
+  <text x="330" y="120">郭靖</text><text x="330" y="140">黃蓉</text>
+  <text x="82" y="300">韋小寶</text><text x="82" y="320">張無忌</text>
+</g>
+</svg></div>
+  </div>
+</section>
+
+<section class="jy-sec" id="people">
+  <div class="jy-wrap">
+    <p class="jy-kicker">PEOPLE · 十二人物</p>
+    <h2 class="jy-h2">先認出你是誰：<span>十二種買房人格</span></h2>
+    <p class="jy-sub">每張卡有三件事：他的買房行為、他最常踩的坑、以及他最該先用哪一個試算工具。分數不是評價人格，是標出你的強項與缺口。</p>
+    <div class="jy-grid">
+<article class="jy-card" data-eq="66">
+  <div class="jy-card-top">
+    <div class="jy-ava"><img src="images/char-guojing.webp" alt="郭靖 武俠人物插畫" loading="lazy" width="64" height="64"></div>
+    <div class="jy-id"><b>郭靖</b><span>襄陽守將</span></div>
+    <span class="jy-type">守成型</span>
+  </div>
+  <div class="jy-eq">
+    <div class="jy-eq-num" style="color:#C9A227">66<small>房商 EQ</small></div>
+    <div class="jy-eq-bar"><i style="width:66%;background:#C9A227"></i></div>
+    <div class="jy-eq-tag" style="color:#C9A227">中段</div>
+  </div>
+  <dl class="jy-facts">
+    <dt>買房行為</dt><dd>自住導向，先看學區與通勤，貸款成數壓在 6 成以下，買了就放著不看短期漲跌。</dd>
+    <dt>常踩的坑</dt><dd>太保守。明明現金流撐得起，卻因為「怕繳不出房貸」而錯過可負擔的換屋窗口。</dd>
+    <dt>適合產品</dt><dd>蛋白區新成屋、學區宅</dd>
+  </dl>
+  <div class="jy-dims">
+    <span>決策 55</span><span>風險 30</span><span>議價 40</span><span>查證 75</span>
+  </div>
+  <a class="jy-link" href="../tools/loan-monthly-payment/index.html">用「房貸月付金」算一次 →</a>
+</article>
+<article class="jy-card" data-eq="89">
+  <div class="jy-card-top">
+    <div class="jy-ava"><img src="images/char-huangrong.webp" alt="黃蓉 武俠人物插畫" loading="lazy" width="64" height="64"></div>
+    <div class="jy-id"><b>黃蓉</b><span>桃花島主</span></div>
+    <span class="jy-type">精算型</span>
+  </div>
+  <div class="jy-eq">
+    <div class="jy-eq-num" style="color:#2E6B5E">89<small>房商 EQ</small></div>
+    <div class="jy-eq-bar"><i style="width:89%;background:#2E6B5E"></i></div>
+    <div class="jy-eq-tag" style="color:#2E6B5E">高段</div>
+  </div>
+  <dl class="jy-facts">
+    <dt>買房行為</dt><dd>先拆車位單價、再對實價登錄備註，議價前把屋主的持有年數與貸款餘額都查清楚。</dd>
+    <dt>常踩的坑</dt><dd>算得太細。為了 3 萬元的價差放棄一間自住條件明顯更好的房子。</dd>
+    <dt>適合產品</dt><dd>中古大樓、可拆算車位產品</dd>
+  </dl>
+  <div class="jy-dims">
+    <span>決策 85</span><span>風險 70</span><span>議價 95</span><span>查證 90</span>
+  </div>
+  <a class="jy-link" href="../tools/buy-total-cost/index.html">用「買方總支出」算一次 →</a>
+</article>
+<article class="jy-card" data-eq="70">
+  <div class="jy-card-top">
+    <div class="jy-ava"><img src="images/char-yangguo.webp" alt="楊過 武俠人物插畫" loading="lazy" width="64" height="64"></div>
+    <div class="jy-id"><b>楊過</b><span>古墓派</span></div>
+    <span class="jy-type">逆勢型</span>
+  </div>
+  <div class="jy-eq">
+    <div class="jy-eq-num" style="color:#C9A227">70<small>房商 EQ</small></div>
+    <div class="jy-eq-bar"><i style="width:70%;background:#C9A227"></i></div>
+    <div class="jy-eq-tag" style="color:#C9A227">中段</div>
+  </div>
+  <dl class="jy-facts">
+    <dt>買房行為</dt><dd>專挑別人不敢看的標的：老屋、畸零地、都更單元邊緣，靠翻新與整合賺價差。</dd>
+    <dt>常踩的坑</dt><dd>低估時間。都更要 100% 同意、危老要 3 年半，現金流常在第 18 個月斷掉。</dd>
+    <dt>適合產品</dt><dd>老屋改建、危老重建</dd>
+  </dl>
+  <div class="jy-dims">
+    <span>決策 70</span><span>風險 85</span><span>議價 60</span><span>查證 65</span>
+  </div>
+  <a class="jy-link" href="../tools/renewal-cost-share/index.html">用「都更共同負擔」算一次 →</a>
+</article>
+<article class="jy-card" data-eq="66">
+  <div class="jy-card-top">
+    <div class="jy-ava"><img src="images/char-xiaolongnv.webp" alt="小龍女 武俠人物插畫" loading="lazy" width="64" height="64"></div>
+    <div class="jy-id"><b>小龍女</b><span>古墓派</span></div>
+    <span class="jy-type">極簡型</span>
+  </div>
+  <div class="jy-eq">
+    <div class="jy-eq-num" style="color:#C9A227">66<small>房商 EQ</small></div>
+    <div class="jy-eq-bar"><i style="width:66%;background:#C9A227"></i></div>
+    <div class="jy-eq-tag" style="color:#C9A227">中段</div>
+  </div>
+  <dl class="jy-facts">
+    <dt>買房行為</dt><dd>低總價、安靜、公設比低就好；不追學區、不追景觀、不愛大廳與泳池。</dd>
+    <dt>常踩的坑</dt><dd>忽略轉手性。極簡產品在自住市場很舒服，但要賣時買方池子只有別人的三分之一。</dd>
+    <dt>適合產品</dt><dd>低公設華廈、郊區電梯公寓</dd>
+  </dl>
+  <div class="jy-dims">
+    <span>決策 50</span><span>風險 40</span><span>議價 55</span><span>查證 60</span>
+  </div>
+  <a class="jy-link" href="../tools/public-ratio/index.html">用「公設比與坪數」算一次 →</a>
+</article>
+<article class="jy-card" data-eq="54">
+  <div class="jy-card-top">
+    <div class="jy-ava"><img src="images/char-zhangwuji.webp" alt="張無忌 武俠人物插畫" loading="lazy" width="64" height="64"></div>
+    <div class="jy-id"><b>張無忌</b><span>明教教主</span></div>
+    <span class="jy-type">猶豫型</span>
+  </div>
+  <div class="jy-eq">
+    <div class="jy-eq-num" style="color:#A93226">54<small>房商 EQ</small></div>
+    <div class="jy-eq-bar"><i style="width:54%;background:#A93226"></i></div>
+    <div class="jy-eq-tag" style="color:#A93226">低段</div>
+  </div>
+  <dl class="jy-facts">
+    <dt>買房行為</dt><dd>看很多、買很少；容易被樣品屋、接待中心氣氛與「再不買就沒有了」帶走。</dd>
+    <dt>常踩的坑</dt><dd>議價前先露底。一開口就說「我真的很喜歡」，後面每一句都變成屋主的籌碼。</dd>
+    <dt>適合產品</dt><dd>成屋（看得到實體）</dd>
+  </dl>
+  <div class="jy-dims">
+    <span>決策 30</span><span>風險 45</span><span>議價 35</span><span>查證 55</span>
+  </div>
+  <a class="jy-link" href="../tools/unit-price-split/index.html">用「車位拆算與單價」算一次 →</a>
+</article>
+<article class="jy-card" data-eq="78">
+  <div class="jy-card-top">
+    <div class="jy-ava"><img src="images/char-zhaomin.webp" alt="趙敏 武俠人物插畫" loading="lazy" width="64" height="64"></div>
+    <div class="jy-id"><b>趙敏</b><span>汝陽王府</span></div>
+    <span class="jy-type">決斷型</span>
+  </div>
+  <div class="jy-eq">
+    <div class="jy-eq-num" style="color:#C9A227">78<small>房商 EQ</small></div>
+    <div class="jy-eq-bar"><i style="width:78%;background:#C9A227"></i></div>
+    <div class="jy-eq-tag" style="color:#C9A227">中段</div>
+  </div>
+  <dl class="jy-facts">
+    <dt>買房行為</dt><dd>核心地段、離捷運 500 公尺內、寧願單價高一點也不願通勤多 20 分鐘。</dd>
+    <dt>常踩的坑</dt><dd>追高。溢價 8% 進場，加上管理費與稅費，持有三年才發現報酬率被吃掉一半。</dd>
+    <dt>適合產品</dt><dd>蛋黃區捷運宅、預售指標案</dd>
+  </dl>
+  <div class="jy-dims">
+    <span>決策 95</span><span>風險 60</span><span>議價 75</span><span>查證 80</span>
+  </div>
+  <a class="jy-link" href="../tools/holding-cost/index.html">用「持有成本」算一次 →</a>
+</article>
+<article class="jy-card" data-eq="54">
+  <div class="jy-card-top">
+    <div class="jy-ava jy-ava--seal"><span>令</span></div>
+    <div class="jy-id"><b>令狐沖</b><span>華山派</span></div>
+    <span class="jy-type">隨性型</span>
+  </div>
+  <div class="jy-eq">
+    <div class="jy-eq-num" style="color:#A93226">54<small>房商 EQ</small></div>
+    <div class="jy-eq-bar"><i style="width:54%;background:#A93226"></i></div>
+    <div class="jy-eq-tag" style="color:#A93226">低段</div>
+  </div>
+  <dl class="jy-facts">
+    <dt>買房行為</dt><dd>租屋派。覺得房貸是枷鎖，錢寧願留在手上，搬家對他不是問題。</dd>
+    <dt>常踩的坑</dt><dd>沒有記帳。租了 12 年、每月 2.8 萬，累積 403 萬租金，卻說不出這筆錢換到什麼。</dd>
+    <dt>適合產品</dt><dd>租賃（先算租買平衡）</dd>
+  </dl>
+  <div class="jy-dims">
+    <span>決策 45</span><span>風險 55</span><span>議價 30</span><span>查證 45</span>
+  </div>
+  <a class="jy-link" href="../tools/rent-vs-buy/index.html">用「租屋 vs 購屋」算一次 →</a>
+</article>
+<article class="jy-card" data-eq="81">
+  <div class="jy-card-top">
+    <div class="jy-ava jy-ava--seal"><span>任</span></div>
+    <div class="jy-id"><b>任盈盈</b><span>日月神教</span></div>
+    <span class="jy-type">資源型</span>
+  </div>
+  <div class="jy-eq">
+    <div class="jy-eq-num" style="color:#2E6B5E">81<small>房商 EQ</small></div>
+    <div class="jy-eq-bar"><i style="width:81%;background:#2E6B5E"></i></div>
+    <div class="jy-eq-tag" style="color:#2E6B5E">高段</div>
+  </div>
+  <dl class="jy-facts">
+    <dt>買房行為</dt><dd>家族資助頭期款，直接買蛋黃區；但出資比例、登記名義、未來處分都會先講明。</dd>
+    <dt>常踩的坑</dt><dd>產權沒講清楚。頭期款是父母出的，登記在誰名下、賣掉怎麼分，往往十年後才吵。</dd>
+    <dt>適合產品</dt><dd>蛋黃區自住、家族共購</dd>
+  </dl>
+  <div class="jy-dims">
+    <span>決策 80</span><span>風險 65</span><span>議價 70</span><span>查證 85</span>
+  </div>
+  <a class="jy-link" href="../tools/buy-total-cost/index.html">用「買方總支出」算一次 →</a>
+</article>
+<article class="jy-card" data-eq="60">
+  <div class="jy-card-top">
+    <div class="jy-ava jy-ava--seal"><span>韋</span></div>
+    <div class="jy-id"><b>韋小寶</b><span>麗春院</span></div>
+    <span class="jy-type">投機型</span>
+  </div>
+  <div class="jy-eq">
+    <div class="jy-eq-num" style="color:#C9A227">60<small>房商 EQ</small></div>
+    <div class="jy-eq-bar"><i style="width:60%;background:#C9A227"></i></div>
+    <div class="jy-eq-tag" style="color:#C9A227">中段</div>
+  </div>
+  <dl class="jy-facts">
+    <dt>買房行為</dt><dd>預售換約、短進短出、槓桿開到滿；訊息來源是群組與代銷，不是實價登錄。</dd>
+    <dt>常踩的坑</dt><dd>稅與閉鎖期。持有 2 年內出售，房地合一稅 45%，加上仲介費與規費，賺的常常不夠繳。</dd>
+    <dt>適合產品</dt><dd>（不建議）短期進出</dd>
+  </dl>
+  <div class="jy-dims">
+    <span>決策 75</span><span>風險 95</span><span>議價 80</span><span>查證 25</span>
+  </div>
+  <a class="jy-link" href="../tools/house-tax/index.html">用「房地合一稅」算一次 →</a>
+</article>
+<article class="jy-card" data-eq="69">
+  <div class="jy-card-top">
+    <div class="jy-ava jy-ava--seal"><span>喬</span></div>
+    <div class="jy-id"><b>喬峰</b><span>丐幫幫主</span></div>
+    <span class="jy-type">承擔型</span>
+  </div>
+  <div class="jy-eq">
+    <div class="jy-eq-num" style="color:#C9A227">69<small>房商 EQ</small></div>
+    <div class="jy-eq-bar"><i style="width:69%;background:#C9A227"></i></div>
+    <div class="jy-eq-tag" style="color:#C9A227">中段</div>
+  </div>
+  <dl class="jy-facts">
+    <dt>買房行為</dt><dd>大坪數、家族共居，一次解決父母與小孩的房間；現金流抓得很穩，敢簽長約。</dd>
+    <dt>常踩的坑</dt><dd>為家人買單。房貸佔月收入 55%，自己的退休金流被壓縮到 65 歲以後才開始。</dd>
+    <dt>適合產品</dt><dd>四房電梯大樓、三代同鄰</dd>
+  </dl>
+  <div class="jy-dims">
+    <span>決策 70</span><span>風險 35</span><span>議價 50</span><span>查證 70</span>
+  </div>
+  <a class="jy-link" href="../tools/loan-monthly-payment/index.html">用「房貸月付金」算一次 →</a>
+</article>
+<article class="jy-card" data-eq="54">
+  <div class="jy-card-top">
+    <div class="jy-ava jy-ava--seal"><span>段</span></div>
+    <div class="jy-id"><b>段譽</b><span>大理國</span></div>
+    <span class="jy-type">理想型</span>
+  </div>
+  <div class="jy-eq">
+    <div class="jy-eq-num" style="color:#A93226">54<small>房商 EQ</small></div>
+    <div class="jy-eq-bar"><i style="width:54%;background:#A93226"></i></div>
+    <div class="jy-eq-tag" style="color:#A93226">低段</div>
+  </div>
+  <dl class="jy-facts">
+    <dt>買房行為</dt><dd>看景觀、看採光、看樣品屋的氛圍；對公設比、管理費、車位型式沒有概念。</dd>
+    <dt>常踩的坑</dt><dd>沒算固定支出。管理費每坪 90 元、40 坪每月 3,600 元，30 年共 129 萬，買前沒人告訴他。</dd>
+    <dt>適合產品</dt><dd>景觀宅（先看管理費）</dd>
+  </dl>
+  <div class="jy-dims">
+    <span>決策 40</span><span>風險 60</span><span>議價 35</span><span>查證 40</span>
+  </div>
+  <a class="jy-link" href="../tools/holding-cost/index.html">用「持有成本」算一次 →</a>
+</article>
+<article class="jy-card" data-eq="71">
+  <div class="jy-card-top">
+    <div class="jy-ava jy-ava--seal"><span>黃</span></div>
+    <div class="jy-id"><b>黃藥師</b><span>桃花島</span></div>
+    <span class="jy-type">品味型</span>
+  </div>
+  <div class="jy-eq">
+    <div class="jy-eq-num" style="color:#C9A227">71<small>房商 EQ</small></div>
+    <div class="jy-eq-bar"><i style="width:71%;background:#C9A227"></i></div>
+    <div class="jy-eq-tag" style="color:#C9A227">中段</div>
+  </div>
+  <dl class="jy-facts">
+    <dt>買房行為</dt><dd>訂製、老屋改建、自己畫圖；不看 CP 值，看的是比例、材料與光線。</dd>
+    <dt>常踩的坑</dt><dd>改造成本失控。老屋翻新每坪 8～12 萬，加上結構補強與法規，預算常超 40%。</dd>
+    <dt>適合產品</dt><dd>老屋改建、自地自建</dd>
+  </dl>
+  <div class="jy-dims">
+    <span>決策 80</span><span>風險 55</span><span>議價 60</span><span>查證 65</span>
+  </div>
+  <a class="jy-link" href="../tools/dev-cost/index.html">用「開發成本」算一次 →</a>
+</article>
+    </div>
+  </div>
+</section>
+
+<section class="jy-sec alt" id="model">
+  <div class="jy-wrap">
+    <p class="jy-kicker">MODEL · 四維量表</p>
+    <h2 class="jy-h2">房商 EQ 的四個維度，<span>與可複算的公式</span></h2>
+    <p class="jy-sub">不憑感覺打分。四個維度各有定義，加權後得出 0～100 分；同一組數字，任何人都能算出同一個結果。</p>
+    <div class="jy-dims-grid">
+      <div class="jy-dim"><span>DIMENSION 01</span><b>決策穩定</b><p>不是「快就好」，而是速度是否穩定。離 65 分（中庸偏快）越遠，扣分越多：太慢會錯過窗口，太快會在情緒高點簽約。</p></div>
+      <div class="jy-dim"><span>DIMENSION 02</span><b>風險校準</b><p>你知不知道自己能承受多少？理想值 60 分：太低（郭靖 30）會錯過可負擔的換屋，太高（韋小寶 95）會把槓桿開到斷點。</p></div>
+      <div class="jy-dim"><span>DIMENSION 03</span><b>議價紀律</b><p>能不能守住底價、能不能不在第一句就說「我很喜歡」。這是唯一可以靠流程補救的維度：先寫下上限，再進接待中心。</p></div>
+      <div class="jy-dim"><span>DIMENSION 04</span><b>資訊查證</b><p>有沒有查實價登錄備註、管委會修繕紀錄、使照與謄本。查證是四維裡權重最高的 35%，因為它能在簽約前擋掉大部分風險。</p></div>
+    </div>
+    <div class="jy-band">
+      <table>
+        <thead><tr><th>分數區間</th><th>代表人物</th><th>意義</th><th>下一步該做什麼</th></tr></thead>
+        <tbody>
+          <tr><td class="num">85–100</td><td>黃蓉 89</td><td>查證與紀律都在水準之上，容易敗在「太相信自己」</td><td>把持有成本與稅費算進去，避免溢價吃掉報酬</td></tr>
+          <tr><td class="num">80–84</td><td>任盈盈 81</td><td>資源充足又能等，弱點是「文件與登記常拖到最後」</td><td>交屋前把登記名義、貸款人、稅務一次定案</td></tr>
+          <tr><td class="num">70–79</td><td>趙敏 78、黃藥師 71、楊過 70</td><td>擅長抓進場點，但容易被「獨特」說服而忽略溢價</td><td>先算持有成本與轉手稅，再談這個價格值不值得</td></tr>
+          <tr><td class="num">60–69</td><td>喬峰 69、郭靖 66、小龍女 66、韋小寶 60</td><td>有一定判斷力，敗點集中在單一環節：查證或冷靜期</td><td>針對那一環設一道流程，例如簽約前 48 小時冷靜期</td></tr>
+          <tr><td class="num">60 以下</td><td>張無忌 54、令狐沖 54、段譽 54</td><td>不是不能買，是「先喜歡再查」的機率最高</td><td>先看兩次、查三次實價、再談價格，順序不能顛倒</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="jy-sec" id="quiz">
+  <div class="jy-wrap">
+    <p class="jy-kicker">QUIZ · 八題測驗</p>
+    <h2 class="jy-h2">你是哪一位？<span>八題測出你的江湖人格</span></h2>
+    <p class="jy-sub">每題選最接近你實際做法的那一項（不是你認為應該做的）。八題完成後，系統會用四維向量找你最接近的人物。</p>
+    <div class="jy-quiz">
+      <div class="jy-q"><p><b>Q1</b>準備買第一間房，你的第一步是？</p><div class="jy-opts"><label><input type="radio" name="q1" value="n"><span>先算每月能付多少房貸</span></label><label><input type="radio" name="q1" value="i"><span>先看實價登錄與備註</span></label><label><input type="radio" name="q1" value="d"><span>先問仲介有沒有便宜貨</span></label><label><input type="radio" name="q1" value="r"><span>先想要住哪一區</span></label></div></div>
+<div class="jy-q"><p><b>Q2</b>看到喜歡的房子，你多久決定？</p><div class="jy-opts"><label><input type="radio" name="q2" value="d"><span>當天就想下斡旋</span></label><label><input type="radio" name="q2" value="n"><span>回去算三天再說</span></label><label><input type="radio" name="q2" value="i"><span>再去看五次</span></label><label><input type="radio" name="q2" value="r"><span>等家人決定</span></label></div></div>
+<div class="jy-q"><p><b>Q3</b>屋主開價比實價高 12%，你會？</p><div class="jy-opts"><label><input type="radio" name="q3" value="n"><span>直接砍到實價以下</span></label><label><input type="radio" name="q3" value="i"><span>查同社區三個月成交</span></label><label><input type="radio" name="q3" value="d"><span>加價搶下來</span></label><label><input type="radio" name="q3" value="r"><span>先放著再看別間</span></label></div></div>
+<div class="jy-q"><p><b>Q4</b>貸款成數，你打算貸幾成？</p><div class="jy-opts"><label><input type="radio" name="q4" value="r"><span>能貸多少貸多少</span></label><label><input type="radio" name="q4" value="n"><span>留 3 成現金在手上</span></label><label><input type="radio" name="q4" value="i"><span>先算繳息占收入比</span></label><label><input type="radio" name="q4" value="d"><span>照長輩說的 7 成</span></label></div></div>
+<div class="jy-q"><p><b>Q5</b>代銷說「明天就漲價」，你的反應？</p><div class="jy-opts"><label><input type="radio" name="q5" value="d"><span>立刻簽</span></label><label><input type="radio" name="q5" value="i"><span>要求看書面</span></label><label><input type="radio" name="q5" value="n"><span>回去想兩天</span></label><label><input type="radio" name="q5" value="r"><span>算了不買</span></label></div></div>
+<div class="jy-q"><p><b>Q6</b>房子有漏水紀錄，你？</p><div class="jy-opts"><label><input type="radio" name="q6" value="n"><span>直接跳過</span></label><label><input type="radio" name="q6" value="i"><span>查管委會修繕紀錄</span></label><label><input type="radio" name="q6" value="r"><span>殺價買下來修</span></label><label><input type="radio" name="q6" value="d"><span>問鄰居再說</span></label></div></div>
+<div class="jy-q"><p><b>Q7</b>頭期款不足 100 萬，你會？</p><div class="jy-opts"><label><input type="radio" name="q7" value="d"><span>借信貸補</span></label><label><input type="radio" name="q7" value="n"><span>先租屋繼續存</span></label><label><input type="radio" name="q7" value="r"><span>找家人資助</span></label><label><input type="radio" name="q7" value="i"><span>買更遠更小的</span></label></div></div>
+<div class="jy-q"><p><b>Q8</b>簽約前，你看過幾次實體？</p><div class="jy-opts"><label><input type="radio" name="q8" value="d"><span>一次就夠</span></label><label><input type="radio" name="q8" value="i"><span>至少三次含雨天</span></label><label><input type="radio" name="q8" value="n"><span>兩次</span></label><label><input type="radio" name="q8" value="r"><span>看樣品屋就好</span></label></div></div>
+      <div class="jy-quiz-act">
+        <button type="button" id="jyGo">看我的結果</button>
+        <button type="button" id="jyReset" style="background:#8A9A92">重填</button>
+        <span id="jyHint">八題都要選，結果才有意義。</span>
+      </div>
+      <div class="jy-result" id="jyResult"></div>
+    </div>
+  </div>
+</section>
+
+<section class="jy-sec alt" id="table">
+  <div class="jy-wrap">
+    <p class="jy-kicker">TABLE · 對照表</p>
+    <h2 class="jy-h2">十二人物 × 適合產品 × <span>該用哪個工具</span></h2>
+    <p class="jy-sub">按房商 EQ 由高到低排。看到自己那一列，先把右邊那個工具按一次，再回去看房。</p>
+    <div class="jy-tbl">
+      <table>
+        <thead><tr><th>人物 / 型別</th><th>適合產品</th><th>房商 EQ</th><th>先用這個工具</th></tr></thead>
+        <tbody><tr><td><b>黃蓉</b><small>精算型</small></td><td>中古大樓、可拆算車位產品</td><td class="num">89</td><td><a href="../tools/buy-total-cost/index.html">買方總支出</a></td></tr>
+<tr><td><b>任盈盈</b><small>資源型</small></td><td>蛋黃區自住、家族共購</td><td class="num">81</td><td><a href="../tools/buy-total-cost/index.html">買方總支出</a></td></tr>
+<tr><td><b>趙敏</b><small>決斷型</small></td><td>蛋黃區捷運宅、預售指標案</td><td class="num">78</td><td><a href="../tools/holding-cost/index.html">持有成本</a></td></tr>
+<tr><td><b>黃藥師</b><small>品味型</small></td><td>老屋改建、自地自建</td><td class="num">71</td><td><a href="../tools/dev-cost/index.html">開發成本</a></td></tr>
+<tr><td><b>楊過</b><small>逆勢型</small></td><td>老屋改建、危老重建</td><td class="num">70</td><td><a href="../tools/renewal-cost-share/index.html">都更共同負擔</a></td></tr>
+<tr><td><b>喬峰</b><small>承擔型</small></td><td>四房電梯大樓、三代同鄰</td><td class="num">69</td><td><a href="../tools/loan-monthly-payment/index.html">房貸月付金</a></td></tr>
+<tr><td><b>郭靖</b><small>守成型</small></td><td>蛋白區新成屋、學區宅</td><td class="num">66</td><td><a href="../tools/loan-monthly-payment/index.html">房貸月付金</a></td></tr>
+<tr><td><b>小龍女</b><small>極簡型</small></td><td>低公設華廈、郊區電梯公寓</td><td class="num">66</td><td><a href="../tools/public-ratio/index.html">公設比與坪數</a></td></tr>
+<tr><td><b>韋小寶</b><small>投機型</small></td><td>（不建議）短期進出</td><td class="num">60</td><td><a href="../tools/house-tax/index.html">房地合一稅</a></td></tr>
+<tr><td><b>張無忌</b><small>猶豫型</small></td><td>成屋（看得到實體）</td><td class="num">54</td><td><a href="../tools/unit-price-split/index.html">車位拆算與單價</a></td></tr>
+<tr><td><b>令狐沖</b><small>隨性型</small></td><td>租賃（先算租買平衡）</td><td class="num">54</td><td><a href="../tools/rent-vs-buy/index.html">租屋 vs 購屋</a></td></tr>
+<tr><td><b>段譽</b><small>理想型</small></td><td>景觀宅（先看管理費）</td><td class="num">54</td><td><a href="../tools/holding-cost/index.html">持有成本</a></td></tr></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="jy-sec" id="faq">
+  <div class="jy-wrap">
+    <p class="jy-kicker">FAQ · 常見問題</p>
+    <h2 class="jy-h2">關於房商 EQ，<span>六個最常被問的問題</span></h2>
+    <div class="jy-faq"><details><summary>房商 EQ 是什麼？跟 IQ 有什麼不同？</summary><p>房商 EQ 指的是「面對房價、貸款、話術與家人意見時，你能不能做出不後悔的決定」。它跟 IQ 無關，跟四件事有關：決策速度是否穩定、風險承受度是否自知、議價紀律是否守得住、資訊查證是否做足。本頁把這四項量化成 0～100 分，再用金庸人物當成對照座標。</p></details><details><summary>分數低是不是就不能買房？</summary><p>不是。分數低代表你在某一個維度容易失手，不是不能買。例如韋小寶型的風險耐受 95、查證只有 25，問題不在敢不敢，而在「先查證再簽約」這個動作。只要把查證補上，他的決策速度反而是優勢。</p></details><details><summary>為什麼用金庸人物？</summary><p>因為人物的個性比抽象分類好記。當你說「我是張無忌型」，你身邊的人立刻懂那是「看很多、議價前先露底」。用人物當標籤，比用『保守型／積極型』更容易在家庭會議裡溝通。</p></details><details><summary>十二位人物的分數怎麼算的？</summary><p>四個維度各給一個分數後加權：資訊查證 35%、議價紀律 30%、決策穩定 20%（離 65 分越遠扣越多）、風險校準 15%（離 60 分越遠扣越多）。這是可複算的公式，不是憑感覺給分。</p></details><details><summary>測驗結果只能對應一位人物嗎？</summary><p>系統會找你四維向量最接近的人物，但多數人會同時落在兩位之間。實務上更有用的是：看那位人物的「常踩的坑」，因為那通常就是你下一次會犯的錯。</p></details><details><summary>這個網站跟九回其他單元怎麼搭配？</summary><p>人物卡上的每個連結都指向對應試算工具：郭靖型用房貸月付金、黃蓉型用買方總支出、楊過型用都更共同負擔、韋小寶型用房地合一稅。先用人物定位，再用工具算數字，是最不容易被話術帶走的順序。</p></details></div>
+  </div>
+</section>
+
+<section class="jy-fix">
+  <div class="jy-wrap">
+    <p class="jy-kicker">FIX · 對症下藥</p>
+    <h2 class="jy-h2">測完之後，<span>四種弱點對四個入口</span></h2>
+    <p class="jy-sub">人格只是起點。下面四張卡按「你最容易失手的那一步」分流，點進去就是可以查、可以算的地方，不必回頭從頭讀完制度。</p>
+    <div class="jy-fix-grid">
+      <a class="jy-fix-card" href="../urban-renewal/index.html">
+        <i>決策搖擺型</i>
+        <b>都更危老重建評估</b>
+        <span>合建、權利變換、自主更新三條路怎麼比、地主分回怎麼估，先看清規則再談要不要簽。</span>
+        <em>進都更危老 →</em>
+      </a>
+      <a class="jy-fix-card" href="../transaction-price-database/index.html">
+        <i>議價吃虧型</i>
+        <b>實價登錄行情比價</b>
+        <span>同一棟樓不同樓層的單價差、車位拆算、特殊交易怎麼排除，議價前先把底價查出來。</span>
+        <em>查實價登錄 →</em>
+      </a>
+      <a class="jy-fix-card" href="../taiwan-real-estate-glossary/index.html">
+        <i>查證不足型</i>
+        <b>不動產名詞庫 504 條</b>
+        <span>房仲話術裡的「可拆算」「使用分區」「容積移轉」到底指什麼，一詞一頁查到可驗證的定義。</span>
+        <em>查名詞庫 →</em>
+      </a>
+      <a class="jy-fix-card" href="../tools/index.html">
+        <i>風險低估型</i>
+        <b>50 種試算工具</b>
+        <span>房貸月付、買方總支出、淨租金投報、房地合一稅，把「感覺還得起」變成每月現金流數字。</span>
+        <em>用試算工具 →</em>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="jy-cta">
+  <div class="jy-wrap jy-cta-in">
+    <div>
+      <h3>先算數字，再談個性</h3>
+      <p>人物幫你認出弱點，工具幫你把弱點變成可計算的數字。</p>
+    </div>
+    <div style="display:flex;gap:.7rem;flex-wrap:wrap">
+      <a class="jy-btn jy-btn-1" href="../tools/index.html">50 種試算工具 →</a>
+      <a class="jy-btn jy-btn-2" href="../blog/index.html">看九回 BLOG</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="v10-footer">
+  <div class="v10-footer-in">
+    <div class="v10-fgrid">
+      <div class="v10-fbrand">
+        <b>九回 9Return</b>
+        <p>從一塊地到一間房：都更危老、土地開發、重劃區、建築史、區段行情與不動產試算，把散在法規、簡報與話術裡的資訊整理成可以查證、可以複算的知識庫。</p>
+      </div>
+      <div>
+        <h4>主題</h4>
+        <ul class="v10-flist"><li><a href="../urban-renewal/index.html">都更危老</a></li><li><a href="../land-development-handbook/index.html">土地開發</a></li><li><a href="../taichung_landzone/index.html">台中重劃區</a></li><li><a href="../architecture-atlas/index.html">世界建築史</a></li><li><a href="../tools/index.html">不動產工具 50 種</a></li><li><a href="../recalc/index.html">進階試算</a></li><li><a href="../transaction-price-database/index.html">區段行情</a></li><li><a href="../rent-map-calculator/index.html">租金地圖</a></li><li><a href="../taiwan-land-rezone/index.html">重劃區資料庫</a></li><li><a href="../leasing/index.html">租賃</a></li><li><a href="../sale/index.html">買賣</a></li><li><a href="../knowledge/index.html">知識庫</a></li><li><a href="../blog/index.html">九回 BLOG</a></li></ul>
+      </div>
+      <div>
+        <h4>關於</h4>
+        <ul class="v10-flist">
+          <li><a href="../about.html">關於九回</a></li>
+          <li><a href="../cases.html">案例</a></li>
+          <li><a href="../services.html">服務項目</a></li>
+          <li><a href="../pricing.html">收費方式</a></li>
+          <li><a href="../seo.html">網站方法論</a></li>
+          <li><a href="../contact.html">聯絡我們</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>聯絡</h4>
+        <p style="font-size:.84rem;line-height:1.9;color:#D8CFBF">舒安境工作室<br>規劃 · 設計 · 開發 · 整合行銷<br>
+        <a href="tel:+886968222201">0968-222201</a><br>
+        <a href="mailto:10return.com@gmail.com">10return.com@gmail.com</a></p>
+        <p style="margin-top:.7rem"><a href="https://line.me/R/ti/p/~331.today" target="_blank" rel="noopener">Line：331.today</a></p>
+      </div>
+    </div>
+    <div class="v10-fbottom">
+      <span>© <span id="v10Year">2026</span> 九回 9Return｜全台不動產知識整合站</span>
+      <span class="v10-flinks"><a href="../index.html">首頁</a><a href="../recalc/index.html">試算</a><a href="../tools/index.html">工具</a><a href="../urban-renewal/index.html">都更危老</a><a href="../sitemap.xml">網站地圖</a></span>
+    </div>
+  </div>
+</footer>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "金庸人物房產學：從個性看不動產喜好與房商 EQ", "description": "用十二位金庸人物的個性，拆解十二種買房行為與最常踩的坑，並以房商 EQ 四維量化。", "author": {"@type": "Organization", "name": "九回 9Return"}, "publisher": {"@type": "Organization", "name": "九回 9Return"}, "mainEntityOfPage": "https://9return.com/jinyong-psychology/", "inLanguage": "zh-TW"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "房商 EQ 是什麼？跟 IQ 有什麼不同？", "acceptedAnswer": {"@type": "Answer", "text": "房商 EQ 指的是「面對房價、貸款、話術與家人意見時，你能不能做出不後悔的決定」。它跟 IQ 無關，跟四件事有關：決策速度是否穩定、風險承受度是否自知、議價紀律是否守得住、資訊查證是否做足。本頁把這四項量化成 0～100 分，再用金庸人物當成對照座標。"}}, {"@type": "Question", "name": "分數低是不是就不能買房？", "acceptedAnswer": {"@type": "Answer", "text": "不是。分數低代表你在某一個維度容易失手，不是不能買。例如韋小寶型的風險耐受 95、查證只有 25，問題不在敢不敢，而在「先查證再簽約」這個動作。只要把查證補上，他的決策速度反而是優勢。"}}, {"@type": "Question", "name": "為什麼用金庸人物？", "acceptedAnswer": {"@type": "Answer", "text": "因為人物的個性比抽象分類好記。當你說「我是張無忌型」，你身邊的人立刻懂那是「看很多、議價前先露底」。用人物當標籤，比用『保守型／積極型』更容易在家庭會議裡溝通。"}}, {"@type": "Question", "name": "十二位人物的分數怎麼算的？", "acceptedAnswer": {"@type": "Answer", "text": "四個維度各給一個分數後加權：資訊查證 35%、議價紀律 30%、決策穩定 20%（離 65 分越遠扣越多）、風險校準 15%（離 60 分越遠扣越多）。這是可複算的公式，不是憑感覺給分。"}}, {"@type": "Question", "name": "測驗結果只能對應一位人物嗎？", "acceptedAnswer": {"@type": "Answer", "text": "系統會找你四維向量最接近的人物，但多數人會同時落在兩位之間。實務上更有用的是：看那位人物的「常踩的坑」，因為那通常就是你下一次會犯的錯。"}}, {"@type": "Question", "name": "這個網站跟九回其他單元怎麼搭配？", "acceptedAnswer": {"@type": "Answer", "text": "人物卡上的每個連結都指向對應試算工具：郭靖型用房貸月付金、黃蓉型用買方總支出、楊過型用都更共同負擔、韋小寶型用房地合一稅。先用人物定位，再用工具算數字，是最不容易被話術帶走的順序。"}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首頁", "item": "https://9return.com/"}, {"@type": "ListItem", "position": 2, "name": "九回說識", "item": "https://9return.com/knowledge/"}, {"@type": "ListItem", "position": 3, "name": "金庸人物房產學"}]}]}</script>
+<script>
+(function(){
+  var PEOPLE = [{"n": "郭靖", "t": "守成型", "d": 55, "r": 30, "n2": 40, "i": 75, "eq": 66, "buy": "自住導向，先看學區與通勤，貸款成數壓在 6 成以下，買了就放著不看短期漲跌。", "pit": "太保守。明明現金流撐得起，卻因為「怕繳不出房貸」而錯過可負擔的換屋窗口。", "good": "蛋白區新成屋、學區宅", "tool": "../tools/loan-monthly-payment/", "tooln": "房貸月付金"}, {"n": "黃蓉", "t": "精算型", "d": 85, "r": 70, "n2": 95, "i": 90, "eq": 89, "buy": "先拆車位單價、再對實價登錄備註，議價前把屋主的持有年數與貸款餘額都查清楚。", "pit": "算得太細。為了 3 萬元的價差放棄一間自住條件明顯更好的房子。", "good": "中古大樓、可拆算車位產品", "tool": "../tools/buy-total-cost/", "tooln": "買方總支出"}, {"n": "楊過", "t": "逆勢型", "d": 70, "r": 85, "n2": 60, "i": 65, "eq": 70, "buy": "專挑別人不敢看的標的：老屋、畸零地、都更單元邊緣，靠翻新與整合賺價差。", "pit": "低估時間。都更要 100% 同意、危老要 3 年半，現金流常在第 18 個月斷掉。", "good": "老屋改建、危老重建", "tool": "../tools/renewal-cost-share/", "tooln": "都更共同負擔"}, {"n": "小龍女", "t": "極簡型", "d": 50, "r": 40, "n2": 55, "i": 60, "eq": 66, "buy": "低總價、安靜、公設比低就好；不追學區、不追景觀、不愛大廳與泳池。", "pit": "忽略轉手性。極簡產品在自住市場很舒服，但要賣時買方池子只有別人的三分之一。", "good": "低公設華廈、郊區電梯公寓", "tool": "../tools/public-ratio/", "tooln": "公設比與坪數"}, {"n": "張無忌", "t": "猶豫型", "d": 30, "r": 45, "n2": 35, "i": 55, "eq": 54, "buy": "看很多、買很少；容易被樣品屋、接待中心氣氛與「再不買就沒有了」帶走。", "pit": "議價前先露底。一開口就說「我真的很喜歡」，後面每一句都變成屋主的籌碼。", "good": "成屋（看得到實體）", "tool": "../tools/unit-price-split/", "tooln": "車位拆算與單價"}, {"n": "趙敏", "t": "決斷型", "d": 95, "r": 60, "n2": 75, "i": 80, "eq": 78, "buy": "核心地段、離捷運 500 公尺內、寧願單價高一點也不願通勤多 20 分鐘。", "pit": "追高。溢價 8% 進場，加上管理費與稅費，持有三年才發現報酬率被吃掉一半。", "good": "蛋黃區捷運宅、預售指標案", "tool": "../tools/holding-cost/", "tooln": "持有成本"}, {"n": "令狐沖", "t": "隨性型", "d": 45, "r": 55, "n2": 30, "i": 45, "eq": 54, "buy": "租屋派。覺得房貸是枷鎖，錢寧願留在手上，搬家對他不是問題。", "pit": "沒有記帳。租了 12 年、每月 2.8 萬，累積 403 萬租金，卻說不出這筆錢換到什麼。", "good": "租賃（先算租買平衡）", "tool": "../tools/rent-vs-buy/", "tooln": "租屋 vs 購屋"}, {"n": "任盈盈", "t": "資源型", "d": 80, "r": 65, "n2": 70, "i": 85, "eq": 81, "buy": "家族資助頭期款，直接買蛋黃區；但出資比例、登記名義、未來處分都會先講明。", "pit": "產權沒講清楚。頭期款是父母出的，登記在誰名下、賣掉怎麼分，往往十年後才吵。", "good": "蛋黃區自住、家族共購", "tool": "../tools/buy-total-cost/", "tooln": "買方總支出"}, {"n": "韋小寶", "t": "投機型", "d": 75, "r": 95, "n2": 80, "i": 25, "eq": 60, "buy": "預售換約、短進短出、槓桿開到滿；訊息來源是群組與代銷，不是實價登錄。", "pit": "稅與閉鎖期。持有 2 年內出售，房地合一稅 45%，加上仲介費與規費，賺的常常不夠繳。", "good": "（不建議）短期進出", "tool": "../tools/house-tax/", "tooln": "房地合一稅"}, {"n": "喬峰", "t": "承擔型", "d": 70, "r": 35, "n2": 50, "i": 70, "eq": 69, "buy": "大坪數、家族共居，一次解決父母與小孩的房間；現金流抓得很穩，敢簽長約。", "pit": "為家人買單。房貸佔月收入 55%，自己的退休金流被壓縮到 65 歲以後才開始。", "good": "四房電梯大樓、三代同鄰", "tool": "../tools/loan-monthly-payment/", "tooln": "房貸月付金"}, {"n": "段譽", "t": "理想型", "d": 40, "r": 60, "n2": 35, "i": 40, "eq": 54, "buy": "看景觀、看採光、看樣品屋的氛圍；對公設比、管理費、車位型式沒有概念。", "pit": "沒算固定支出。管理費每坪 90 元、40 坪每月 3,600 元，30 年共 129 萬，買前沒人告訴他。", "good": "景觀宅（先看管理費）", "tool": "../tools/holding-cost/", "tooln": "持有成本"}, {"n": "黃藥師", "t": "品味型", "d": 80, "r": 55, "n2": 60, "i": 65, "eq": 71, "buy": "訂製、老屋改建、自己畫圖；不看 CP 值，看的是比例、材料與光線。", "pit": "改造成本失控。老屋翻新每坪 8～12 萬，加上結構補強與法規，預算常超 40%。", "good": "老屋改建、自地自建", "tool": "../tools/dev-cost/", "tooln": "開發成本"}];
+  var KEYS = ["d","r","n","i"];
+  var go = document.getElementById("jyGo");
+  var reset = document.getElementById("jyReset");
+  var out = document.getElementById("jyResult");
+  if(!go) return;
+  go.addEventListener("click", function(){
+    var sc = {d:0,r:0,n:0,i:0}, miss = 0, total = 0;
+    for(var q=1;q<=8;q++){
+      var el = document.querySelector('input[name="q'+q+'"]:checked');
+      if(!el){ miss++; continue; }
+      sc[el.value] += 100/2; total++;
+    }
+    if(miss>0){ document.getElementById("jyHint").textContent = "還有 "+miss+" 題沒選。"; return; }
+    KEYS.forEach(function(k){ sc[k] = Math.max(0, Math.min(100, Math.round(sc[k]))); });
+    var best=null, bd=1e9;
+    PEOPLE.forEach(function(p){
+      var dd = Math.pow(sc.d-p.d,2)+Math.pow(sc.r-p.r,2)+Math.pow(sc.n-p.n2,2)+Math.pow(sc.i-p.i,2);
+      if(dd<bd){ bd=dd; best=p; }
+    });
+    var myEq = Math.round(0.35*sc.i + 0.30*sc.n + 0.20*Math.max(0,100-Math.abs(sc.d-65)*1.2) + 0.15*Math.max(0,100-Math.abs(sc.r-60)*1.1));
+    out.innerHTML = '<b>你最接近：'+best.n+'（'+best.t+'）</b><span class="sc">'+myEq+'</span>'
+      + '<p style="margin:.6rem 0 .3rem;font-size:.9rem;color:#41524A">四維：決策 '+sc.d+'／風險 '+sc.r+'／議價 '+sc.n+'／查證 '+sc.i+'</p>'
+      + '<p style="margin:.4rem 0;font-size:.9rem;line-height:1.9;color:#41524A">他的買房行為：'+best.buy+'<br>他最常踩的坑：'+best.pit+'</p>'
+      + '<p style="margin:.6rem 0 0;font-size:.9rem">建議先用：<a href="'+best.tool+'" style="color:#A93226;font-weight:800">'+best.tooln+' →</a></p>';
+    out.classList.add("show");
+    out.scrollIntoView({behavior:"smooth",block:"center"});
+  });
+  reset.addEventListener("click", function(){
+    document.querySelectorAll('.jy-quiz input:checked').forEach(function(x){ x.checked=false; });
+    out.classList.remove("show");
+    document.getElementById("jyHint").textContent = "八題都要選，結果才有意義。";
+  });
+})();
+</script>
+<script src="../assets/js/topic-tabs.js" defer></script>
+<script src="../assets/js/site-rail.js" defer></script>
+<script src="../assets/js/nav-link.js" defer></script>
+</body>
+</html>

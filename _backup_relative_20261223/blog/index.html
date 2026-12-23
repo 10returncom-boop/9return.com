@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九回 BLOG｜台中不動產的觀察、算式與判例</title>
+<meta name="description" content="每月三篇，只寫能驗證的事：台中房價數據、都更危老制度、土地期程、稅務與投報算式，每篇都附可查的數字與可直接使用的工具。">
+<link rel="canonical" href="https://9return.com/blog/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="九回 9Return">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="九回 BLOG｜台中不動產的觀察、算式與判例">
+<meta property="og:description" content="每月三篇，只寫能驗證的事：台中房價數據、都更危老制度、土地期程、稅務與投報算式，每篇都附可查的數字與可直接使用的工具。">
+<meta property="og:url" content="https://9return.com/blog/">
+<meta property="og:image" content="https://9return.com/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="九回 BLOG｜台中不動產的觀察、算式與判例">
+<meta name="twitter:description" content="每月三篇，只寫能驗證的事：台中房價數據、都更危老制度、土地期程、稅務與投報算式，每篇都附可查的數字與可直接使用的工具。">
+<meta name="twitter:image" content="https://9return.com/assets/og-image.png">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/favicon.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;800&family=Noto+Serif+TC:wght@600;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/v10.css">
+<link rel="stylesheet" href="../assets/css/chart-2d.css">
+<link rel="stylesheet" href="../assets/css/card-2d.css">
+<style>
+.bl-hero{background:radial-gradient(120% 130% at 10% 0%,#1B3A56 0%,#152230 55%,#0F1720 100%);color:#F2F6F9;padding:3rem 0 3.2rem;position:relative;overflow:hidden}
+.bl-hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:56px 56px;mask-image:radial-gradient(85% 70% at 15% 0%,#000 20%,transparent 80%)}
+.bl-in{position:relative;width:min(1200px,92vw);margin:0 auto}
+.bl-badge{display:inline-flex;gap:.45rem;align-items:center;padding:.3rem .8rem;border-radius:999px;background:rgba(168,121,42,.2);border:1px solid rgba(214,168,92,.45);color:#F0D6A6;font-size:.76rem;font-weight:800;letter-spacing:.12em}
+.bl-hero h1{margin:1rem 0 .7rem;font-size:clamp(1.9rem,3.4vw,2.9rem);line-height:1.2;font-weight:900;letter-spacing:-.01em}
+.bl-hero h1 em{font-style:normal;color:#F3C877}
+.bl-hero p{margin:0;max-width:40em;color:#C6D3DE;line-height:1.9}
+.bl-cats{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.3rem}
+.bl-cat{padding:.42rem .9rem;border-radius:999px;border:1px solid rgba(255,255,255,.22);color:#DCE6EE;font-size:.82rem;font-weight:700;text-decoration:none}
+.bl-cat:hover{background:rgba(255,255,255,.12)}
+.bl-feat{display:grid;grid-template-columns:1.05fr .95fr;gap:1.6rem;align-items:stretch;margin-top:1.7rem;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:22px;padding:1.1rem}
+.bl-feat .c2d{height:100%;min-height:210px;background:rgba(255,255,255,.09);border-radius:16px}
+.bl-feat .c2d svg{height:150px}
+.bl-feat-tx{display:flex;flex-direction:column;justify-content:center;gap:.7rem;padding:.4rem .6rem}
+.bl-feat-tx .tag{font-size:.74rem;font-weight:900;letter-spacing:.1em;color:#F3C877}
+.bl-feat-tx h3{margin:0;font-size:1.32rem;line-height:1.5;font-weight:900;color:#fff}
+.bl-feat-tx p{margin:0;color:#BCCBD7;font-size:.92rem;line-height:1.85}
+.bl-feat-tx a.more{align-self:flex-start;margin-top:.3rem;padding:.5rem 1.05rem;border-radius:999px;background:#F3C877;color:#22160A;font-weight:900;font-size:.86rem;text-decoration:none}
+.bl-sec{width:min(1200px,92vw);margin:0 auto;padding:3rem 0 0}
+.bl-sec-h{display:flex;justify-content:space-between;align-items:flex-end;gap:1rem;flex-wrap:wrap;margin-bottom:1.1rem}
+.bl-kick{font-size:.75rem;font-weight:900;letter-spacing:.14em;color:#A8792A}
+.bl-sec h2{margin:.3rem 0 0;font-size:clamp(1.3rem,2vw,1.75rem);font-weight:900;color:#152230}
+.bl-sub{margin:.5rem 0 0;color:#5A6B78;font-size:.95rem;line-height:1.85;max-width:50em}
+.bl-grid.bl-grid--3{grid-template-columns:repeat(3,1fr)}
+.bl-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;margin-top:1.2rem}
+.bl-card{display:flex;flex-direction:column;gap:.65rem;padding:1.05rem 1.15rem 1.1rem;border-radius:20px;background:linear-gradient(170deg,#FFFFFF,#F5F8FA);border:1px solid rgba(21,34,48,.09);box-shadow:0 20px 34px -32px rgba(21,34,48,.6);text-decoration:none;color:#152230;transition:transform .18s,box-shadow .18s}
+.bl-card:hover{transform:translateY(-3px);box-shadow:0 26px 42px -28px rgba(21,34,48,.55)}
+.bl-card .c2d{height:116px;background:#EEF4F8;border-radius:14px}
+.bl-card .c2d svg{height:96px}
+.bl-meta{display:flex;gap:.6rem;align-items:center;font-size:.76rem;color:#7A8B98;font-weight:700}
+.bl-meta b{color:#2F6F9E}
+.bl-card h3{margin:0;font-size:1.05rem;line-height:1.55;font-weight:900}
+.bl-card p{margin:0;font-size:.88rem;line-height:1.85;color:#4E5F6D}
+.bl-card .go{margin-top:auto;padding-top:.5rem;border-top:1px dashed rgba(21,34,48,.14);font-size:.78rem;font-weight:800;color:#A8792A}
+.bl-author{display:grid;grid-template-columns:auto 1fr;gap:1.2rem;align-items:center;padding:1.25rem 1.35rem;border-radius:20px;background:#152230;color:#DCE6EE;margin-top:2.4rem}
+.bl-author b{color:#F3C877;font-size:1rem}
+.bl-author p{margin:.45rem 0 0;font-size:.9rem;line-height:1.95;color:#BCCBD7}
+.bl-av{width:74px;height:74px;border-radius:50%;background:linear-gradient(160deg,#F3C877,#A8792A);display:flex;align-items:center;justify-content:center;font-size:1.6rem;font-weight:900;color:#22160A}
+.art{width:min(760px,92vw);margin:0 auto;padding:2.4rem 0 0}
+.art-h{border-bottom:1px solid rgba(21,34,48,.1);padding-bottom:1.4rem}
+.art-cat{display:inline-block;padding:.28rem .7rem;border-radius:999px;background:rgba(47,111,158,.12);color:#2F6F9E;font-size:.75rem;font-weight:900;letter-spacing:.08em}
+.art h1{margin:.85rem 0 .7rem;font-size:clamp(1.6rem,3vw,2.25rem);line-height:1.4;font-weight:900;color:#152230;letter-spacing:-.01em}
+.art .dek{margin:0;font-size:1.02rem;line-height:1.95;color:#4E5F6D}
+.art-meta{display:flex;flex-wrap:wrap;gap:1rem;margin-top:1rem;font-size:.82rem;color:#7A8B98;font-weight:700}
+.art-body{padding:1.6rem 0 0;font-size:1rem;line-height:2.05;color:#2C3A46}
+.art-body h2{margin:2.2rem 0 .7rem;font-size:1.26rem;font-weight:900;color:#152230;letter-spacing:-.01em;padding-left:.7rem;border-left:4px solid #A8792A}
+.art-body h3{margin:1.5rem 0 .5rem;font-size:1.05rem;font-weight:900;color:#22323F}
+.art-body p{margin:.7rem 0}
+.art-body ul,.art-body ol{margin:.7rem 0;padding-left:1.3rem}
+.art-body li{margin:.35rem 0}
+.art-body table{width:100%;border-collapse:collapse;font-size:.88rem;margin:1rem 0;background:#fff;border-radius:12px;overflow:hidden}
+.art-body th{background:#EEF3F7;text-align:left;padding:.6rem .7rem;font-weight:800;font-size:.82rem;color:#22323F;border-bottom:1px solid rgba(21,34,48,.1)}
+.art-body td{padding:.55rem .7rem;border-bottom:1px solid rgba(21,34,48,.07);vertical-align:top}
+.art-body strong{color:#152230}
+.art-body a{color:#2F6F9E;font-weight:700}
+.art-take{margin:1.6rem 0;padding:1rem 1.15rem;border-radius:16px;background:#FBF6EC;border-left:4px solid #A8792A;font-size:.94rem;line-height:1.95;color:#3C4C59}
+.art-take b{color:#8A5F14}
+.art-foot{margin:2.4rem 0 0;padding-top:1.4rem;border-top:1px solid rgba(21,34,48,.1)}
+.art-foot h3{margin:0 0 .8rem;font-size:1rem;font-weight:900;color:#152230}
+.art-rel{display:grid;grid-template-columns:1fr 1fr;gap:.9rem}
+.art-rel a{padding:.85rem 1rem;border-radius:14px;background:#F5F8FA;border:1px solid rgba(21,34,48,.08);text-decoration:none;color:#22323F;font-weight:800;font-size:.9rem;line-height:1.6}
+.art-rel a span{display:block;font-weight:600;font-size:.78rem;color:#7A8B98;margin-top:.25rem}
+@media(max-width:900px){.bl-grid.bl-grid--3{grid-template-columns:1fr}.bl-feat{grid-template-columns:1fr}.bl-grid,.art-rel{grid-template-columns:1fr}.bl-author{grid-template-columns:1fr}}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Blog","name":"九回 BLOG","url":"https://9return.com/blog/","description":"九回 9Return 的觀察與算式：市場數據、制度解讀、稅務與投報的實務拆解。","publisher":{"@type":"Organization","name":"九回 9Return","url":"https://9return.com/"},"blogPost":[{"@type":"BlogPosting","headline":"央行 12/18 新制：升息半碼、四項房市管制同步鬆綁","url":"https://9return.com/blog/cbc-dec-2026-credit-easing/","datePublished":"2026-12-23","articleSection":"市場觀察"},{"@type":"BlogPosting","headline":"第二戶貸款成數解禁：你的自備款可以少多少","url":"https://9return.com/blog/second-home-loan-after-cap-removal/","datePublished":"2026-12-23","articleSection":"市場觀察"},{"@type":"BlogPosting","headline":"危老重建還是都更？三張表算出你該走哪條路","url":"https://9return.com/blog/renewal-vs-danger-old-timeline/","datePublished":"2026-12-22","articleSection":"都更危老"},{"@type":"BlogPosting","headline":"升息又鬆綁：央行這步棋在打什麼算盤","url":"https://9return.com/blog/rate-hike-vs-easing-paradox/","datePublished":"2026-12-22","articleSection":"市場觀察"},{"@type":"BlogPosting","headline":"豪宅門檻上調：台北 8,000 萬、其他地區 5,000 萬那條線","url":"https://9return.com/blog/luxury-home-threshold-8000/","datePublished":"2026-12-21","articleSection":"市場觀察"},{"@type":"BlogPosting","headline":"2026 台中房價觀察：五個數字決定你該不該現在進場","url":"https://9return.com/blog/2026-taichung-price-outlook/","datePublished":"2026-12-21","articleSection":"市場觀察"},{"@type":"BlogPosting","headline":"房地合一 2.0：持有幾年賣，稅金差多少？","url":"https://9return.com/blog/house-tax-2-holding-period/","datePublished":"2026-12-20","articleSection":"稅務試算"},{"@type":"BlogPosting","headline":"工業區閒置土地貸款解禁：廠房與地主的資金活水","url":"https://9return.com/blog/industrial-land-loan-unlock/","datePublished":"2026-12-20","articleSection":"土地開發"},{"@type":"BlogPosting","headline":"預售屋不能換約之後，資金怎麼安排才不會卡住","url":"https://9return.com/blog/presale-contract-transfer-ban/","datePublished":"2026-12-19","articleSection":"買賣實務"},{"@type":"BlogPosting","headline":"2027 台中房市：五個會動的變數","url":"https://9return.com/blog/2027-housing-outlook-taichung/","datePublished":"2026-12-19","articleSection":"市場觀察"},{"@type":"BlogPosting","headline":"建商餘屋貸款回到 4 成：對買方是好事還是壞事","url":"https://9return.com/blog/builder-unsold-loan-40/","datePublished":"2026-12-18","articleSection":"買賣實務"},{"@type":"BlogPosting","headline":"100% 同意有多難？危老案卡關的三種真實情況","url":"https://9return.com/blog/urban-renewal-100-percent-consent/","datePublished":"2026-12-18","articleSection":"都更危老"},{"@type":"BlogPosting","headline":"14 期 vs 水湳：兩塊台中蛋黃區，單價與期程差在哪","url":"https://9return.com/blog/taichung-phase14-vs-shuinan/","datePublished":"2026-12-17","articleSection":"重劃區"},{"@type":"BlogPosting","headline":"寬限期不是免費：3 年只繳息的真實成本","url":"https://9return.com/blog/mortgage-grace-period-truth/","datePublished":"2026-12-17","articleSection":"稅務試算"},{"@type":"BlogPosting","headline":"1.3 倍與 1.15 倍：容積獎勵的兩條上限怎麼用","url":"https://9return.com/blog/far-bonus-130-vs-115/","datePublished":"2026-12-16","articleSection":"都更危老"},{"@type":"BlogPosting","headline":"重劃 vs 都更：地主拿到的房子，稅差在哪","url":"https://9return.com/blog/rezone-vs-urban-renewal-tax/","datePublished":"2026-12-16","articleSection":"稅務試算"},{"@type":"BlogPosting","headline":"房客徵信五件事：比押金更能保命","url":"https://9return.com/blog/tenant-screening-5-checks/","datePublished":"2026-12-15","articleSection":"租賃投報"},{"@type":"BlogPosting","headline":"租金投報 4% 的真相：房東實拿只有 2.5%","url":"https://9return.com/blog/rental-yield-truth/","datePublished":"2026-12-15","articleSection":"租賃投報"},{"@type":"BlogPosting","headline":"包租代管 vs 自己出租：實拿差多少","url":"https://9return.com/blog/rental-manage-vs-diy/","datePublished":"2026-12-14","articleSection":"租賃投報"},{"@type":"BlogPosting","headline":"土增稅一生一次與一生一屋：順序錯了多繳几十萬","url":"https://9return.com/blog/land-tax-once-in-life/","datePublished":"2026-12-13","articleSection":"稅務試算"},{"@type":"BlogPosting","headline":"實價登錄為什麼慢 45 天：那段空窗你該看什麼","url":"https://9return.com/blog/actual-price-45-days-lag/","datePublished":"2026-12-12","articleSection":"市場觀察"},{"@type":"BlogPosting","headline":"重劃區的價格是期程函數：8～12 年怎麼算進你的報酬","url":"https://9return.com/blog/land-rezone-timeline/","datePublished":"2026-12-11","articleSection":"土地開發"},{"@type":"BlogPosting","headline":"建商會不會倒？從履約保證與財務指標看得出來","url":"https://9return.com/blog/builder-financial-health/","datePublished":"2026-12-10","articleSection":"買賣實務"},{"@type":"BlogPosting","headline":"台中捷運藍線：18 站沿線的房價與開發題材","url":"https://9return.com/blog/taichung-blue-line-stations/","datePublished":"2026-12-09","articleSection":"市場觀察"}]}</script>
+<script>/* 9r-local-preview */(function(){if(location.protocol!=="file:")return;var P="../";function f(){var as=document.querySelectorAll('a[href^="/"]');for(var i=0;i<as.length;i++){var h=as[i].getAttribute("href");if(h.slice(0,2)==="//")continue;var p=h.slice(1);if(p===""||p.slice(-1)==="/")p+="index.html";as[i].setAttribute("href",P+p);}}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",f);else f();})();</script>
+<style>
+/* blog sidebar 2026-12-23 */
+.bl-layout{width:min(1460px,94vw);margin:0 auto;display:grid;grid-template-columns:252px minmax(0,1fr);gap:2.4rem;align-items:start}
+.bl-stream .bl-sec{width:auto;margin:0;padding:3rem 0 0}
+.bl-side{position:sticky;top:calc(66px + 1.4rem);display:flex;flex-direction:column;gap:.9rem;padding-top:3rem}
+.bs-card{background:#fff;border:1px solid rgba(21,34,48,.1);border-radius:16px;padding:1rem 1.05rem 1.1rem;box-shadow:0 14px 26px -24px rgba(21,34,48,.5)}
+.bs-card h5{margin:0 0 .7rem;font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:#8A7E6C;font-weight:800}
+.bs-cats{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.1rem}
+.bs-cat{display:flex;justify-content:space-between;align-items:center;padding:.38rem .5rem;border-radius:8px;color:#2C3A46;text-decoration:none;font-size:.88rem;font-weight:700}
+.bs-cat i{font-style:normal;font-size:.74rem;color:#9AA7B3;font-weight:800}
+.bs-cat:hover{background:#F2F6F9;color:#152230}
+.bs-cat.is-on{background:#152230;color:#F5EFE3}
+.bs-cat.is-on i{color:#F3C877}
+.bs-list{margin:0;padding-left:1.1rem;display:flex;flex-direction:column;gap:.55rem}
+.bs-list li{font-size:.85rem;line-height:1.6}
+.bs-list a{color:#2C3A46;text-decoration:none;font-weight:700}
+.bs-list a:hover{color:#A8792A}
+.bs-tool{display:block;padding:.5rem .55rem;border-radius:9px;text-decoration:none;color:#152230}
+.bs-tool:hover{background:#F2F6F9}
+.bs-tool b{display:block;font-size:.86rem}
+.bs-tool span{display:block;font-size:.74rem;color:#7A8B98;margin-top:.1rem}
+.bs-more{display:inline-block;margin-top:.5rem;font-size:.78rem;font-weight:800;color:#A8792A;text-decoration:none}
+.bs-side-author{display:flex;gap:.7rem;align-items:center}
+.bs-av{width:38px;height:38px;border-radius:50%;background:linear-gradient(160deg,#F3C877,#A8792A);display:grid;place-items:center;font-weight:900;color:#22160A;flex:none}
+.bs-side-author b{font-size:.86rem;color:#152230}
+.bs-side-author p{margin:.15rem 0 0;font-size:.72rem;line-height:1.5;color:#7A8B98}
+.bl-card.is-hide{display:none!important}
+@media(max-width:1024px){
+  .bl-layout{grid-template-columns:1fr;gap:0;width:min(1200px,92vw)}
+  .bl-side{position:static;flex-direction:row;overflow-x:auto;padding:2rem 0 .2rem;gap:.7rem;scrollbar-width:none}
+  .bl-side::-webkit-scrollbar{display:none}
+  .bs-card{flex:0 0 auto;min-width:216px}
+  .bl-stream .bl-sec{padding-top:2rem}
+}
+</style>
+<link rel="stylesheet" href="../assets/css/topic-tabs.css">
+</head>
+<body>
+<header class="v10-header">
+  <div class="v10-header-in">
+    <a class="v10-brand" href="/" aria-label="九回 9Return 首頁">
+      <span class="v10-mark">九</span>
+      <span class="v10-brand-tx"><b>九回</b><span>9Return</span></span>
+    </a>
+    <nav class="v10-nav" aria-label="主要導覽"><a href="/transaction-price-database/" title="小九說市｜區段行情與實價資料庫" data-col="c1">小九說市</a><a href="/sale/" title="小九出行｜買賣八步與費用表" data-col="c1">小九出行</a><a href="/land-development-handbook/" title="小九田地｜土地開發全流程" data-col="c1">小九田地</a><a href="/knowledge/" title="九回說識｜知識庫與名詞庫" data-col="c3">九回說識</a><a href="/taichung_landzone/" title="九回田田｜台中重劃區指南" data-col="c2">九回田田</a><a href="/tools/" title="小九工具｜50 種線上試算" data-col="c4">小九工具</a><a href="/blog/" title="九回BLOG｜每月三篇觀察與算式" class="is-active" data-col="c3">九回BLOG</a></nav>
+    <div class="v10-hact">
+      <a class="v10-cta" href="../contact.html">預約評估</a>
+      <button class="v10-iconbtn" id="v10MegaBtn" aria-label="開啟全站選單" aria-expanded="false" aria-controls="v10Mega"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M3.5 6.5h17M3.5 12h17M3.5 17.5h17"/></svg></button>
+      <button class="v10-iconbtn" id="v10ThemeBtn" aria-label="切換深色模式"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a6.6 6.6 0 0 0 9.8 9.8Z"/></svg></button>
+    </div>
+  </div>
+  <div class="v10-mega" id="v10Mega">
+    <div class="v10-mega-in">
+      <div class="v10-mega-grid"><div class="v10-mega-col" data-col="c1"><a class="v10-mega-h" href="/transaction-price-database/" data-col="c1"><span>不動產開發 · 九回田田</span><i aria-hidden="true">→</i></a><a href="/transaction-price-database/"><b>區段行情資料庫</b><small>以區段為單位比價</small></a><a href="/sale/"><b>買賣八步與費用</b><small>從開價到交屋、稅費與貸款</small></a><a href="/land-development-handbook/"><b>土地開發全流程</b><small>從尋地到使照十個階段</small></a><a href="/urban-renewal/"><b>都市更新與危老重建</b><small>容積獎勵、同意比率與流程</small></a><a href="/urban-renewal-roi-calculator/"><b>都更投報率試算</b><small>共同負擔與分回比例</small></a><a href="/leasing/"><b>租賃與包租代管</b><small>租金行情、投報與合約</small></a></div><div class="v10-mega-col" data-col="c2"><a class="v10-mega-h" href="/taichung_landzone/" data-col="c2"><span>九回田田</span><i aria-hidden="true">→</i></a><a href="/taichung_landzone/"><b>台中重劃區指南</b><small>22 個重劃區、58 個建案</small></a><a href="/taiwan-land-rezone/"><b>全台重劃區資料庫</b><small>各縣市重劃區與建案索引</small></a><a href="/rent-map-calculator/"><b>租金行情地圖</b><small>全臺租金與投報率</small></a><a href="/taiwan-real-estate-glossary/"><b>不動產名詞庫</b><small>504 詞、16 分類</small></a></div><div class="v10-mega-col" data-col="c3"><a class="v10-mega-h" href="/knowledge/" data-col="c3"><span>九回說識</span><i aria-hidden="true">→</i></a><a href="/architecture-atlas/"><b>世界建築史圖鑑</b><small>30 種風格、100 篇內文</small></a><a href="/jinyong-psychology/"><b>金庸人物房產學</b><small>從個性看不動產喜好</small></a><a href="/land-development-handbook/articles/"><b>土地開發文章</b><small>容積、建蔽與稅務解析</small></a><a href="/urban-renewal/articles/"><b>都更文章</b><small>權利變換與合作模式</small></a><a href="/blog/"><b>九回 BLOG</b><small>每月三篇：數據、制度與算式</small></a></div><div class="v10-mega-col v10-mega-tools" data-col="c4"><a class="v10-mega-h" href="/tools/" data-col="c4"><span>小九工具</span><i aria-hidden="true">→</i></a><a href="/tools/"><b>工具總覽</b><small>50 種試算，分 7 大類</small></a><a href="/tools/loan-monthly-payment/"><b>房貸月付金</b><small>含寬限期與總利息</small></a><a href="/tools/buy-total-cost/"><b>買方總支出</b><small>頭期、稅費、裝修</small></a><a href="/tools/rent-net-yield/"><b>淨租金投報</b><small>扣空置、代管、修繕</small></a><a href="/tools/renewal-cost-share/"><b>都更共同負擔</b><small>地主分回比例</small></a><a href="/tools/dev-buildable/"><b>可建坪數</b><small>容積、公設、戶數</small></a></div><div class="v10-mega-col" data-col="c5"><a class="v10-mega-h" href="/recalc/" data-col="c5"><span>九回服務</span><i aria-hidden="true">→</i></a><a href="/recalc/"><b>小九試算</b><small>進階試算與圖表</small></a><a href="../services.html"><b>服務項目</b><small>都更、開發與整合行銷</small></a><a href="../pricing.html"><b>收費方式</b><small>評估與顧問方案</small></a><a href="../about.html"><b>關於九回</b><small>團隊與方法</small></a></div></div>
+      <div class="v10-mega-foot">
+        <span>九回 9Return · 全台不動產知識整合站</span>
+        <a href="../about.html">關於九回</a><a href="../cases.html">案例</a>
+        <a href="../pricing.html">收費</a><a href="../seo.html">網站方法論</a>
+        <a href="../contact.html">聯絡</a>
+      </div>
+    </div>
+  </div>
+</header>
+<nav class="tp-tabs" aria-label="本站分類"><div class="tp-tabs-in"><span class="tp-lbl">本站分類</span><a class="tp-tab is-on" href="#all" data-cat="all">全部</a><a class="tp-tab" href="#市場觀察" data-cat="市場觀察">市場觀察</a><a class="tp-tab" href="#都更危老" data-cat="都更危老">都更危老</a><a class="tp-tab" href="#土地開發" data-cat="土地開發">土地開發</a><a class="tp-tab" href="#稅務試算" data-cat="稅務試算">稅務試算</a><a class="tp-tab" href="#租賃投報" data-cat="租賃投報">租賃投報</a><a class="tp-tab" href="#買賣實務" data-cat="買賣實務">買賣實務</a><a class="tp-tab" href="#重劃區" data-cat="重劃區">重劃區</a></div></nav>
+<nav class="v10-crumb" aria-label="麵包屑"><div class="v10-crumb-in"><a href="/">首頁</a><span class="sep">/</span><span aria-current="page">BLOG</span></div></nav>
+<section class="bl-hero">
+  <div class="bl-in">
+    <span class="bl-badge">9RETURN BLOG · 九回觀察</span>
+    <h1>把判斷寫下來<br>只寫<em>能驗證</em>的事</h1>
+    <p>每月三篇。不寫「未來會漲」，只寫「這個數字今年是多少、怎麼算出來、什麼情況下會失效」。每一篇都附可查的區間、算式與工具入口——看完你可以自己算，不必相信任何人。</p>
+    
+    <div class="bl-feat">
+      <span data-2d="i-bank" data-no="01"></span>
+      <div class="bl-feat-tx">
+        <span class="tag">最新 · 2026-12-23 · 12 分鐘</span>
+        <h3>央行 12/18 新制：升息半碼、四項房市管制同步鬆綁</h3>
+        <p>12 月 17 日理監事會議一次做兩件方向相反的事——利率往上、管制往下。四項鬆綁 12 月 18 日生效，第二戶貸款成數上限直接刪除。</p>
+        <a class="more" href="/blog/cbc-dec-2026-credit-easing/">閱讀全文 →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="bl-layout">
+<aside class="bl-side">
+  <div class="bs-card">
+    <h5>分類</h5>
+    <ul class="bs-cats">
+      <li><a class="bs-cat is-all" href="#all" data-cat="">全部<i>24</i></a></li>
+      <li><a class="bs-cat" href="#市場觀察" data-cat="市場觀察">市場觀察<i>7</i></a></li><li><a class="bs-cat" href="#都更危老" data-cat="都更危老">都更危老<i>4</i></a></li><li><a class="bs-cat" href="#土地開發" data-cat="土地開發">土地開發<i>2</i></a></li><li><a class="bs-cat" href="#稅務試算" data-cat="稅務試算">稅務試算<i>4</i></a></li><li><a class="bs-cat" href="#租賃投報" data-cat="租賃投報">租賃投報<i>3</i></a></li><li><a class="bs-cat" href="#買賣實務" data-cat="買賣實務">買賣實務<i>3</i></a></li><li><a class="bs-cat" href="#重劃區" data-cat="重劃區">重劃區<i>1</i></a></li>
+    </ul>
+  </div>
+  <div class="bs-card">
+    <h5>熱門 5 篇</h5>
+    <ol class="bs-list">
+      <li><a href="/blog/cbc-dec-2026-credit-easing/">央行 12/18 新制：升息半碼、四項管制鬆綁</a></li>
+      <li><a href="/blog/second-home-loan-after-cap-removal/">第二戶貸款成數解禁，自備款少多少</a></li>
+      <li><a href="/blog/2027-housing-outlook-taichung/">2027 台中房市：五個會動的變數</a></li>
+      <li><a href="/blog/urban-renewal-100-percent-consent/">100% 同意有多難？危老卡關三種情況</a></li>
+      <li><a href="/blog/rental-yield-truth/">租金投報 4% 的真相：實拿只有 2.5%</a></li>
+    </ol>
+  </div>
+  <div class="bs-card">
+    <h5>自己算一次</h5>
+    <a class="bs-tool" href="/tools/loan-monthly-payment/"><b>房貸月付金</b><span>含寬限期與總利息</span></a>
+    <a class="bs-tool" href="/tools/buy-total-cost/"><b>買方總支出</b><span>頭期、稅費、裝修</span></a>
+    <a class="bs-tool" href="/tools/rent-net-yield/"><b>淨租金投報</b><span>扣空置、代管、修繕</span></a>
+    <a class="bs-more" href="/tools/">50 種工具總覽 →</a>
+  </div>
+  <div class="bs-card bs-side-author">
+    <span class="bs-av">九</span>
+    <div><b>九回編輯部</b><p>台中｜都更整合・土地開發・不動產顧問</p></div>
+  </div>
+</aside>
+<div class="bl-stream">
+<section class="bl-sec">
+  <div class="bl-sec-h"><div><p class="bl-kick">LATEST · 最新文章</p><h2>依你現在想弄清楚的事挑一篇</h2></div></div>
+  <p class="bl-sub">每篇文章都有三個固定結構：① 先給你數字區間 ② 再拆算式 ③ 最後告訴你什麼情況下這個結論會失效。</p>
+  <div class="bl-grid bl-grid--3"><a class="bl-card" data-cat="市場觀察" href="/blog/second-home-loan-after-cap-removal/" data-2d="i-bank" data-no="02"><span class="bl-meta"><b>市場觀察</b><span>2026-12-23</span><span>10 分鐘</span></span><h3>第二戶貸款成數解禁：你的自備款可以少多少</h3><p>上限刪掉之後，換屋族最直接的好處是自備款。但「可貸 8 成」和「貸得到 8 成」是兩件事，差距常常是 100 萬。</p><span class="go">閱讀全文 →</span></a>
+<a class="bl-card" data-cat="都更危老" href="/blog/renewal-vs-danger-old-timeline/" data-2d="i-crane" data-no="03"><span class="bl-meta"><b>都更危老</b><span>2026-12-22</span><span>11 分鐘</span></span><h3>危老重建還是都更？三張表算出你該走哪條路</h3><p>同一塊地，走危老可能 3 年半拿到新屋，走都更多花 4 年卻多分 8 坪。差別不在制度好壞，在你的基地條件與住戶結構。</p><span class="go">閱讀全文 →</span></a>
+<a class="bl-card" data-cat="市場觀察" href="/blog/rate-hike-vs-easing-paradox/" data-2d="i-coin" data-no="04"><span class="bl-meta"><b>市場觀察</b><span>2026-12-22</span><span>9 分鐘</span></span><h3>升息又鬆綁：央行這步棋在打什麼算盤</h3><p>利率往上、管制往下，看起來矛盾，其實是兩個不同工具在做兩件不同的事。看懂這件事，你才知道自己的房貸會變貴還是變鬆。</p><span class="go">閱讀全文 →</span></a>
+<a class="bl-card" data-cat="市場觀察" href="/blog/luxury-home-threshold-8000/" data-2d="i-house" data-no="05"><span class="bl-meta"><b>市場觀察</b><span>2026-12-21</span><span>9 分鐘</span></span><h3>豪宅門檻上調：台北 8,000 萬、其他地區 5,000 萬那條線</h3><p>12 年半來第一次調高。原本被當豪宅、只能貸 3 成的房子，現在回到一般貸款規則——總價落在門檻邊緣的物件最受惠。</p><span class="go">閱讀全文 →</span></a>
+<a class="bl-card" data-cat="市場觀察" href="/blog/2026-taichung-price-outlook/" data-2d="i-bar" data-no="06"><span class="bl-meta"><b>市場觀察</b><span>2026-12-21</span><span>9 分鐘</span></span><h3>2026 台中房價觀察：五個數字決定你該不該現在進場</h3><p>不要問「會不會跌」，要問「我買的這一格現在落在哪個位置」。均價、所得比、議價空間、核貸成數與移轉量，五個數字擺在一起，答案通常比業務員誠實。</p><span class="go">閱讀全文 →</span></a>
+<a class="bl-card" data-cat="稅務試算" href="/blog/house-tax-2-holding-period/" data-2d="i-calc" data-no="07"><span class="bl-meta"><b>稅務試算</b><span>2026-12-20</span><span>10 分鐘</span></span><h3>房地合一 2.0：持有幾年賣，稅金差多少？</h3><p>同樣賺 400 萬，持有 1 年半賣要繳 180 萬，持有 12 年只繳 60 萬。這不是節稅技巧，是制度設計告訴你「短期交易很貴」。</p><span class="go">閱讀全文 →</span></a>
+<a class="bl-card" data-cat="土地開發" href="/blog/industrial-land-loan-unlock/" data-2d="i-map" data-no="08"><span class="bl-meta"><b>土地開發</b><span>2026-12-20</span><span>9 分鐘</span></span><h3>工業區閒置土地貸款解禁：廠房與地主的資金活水</h3><p>第四項鬆綁最少人討論，但對台中、彰化的工業區地主影響最直接——原本被限制的抵押貸款回到一般規則。</p><span class="go">閱讀全文 →</span></a>
+<a class="bl-card" data-cat="買賣實務" href="/blog/presale-contract-transfer-ban/" data-2d="i-doc" data-no="09"><span class="bl-meta"><b>買賣實務</b><span>2026-12-19</span><span>9 分鐘</span></span><h3>預售屋不能換約之後，資金怎麼安排才不會卡住</h3><p>過去「訂簽開工款＋換約出場」的玩法已經結束。現在買預售屋，等於把資金鎖 3～5 年，繳款節點沒算好就會在交屋前斷頭。</p><span class="go">閱讀全文 →</span></a>
+<a class="bl-card" data-cat="市場觀察" href="/blog/2027-housing-outlook-taichung/" data-2d="i-bar" data-no="10"><span class="bl-meta"><b>市場觀察</b><span>2026-12-19</span><span>11 分鐘</span></span><h3>2027 台中房市：五個會動的變數</h3><p>不預測漲跌，只列出明年真的會改變數字的五件事：利率、信用管制、交屋潮、捷運藍線、重劃區供給。每一項都可以自己追蹤。</p><span class="go">閱讀全文 →</span></a>
+<a class="bl-card" data-cat="買賣實務" href="/blog/builder-unsold-loan-40/" data-2d="i-building" data-no="11"><span class="bl-meta"><b>買賣實務</b><span>2026-12-18</span><span>9 分鐘</span></span><h3>建商餘屋貸款回到 4 成：對買方是好事還是壞事</h3><p>建商資金壓力減輕，降價求售的動機也跟著下降。這對想撿便宜的人是壞消息，對已購戶是好消息。</p><span class="go">閱讀全文 →</span></a>
+<a class="bl-card" data-cat="都更危老" href="/blog/urban-renewal-100-percent-consent/" data-2d="i-crane" data-no="12"><span class="bl-meta"><b>都更危老</b><span>2026-12-18</span><span>11 分鐘</span></span><h3>100% 同意有多難？危老案卡關的三種真實情況</h3><p>危老 100% 同意、都更 2/3 人數＋3/4 面積。差別不只是數字，是「誰有否決權」——一個不同意戶，可以把 3 年變成 8 年。</p><span class="go">閱讀全文 →</span></a>
+<a class="bl-card" data-cat="重劃區" href="/blog/taichung-phase14-vs-shuinan/" data-2d="i-map" data-no="13"><span class="bl-meta"><b>重劃區</b><span>2026-12-17</span><span>10 分鐘</span></span><h3>14 期 vs 水湳：兩塊台中蛋黃區，單價與期程差在哪</h3><p>一個已經在蓋房子，一個還在長公共建設。14 期賣的是「現在就能住」，水湳賣的是「五年後的台中」。價格差距反映的就是這件事。</p><span class="go">閱讀全文 →</span></a>
+<a class="bl-card" data-cat="稅務試算" href="/blog/mortgage-grace-period-truth/" data-2d="i-calc" data-no="14"><span class="bl-meta"><b>稅務試算</b><span>2026-12-17</span><span>9 分鐘</span></span><h3>寬限期不是免費：3 年只繳息的真實成本</h3><p>每月少付 1.9 萬很舒服，但 3 年後你的本金一毛沒還，剩下 27 年的月付反而更高。這筆帳要現在算。</p><span class="go">閱讀全文 →</span></a>
+<a class="bl-card" data-cat="都更危老" href="/blog/far-bonus-130-vs-115/" data-2d="i-ruler" data-no="15"><span class="bl-meta"><b>都更危老</b><span>2026-12-16</span><span>12 分鐘</span></span><h3>1.3 倍與 1.15 倍：容積獎勵的兩條上限怎麼用</h3><p>「容積可以多 30%」是最常被誤傳的一句話。1.3 倍與 1.15 倍是兩個不同的分母，選錯基準，你的投報表會從頭錯到尾。</p><span class="go">閱讀全文 →</span></a>
+<a class="bl-card" data-cat="稅務試算" href="/blog/rezone-vs-urban-renewal-tax/" data-2d="i-tax" data-no="16"><span class="bl-meta"><b>稅務試算</b><span>2026-12-16</span><span>10 分鐘</span></span><h3>重劃 vs 都更：地主拿到的房子，稅差在哪</h3><p>兩條路都能讓土地變房子，但稅的算法完全不同。重劃有土增稅減徵 40%，都更有兩年房屋稅地價稅減半——用錯順序就差幾十萬。</p><span class="go">閱讀全文 →</span></a>
+<a class="bl-card" data-cat="租賃投報" href="/blog/tenant-screening-5-checks/" data-2d="i-key" data-no="17"><span class="bl-meta"><b>租賃投報</b><span>2026-12-15</span><span>8 分鐘</span></span><h3>房客徵信五件事：比押金更能保命</h3><p>押金兩個月只能蓋住兩個月租金，一個欠租又賴著的房客可以拖你一年。五項檢查，30 分鐘做完。</p><span class="go">閱讀全文 →</span></a>
+<a class="bl-card" data-cat="租賃投報" href="/blog/rental-yield-truth/" data-2d="i-rent" data-no="18"><span class="bl-meta"><b>租賃投報</b><span>2026-12-15</span><span>8 分鐘</span></span><h3>租金投報 4% 的真相：房東實拿只有 2.5%</h3><p>3 萬租金扣掉利息 12,000、修繕 1,800、代管 1,500、稅費 1,500，實拿 13,200。投報率沒變，變的是你以為自己賺多少。</p><span class="go">閱讀全文 →</span></a>
+<a class="bl-card" data-cat="租賃投報" href="/blog/rental-manage-vs-diy/" data-2d="i-rent" data-no="19"><span class="bl-meta"><b>租賃投報</b><span>2026-12-14</span><span>8 分鐘</span></span><h3>包租代管 vs 自己出租：實拿差多少</h3><p>包租看起來省事，代管看起來貴，但把空置、修繕、催租與稅務優惠算進去，兩者的實拿差距常常不到 3%。</p><span class="go">閱讀全文 →</span></a>
+<a class="bl-card" data-cat="稅務試算" href="/blog/land-tax-once-in-life/" data-2d="i-tax" data-no="20"><span class="bl-meta"><b>稅務試算</b><span>2026-12-13</span><span>9 分鐘</span></span><h3>土增稅一生一次與一生一屋：順序錯了多繳几十萬</h3><p>兩個優惠都叫「自用住宅 10%」，但條件、適用次數與使用順序完全不同。先動用哪一個，決定你第二間房要繳 10% 還是 40%。</p><span class="go">閱讀全文 →</span></a>
+<a class="bl-card" data-cat="市場觀察" href="/blog/actual-price-45-days-lag/" data-2d="i-clock" data-no="21"><span class="bl-meta"><b>市場觀察</b><span>2026-12-12</span><span>9 分鐘</span></span><h3>實價登錄為什麼慢 45 天：那段空窗你該看什麼</h3><p>你看到的「最新成交」其實是一個半月前的事。在資訊空窗裡，真正的價格訊號藏在另外三個地方。</p><span class="go">閱讀全文 →</span></a>
+<a class="bl-card" data-cat="土地開發" href="/blog/land-rezone-timeline/" data-2d="i-map" data-no="22"><span class="bl-meta"><b>土地開發</b><span>2026-12-11</span><span>10 分鐘</span></span><h3>重劃區的價格是期程函數：8～12 年怎麼算進你的報酬</h3><p>從配地到成熟常 8～12 年。把時間成本算進去，年化報酬可能從 12% 掉到 6%——這一半的落差，就是「期程」的價格。</p><span class="go">閱讀全文 →</span></a>
+<a class="bl-card" data-cat="買賣實務" href="/blog/builder-financial-health/" data-2d="i-building" data-no="23"><span class="bl-meta"><b>買賣實務</b><span>2026-12-10</span><span>11 分鐘</span></span><h3>建商會不會倒？從履約保證與財務指標看得出來</h3><p>預售屋最大的風險不是價格，是「蓋不完」。五種履約保證的保障強度差很多，加上三個財務指標，你可以在簽約前看出八成。</p><span class="go">閱讀全文 →</span></a>
+<a class="bl-card" data-cat="市場觀察" href="/blog/taichung-blue-line-stations/" data-2d="i-bar" data-no="24"><span class="bl-meta"><b>市場觀察</b><span>2026-12-09</span><span>10 分鐘</span></span><h3>台中捷運藍線：18 站沿線的房價與開發題材</h3><p>藍線全長約 24.8 公里、18 座車站，從台中車站一路接到台中港。通車還早，但價格已經開始分三種模式走。</p><span class="go">閱讀全文 →</span></a></div>
+</section>
+
+<section class="bl-sec">
+  <div class="bl-sec-h"><div><p class="bl-kick">WHAT · 這裡寫什麼</p><h2>三種文章，對應三種需要</h2></div></div>
+  <div class="bl-grid">
+    <div class="bl-card" style="cursor:default">
+      <span class="c2d" data-2d="i-bar" data-no="A"></span>
+      <span class="bl-meta"><b>市場觀察</b><span>每季 1 篇</span></span>
+      <h3>行情到底走到哪</h3>
+      <p>用均價、所得比、議價空間、核貸成數、移轉量五個指標交叉看，不預測方向，只定位現在的位置。</p>
+    </div>
+    <div class="bl-card" style="cursor:default">
+      <span class="c2d" data-2d="i-crane" data-no="B"></span>
+      <span class="bl-meta"><b>制度解讀</b><span>每月 1 篇</span></span>
+      <h3>法規改了，你的案子差多少</h3>
+      <p>危老、都更、重劃、稅制的修正，一律換算成「容積差幾％、稅差幾萬、時程差幾年」，並標明法規基準日。</p>
+    </div>
+    <div class="bl-card" style="cursor:default">
+      <span class="c2d" data-2d="i-calc" data-no="C"></span>
+      <span class="bl-meta"><b>算式拆解</b><span>每月 1 篇</span></span>
+      <h3>把業務的形容詞換成算式</h3>
+      <p>投報率、共同負擔、分回比例、IRR——每一個都拆成你可以自己按計算機的步驟，並附工具連結。</p>
+    </div>
+  </div>
+</section>
+
+<section class="bl-sec">
+  <div class="bl-author">
+    <div class="bl-av">九</div>
+    <div>
+      <b>九回編輯部</b>
+      <p>我們在台中做都更整合、土地開發與不動產顧問。這個 BLOG 的文章都來自實際案子裡被問過的問題：數字是我們自己在用的、算式是對過帳的、法規是查過條文的。有不一樣的觀察，歡迎寫信來討論：10return.com@gmail.com。</p>
+    </div>
+  </div>
+</section>
+
+<section class="bl-sec">
+  <div class="bl-sec-h"><div><p class="bl-kick">START · 從這裡開始</p><h2>三條最實用的入口</h2></div></div>
+  <div class="bl-grid">
+    <a class="bl-card" href="/knowledge/"><span class="bl-meta"><b>系統性知識地圖</b></span><h3>五條學習路徑與 504 則名詞</h3><p>先確認你卡在哪一段，再決定要讀哪一篇。</p><span class="go">前往知識庫 →</span></a>
+    <a class="bl-card" href="/transaction-price-database/"><span class="bl-meta"><b>區段行情資料庫</b></span><h3>以區段為單位比價</h3><p>20 張圖表＋13 種圖表格式示範，數字可回溯。</p><span class="go">看行情資料庫 →</span></a>
+    <a class="bl-card" href="/tools/"><span class="bl-meta"><b>50 種試算工具</b></span><h3>把文章裡的算式自己按一次</h3><p>房貸、稅費、投報、都更共負，全部免費、免登入。</p><span class="go">開工具庫 →</span></a>
+    <a class="bl-card" data-cat="都更危老" href="/urban-renewal/"><span class="bl-meta"><b>都更危老</b></span><h3>地主最常問的十個問題</h3><p>同意門檻、容積獎勵、共同負擔與分回比例。</p><span class="go">看都更專區 →</span></a>
+  </div>
+</section>
+</div>
+</div>
+<div style="height:3.4rem"></div>
+<footer class="v10-footer">
+  <div class="v10-footer-in">
+    <div class="v10-fgrid">
+      <div class="v10-fbrand">
+        <b>九回 9Return</b>
+        <p>從一塊地到一間房：都更危老、土地開發、重劃區、建築史、區段行情與不動產試算，把散在法規、簡報與話術裡的資訊整理成可以查證、可以複算的知識庫。</p>
+      </div>
+      <div>
+        <h4>主題</h4>
+        <ul class="v10-flist"><li><a href="/urban-renewal/">都更危老</a></li><li><a href="/land-development-handbook/">土地開發</a></li><li><a href="/taichung_landzone/">台中重劃區</a></li><li><a href="/architecture-atlas/">世界建築史</a></li><li><a href="/tools/">不動產工具 50 種</a></li><li><a href="/recalc/">進階試算</a></li><li><a href="/transaction-price-database/">區段行情</a></li><li><a href="/rent-map-calculator/">租金地圖</a></li><li><a href="/taiwan-land-rezone/">重劃區資料庫</a></li><li><a href="/leasing/">租賃</a></li><li><a href="/sale/">買賣</a></li><li><a href="/knowledge/">九回說識</a></li><li><a href="/blog/">九回BLOG</a></li></ul>
+      </div>
+      <div>
+        <h4>關於</h4>
+        <ul class="v10-flist">
+          <li><a href="../about.html">關於九回</a></li>
+          <li><a href="../cases.html">案例</a></li>
+          <li><a href="../services.html">服務項目</a></li>
+          <li><a href="../pricing.html">收費方式</a></li>
+          <li><a href="../seo.html">網站方法論</a></li>
+          <li><a href="../contact.html">聯絡我們</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>聯絡</h4>
+        <p style="font-size:.84rem;line-height:1.9;color:#D8CFBF">舒安境工作室<br>規劃 · 設計 · 開發 · 整合行銷<br>
+        <a href="tel:+886968222201">0968-222201</a><br>
+        <a href="mailto:10return.com@gmail.com">10return.com@gmail.com</a></p>
+        <p style="margin-top:.7rem"><a href="https://line.me/R/ti/p/~331.today" target="_blank" rel="noopener">Line：331.today</a></p>
+      </div>
+    </div>
+    <div class="v10-fbottom">
+      <span>© <span id="v10Year">2026</span> 九回 9Return｜全台不動產知識整合站</span>
+      <span class="v10-flinks"><a href="/">首頁</a><a href="/recalc/">試算</a><a href="/tools/">工具</a><a href="/urban-renewal/">都更危老</a><a href="../sitemap.xml">網站地圖</a></span>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+  var cards=[].slice.call(document.querySelectorAll('.bl-stream .bl-card[data-cat]'));
+  var links=[].slice.call(document.querySelectorAll('.bs-cat,.tp-tab[data-cat]'));
+  function apply(cat){
+    cards.forEach(function(c){ c.classList.toggle('is-hide', !!cat && c.getAttribute('data-cat')!==cat); });
+    links.forEach(function(a){ a.classList.toggle('is-on', (a.getAttribute('data-cat')||'')===(cat||'')); });
+  }
+  links.forEach(function(a){
+    a.addEventListener('click',function(e){
+      e.preventDefault();
+      var cat=a.getAttribute('data-cat')||'';
+      apply(cat);
+      var sec=document.querySelector('.bl-stream .bl-sec');
+      if(sec) window.scrollTo({top:sec.getBoundingClientRect().top+window.scrollY-76,behavior:'smooth'});
+      history.replaceState(null,'',cat?('#'+cat):location.pathname);
+    });
+  });
+  var h=decodeURIComponent(location.hash.replace('#',''));
+  if(h && h!=='all') apply(h); else apply('');
+})();
+</script>
+<script src="../assets/js/card-2d.js" defer></script>
+<script src="../assets/js/chart-2d.js" defer></script>
+<script src="../assets/js/nav-link.js" defer></script>
+<script src="../assets/js/topic-tabs.js" defer></script>
+</body>
+</html>

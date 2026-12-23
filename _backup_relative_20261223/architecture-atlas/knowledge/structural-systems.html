@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>建築五種基本結構體系：梁柱、拱券、穹頂、桁架與薄膜｜世界建築史知識庫</title>
+<meta name="description" content="一次看懂建築五種基本結構體系：梁柱、拱券、穹頂、桁架與薄膜。從受力原理、適用跨度到代表案例，附系統對照表與常見問答，認識建築「骨架」的科學。">
+<link rel="canonical" href="https://9return.com/architecture-atlas/knowledge/structural-systems.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="九回 9Return">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="建築五種基本結構體系：梁柱、拱券、穹頂、桁架與薄膜｜世界建築史知識庫">
+<meta property="og:description" content="一次看懂建築五種基本結構體系：梁柱、拱券、穹頂、桁架與薄膜。從受力原理、適用跨度到代表案例，附系統對照表與常見問答，認識建築「骨架」的科學。">
+<meta property="og:url" content="https://9return.com/architecture-atlas/knowledge/structural-systems.html">
+<meta property="og:image" content="https://9return.com/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="建築五種基本結構體系：梁柱、拱券、穹頂、桁架與薄膜｜世界建築史知識庫">
+<meta name="twitter:description" content="一次看懂建築五種基本結構體系：梁柱、拱券、穹頂、桁架與薄膜。從受力原理、適用跨度到代表案例，附系統對照表與常見問答，認識建築「骨架」的科學。">
+<meta name="twitter:image" content="https://9return.com/assets/og-image.png">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/favicon.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;800&family=Noto+Serif+TC:wght@600;700;900&display=swap" rel="stylesheet">
+
+<style>
+  :root{ --bg:#f5efe3; --card:#fffdf7; --ink:#000; --muted:#000; --accent:#000; --accent2:#000; --line:#e4d8c2; --gold:#000; }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{font-family:'Noto Sans TC','Microsoft JhengHei',system-ui,sans-serif; background:var(--bg); color:var(--ink); line-height:1.85; font-size:17px;}
+  .wrap{max-width:820px; margin:0 auto; padding:0 20px 80px;}
+  header.top{background:linear-gradient(180deg,#8b5a2b,#a9743c); color:#fff; padding:26px 0; text-align:center;}
+  header.top .kbc{font-size:13px; letter-spacing:.2em; opacity:.85;}
+  header.top h1{font-family:'Noto Serif TC',serif; font-size:30px; font-weight:900; line-height:1.4; margin-top:8px; max-width:760px; margin-left:auto; margin-right:auto;}
+  nav.crumb{font-size:13px; color:var(--muted); padding:16px 0 4px;}
+  nav.crumb a{color:var(--accent); text-decoration:none;}
+  nav.crumb a:hover{text-decoration:underline;}
+  .lead{font-size:19px; color:var(--ink); background:var(--card); border-left:4px solid var(--accent); padding:16px 20px; border-radius:0 10px 10px 0; margin:20px 0 28px; box-shadow:0 1px 4px rgba(0,0,0,.05);}
+  h2{font-family:'Noto Serif TC',serif; font-size:24px; color:var(--accent); margin:44px 0 14px; padding-bottom:8px; border-bottom:2px solid var(--line); display:flex; align-items:center; gap:10px;}
+  h2::before{content:''; width:8px; height:26px; background:var(--gold); border-radius:4px;}
+  h3{font-family:'Noto Serif TC',serif; font-size:20px; color:var(--accent2); margin:30px 0 10px;}
+  p{margin:12px 0;}
+  ul,ol{margin:12px 0 12px 24px;}
+  li{margin:6px 0;}
+  .en{color:var(--accent); font-weight:600;}
+  .toc{background:var(--card); border:1px solid var(--line); border-radius:12px; padding:18px 22px; margin:24px 0;}
+  .toc b{color:var(--accent);}
+  .toc ol{list-style:none; margin:10px 0 0; padding:0;}
+  .toc a{color:var(--ink); text-decoration:none;}
+  .toc a:hover{color:var(--accent);}
+  .toc li::before{content:attr(data-n); display:inline-block; width:26px; height:26px; line-height:26px; text-align:center; background:var(--accent); color:#fff; border-radius:50%; font-size:13px; margin-right:10px;}
+  .card{background:var(--card); border:1px solid var(--line); border-radius:14px; padding:20px 24px; margin:18px 0; box-shadow:0 2px 8px rgba(0,0,0,.04);}
+  table{width:100%; border-collapse:collapse; margin:18px 0; font-size:15px; table-layout:fixed;}
+  th,td{border:1px solid var(--line); padding:10px 12px; text-align:left; vertical-align:top;}
+  th{background:var(--accent); color:#fff; font-weight:700;}
+  tr:nth-child(even) td{background:#faf5ea;}
+  .tip{background:#faf0dc; border-left:4px solid var(--gold); border-radius:0 10px 10px 0; padding:14px 18px; margin:16px 0;}
+  .tip b{color:var(--accent);}
+  .faq{background:var(--card); border:1px solid var(--line); border-radius:14px; padding:8px 24px 20px; margin:22px 0;}
+  details{border-bottom:1px solid var(--line); padding:12px 0;}
+  details:last-child{border-bottom:none;}
+  summary{cursor:pointer; font-weight:700; color:var(--ink); list-style:none; display:flex; justify-content:space-between; align-items:center;}
+  summary::after{content:'＋'; color:var(--accent); font-size:20px;}
+  details[open] summary::after{content:'－';}
+  details p{color:var(--muted); margin:8px 0 0;}
+  .rel{display:grid; grid-template-columns:1fr 1fr; gap:12px; margin:16px 0;}
+  .rel a{display:block; background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px 16px; text-decoration:none; color:var(--ink);}
+  .rel a:hover{border-color:var(--accent);}
+  .rel small{color:var(--muted);}
+  footer{background:#3a2f24; color:#e8ddc8; padding:26px 0; text-align:center; font-size:13px;}
+  footer a{color:var(--gold); text-decoration:none;}
+  @media(max-width:640px){ header.top h1{font-size:24px;} .rel{grid-template-columns:1fr;} body{font-size:16px;} }
+</style>
+<style>
+.float-nav{position:fixed;right:16px;bottom:16px;left:auto;transform:none;z-index:1400;display:flex;gap:6px;align-items:center;background:rgba(255,255,255,.95);border:1px solid rgba(0,0,0,.08);border-radius:999px;padding:4px 6px;box-shadow:0 6px 20px rgba(0,0,0,.16);font-family:'Noto Sans TC','Microsoft JhengHei',system-ui,sans-serif;max-width:calc(100vw - 20px)}
+.fnav-btn{display:inline-flex;align-items:center;border:none;background:linear-gradient(180deg,#a02020,#7a0000);color:#fff;font-family:'Noto Sans TC','Microsoft JhengHei',system-ui,sans-serif;font-weight:900;font-size:12px;line-height:1;padding:8px 12px;border-radius:999px;cursor:pointer;text-decoration:none;white-space:nowrap;transition:filter .18s,transform .18s;text-shadow:none}
+.fnav-btn:hover{filter:brightness(1.1);transform:translateY(-1px)}
+.fnav-btn.line{background:linear-gradient(180deg,#2ec366,#1c9c4e)}
+@media(max-width:520px){.float-nav{flex-wrap:wrap;justify-content:center;border-radius:16px;max-width:calc(100vw - 16px)}.fnav-btn{padding:6px 10px;font-size:11px}}
+@media print{.float-nav{display:none!important}}
+</style>
+<style>
+.fab9r{position:fixed;right:14px;bottom:14px;z-index:2147483000;isolation:isolate;font-family:"Noto Sans TC","Microsoft JhengHei","PingFang TC",sans-serif}
+.fab9r *{box-sizing:border-box}
+.fab9r-btn{width:38px;height:38px;border:0;border-radius:50%;cursor:pointer;background:linear-gradient(145deg,#3d5c44,#2f4a35);color:#f4efe2;font-family:"Noto Serif TC","Microsoft JhengHei",serif;font-weight:900;font-size:17px;display:flex;align-items:center;justify-content:center;box-shadow:0 3px 10px rgba(47,74,53,.5),inset 0 1px 0 rgba(255,255,255,.25);transition:transform .18s;outline:none}
+.fab9r-btn:hover{transform:translateY(-2px)}
+.fab9r-btn:active{transform:translateY(0)}
+.fab9r-tip{position:absolute;right:0;bottom:calc(100% + 6px);background:#243028;color:#f4efe2;font-size:11px;line-height:1;padding:5px 8px;border-radius:6px;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .18s;box-shadow:0 2px 8px rgba(0,0,0,.3)}
+.fab9r-btn:hover + .fab9r-tip,.fab9r-btn:focus-visible + .fab9r-tip{opacity:1}
+.fab9r.open .fab9r-tip{opacity:0}
+.fab9r-menu{position:absolute;right:0;bottom:calc(100% + 10px);width:174px;max-width:calc(100vw - 28px);background:#243028;border:1px solid rgba(217,201,166,.35);border-radius:12px;padding:8px 6px;box-shadow:0 10px 28px rgba(0,0,0,.35);opacity:0;transform:translateY(6px);pointer-events:none;transition:opacity .18s,transform .18s}
+.fab9r.open .fab9r-menu{opacity:1;transform:translateY(0);pointer-events:auto}
+@media (max-width:640px){.fab9r-menu{width:166px}}
+.fab9r-brand{font-family:"Noto Serif TC","Microsoft JhengHei",serif;font-weight:700;font-size:12px;letter-spacing:.06em;color:#d9c9a6;padding:4px 10px 7px;border-bottom:1px solid rgba(217,201,166,.25);white-space:nowrap}
+.fab9r-label{font-size:10px;letter-spacing:.22em;color:#d9c9a6;font-weight:700;padding:8px 10px 4px;white-space:nowrap}
+.fab9r-menu a{display:flex;align-items:center;gap:8px;color:#f4efe2;text-decoration:none;font-size:12px;line-height:1.5;padding:5px 10px;border-radius:7px;white-space:nowrap;transition:background .15s,color .15s}
+.fab9r-menu a:hover{background:#3d5c44;color:#fff}
+.fab9r-home{font-weight:600}
+.fab9r-line{font-weight:600;color:#c8f7dc!important}
+.fab9r-line:hover{background:rgba(6,199,85,.18)!important;color:#eafff2!important}
+.fab9r-dot{width:7px;height:7px;border-radius:50%;background:#06c755;display:inline-block;flex:none}
+</style><link rel="stylesheet" href="../../assets/css/v10.css">
+
+<script>/* 9r-local-preview */(function(){if(location.protocol!=="file:")return;var P="../../";function f(){var as=document.querySelectorAll('a[href^="/"]');for(var i=0;i<as.length;i++){var h=as[i].getAttribute("href");if(h.slice(0,2)==="//")continue;var p=h.slice(1);if(p===""||p.slice(-1)==="/")p+="index.html";as[i].setAttribute("href",P+p);}}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",f);else f();})();</script>
+<link rel="stylesheet" href="../../assets/css/site-rail.css">
+</head>
+<body class="v10-retrofit">
+<header class="v10-header">
+  <div class="v10-header-in">
+    <a class="v10-brand" href="/" aria-label="九回 9Return 首頁">
+      <span class="v10-mark">九</span>
+      <span class="v10-brand-tx"><b>九回</b><span>9Return</span></span>
+    </a>
+    <nav class="v10-nav" aria-label="主要導覽"><a href="/transaction-price-database/" title="小九說市｜區段行情與實價資料庫" data-col="c1">小九說市</a><a href="/sale/" title="小九出行｜買賣八步與費用表" data-col="c1">小九出行</a><a href="/land-development-handbook/" title="小九田地｜土地開發全流程" data-col="c1">小九田地</a><a href="/knowledge/" title="九回說識｜知識庫與名詞庫" data-col="c3">九回說識</a><a href="/taichung_landzone/" title="九回田田｜台中重劃區指南" data-col="c2">九回田田</a><a href="/tools/" title="小九工具｜50 種線上試算" data-col="c4">小九工具</a><a href="/blog/" title="九回BLOG｜每月三篇觀察與算式" data-col="c3">九回BLOG</a></nav>
+    <div class="v10-hact">
+      <a class="v10-cta" href="../../contact.html">預約評估</a>
+      <button class="v10-iconbtn" id="v10MegaBtn" aria-label="開啟全站選單" aria-expanded="false" aria-controls="v10Mega"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M3.5 6.5h17M3.5 12h17M3.5 17.5h17"/></svg></button>
+      <button class="v10-iconbtn" id="v10ThemeBtn" aria-label="切換深色模式"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a6.6 6.6 0 0 0 9.8 9.8Z"/></svg></button>
+    </div>
+  </div>
+  <div class="v10-mega" id="v10Mega">
+    <div class="v10-mega-in">
+      <div class="v10-mega-grid"><div class="v10-mega-col" data-col="c1"><a class="v10-mega-h" href="/transaction-price-database/" data-col="c1"><span>不動產開發 · 九回田田</span><i aria-hidden="true">→</i></a><a href="/transaction-price-database/"><b>區段行情資料庫</b><small>以區段為單位比價</small></a><a href="/sale/"><b>買賣八步與費用</b><small>從開價到交屋、稅費與貸款</small></a><a href="/land-development-handbook/"><b>土地開發全流程</b><small>從尋地到使照十個階段</small></a><a href="/urban-renewal/"><b>都市更新與危老重建</b><small>容積獎勵、同意比率與流程</small></a><a href="/urban-renewal-roi-calculator/"><b>都更投報率試算</b><small>共同負擔與分回比例</small></a><a href="/leasing/"><b>租賃與包租代管</b><small>租金行情、投報與合約</small></a></div><div class="v10-mega-col" data-col="c2"><a class="v10-mega-h" href="/taichung_landzone/" data-col="c2"><span>九回田田</span><i aria-hidden="true">→</i></a><a href="/taichung_landzone/"><b>台中重劃區指南</b><small>22 個重劃區、58 個建案</small></a><a href="/taiwan-land-rezone/"><b>全台重劃區資料庫</b><small>各縣市重劃區與建案索引</small></a><a href="/rent-map-calculator/"><b>租金行情地圖</b><small>全臺租金與投報率</small></a><a href="/taiwan-real-estate-glossary/"><b>不動產名詞庫</b><small>504 詞、16 分類</small></a></div><div class="v10-mega-col" data-col="c3"><a class="v10-mega-h" href="/knowledge/" data-col="c3"><span>九回說識</span><i aria-hidden="true">→</i></a><a href="/architecture-atlas/"><b>世界建築史圖鑑</b><small>30 種風格、100 篇內文</small></a><a href="/jinyong-psychology/"><b>金庸人物房產學</b><small>從個性看不動產喜好</small></a><a href="/land-development-handbook/articles/"><b>土地開發文章</b><small>容積、建蔽與稅務解析</small></a><a href="/urban-renewal/articles/"><b>都更文章</b><small>權利變換與合作模式</small></a><a href="/blog/"><b>九回 BLOG</b><small>每月三篇：數據、制度與算式</small></a></div><div class="v10-mega-col v10-mega-tools" data-col="c4"><a class="v10-mega-h" href="/tools/" data-col="c4"><span>小九工具</span><i aria-hidden="true">→</i></a><a href="/tools/"><b>工具總覽</b><small>50 種試算，分 7 大類</small></a><a href="/tools/loan-monthly-payment/"><b>房貸月付金</b><small>含寬限期與總利息</small></a><a href="/tools/buy-total-cost/"><b>買方總支出</b><small>頭期、稅費、裝修</small></a><a href="/tools/rent-net-yield/"><b>淨租金投報</b><small>扣空置、代管、修繕</small></a><a href="/tools/renewal-cost-share/"><b>都更共同負擔</b><small>地主分回比例</small></a><a href="/tools/dev-buildable/"><b>可建坪數</b><small>容積、公設、戶數</small></a></div><div class="v10-mega-col" data-col="c5"><a class="v10-mega-h" href="/recalc/" data-col="c5"><span>九回服務</span><i aria-hidden="true">→</i></a><a href="/recalc/"><b>小九試算</b><small>進階試算與圖表</small></a><a href="../../services.html"><b>服務項目</b><small>都更、開發與整合行銷</small></a><a href="../../pricing.html"><b>收費方式</b><small>評估與顧問方案</small></a><a href="../../about.html"><b>關於九回</b><small>團隊與方法</small></a></div></div>
+      <div class="v10-mega-foot">
+        <span>九回 9Return · 全台不動產知識整合站</span>
+        <a href="../../about.html">關於九回</a><a href="../../cases.html">案例</a>
+        <a href="../../pricing.html">收費</a><a href="../../seo.html">網站方法論</a>
+        <a href="../../contact.html">聯絡</a>
+      </div>
+    </div>
+  </div>
+</header>
+<nav class="v10-crumb" aria-label="麵包屑"><div class="v10-crumb-in"><a href="/">首頁</a><span class="sep" aria-hidden="true">/</span><a href="/architecture-atlas/">世界建築史圖鑑</a><span class="sep" aria-hidden="true">/</span><a href="/architecture-atlas/knowledge/">建築知識庫</a><span class="sep" aria-hidden="true">/</span><span aria-current="page">建築五種基本結構體系：梁柱、拱券、穹頂、桁架與薄膜</span></div></nav>
+<main id="main">
+<div class="v10-prose-h1" hidden></div><h1 class="v10-pageh1">建築五種基本結構體系：梁柱、拱券、穹頂、桁架與薄膜</h1><div class="v10-prose wide"><div class="wrap">
+  <nav class="crumb" aria-label="麵包屑">
+    <a href="../../architecture-atlas">世界建築史</a> › <a href="../../architecture-atlas/knowledge">建築知識庫</a> › 結構體系
+  </nav>
+
+  <p class="lead">建築結構體系（<span class="en">Structural System</span>）是建築的「骨架」：梁柱、拱券、穹頂、桁架與薄膜這五種基本體系，分別用不同的方式把重力與外力傳到地面，也各自決定了建築能蓋多高、跨多遠、長什麼樣。這篇指南一次講清五種體系的受力邏輯、適用範圍與代表案例。</p>
+
+  <nav class="toc" aria-label="目錄">
+    <b>本文目錄</b>
+    <ol>
+      <li data-n="1"><a href="../../architecture-atlas/knowledge/structural-systems.html#what">什麼是結構體系？為何它決定建築形貌</a></li>
+      <li data-n="2"><a href="../../architecture-atlas/knowledge/structural-systems.html#five">五種基本結構體系一次看</a></li>
+      <li data-n="3"><a href="../../architecture-atlas/knowledge/structural-systems.html#five">① 梁柱結構 Post-and-Lintel</a></li>
+      <li data-n="4"><a href="../../architecture-atlas/knowledge/structural-systems.html#five">② 拱券結構 Arch</a></li>
+      <li data-n="5"><a href="../../architecture-atlas/knowledge/structural-systems.html#five">③ 穹頂結構 Dome</a></li>
+      <li data-n="6"><a href="../../architecture-atlas/knowledge/structural-systems.html#five">④ 桁架結構 Truss</a></li>
+      <li data-n="7"><a href="../../architecture-atlas/knowledge/structural-systems.html#five">⑤ 薄膜與張拉結構 Tensile</a></li>
+      <li data-n="8"><a href="../../architecture-atlas/knowledge/structural-systems.html#compare">五種結構體系對照表</a></li>
+      <li data-n="9"><a href="../../architecture-atlas/knowledge/structural-systems.html#history">從巨石到薄膜：結構體系的演進</a></li>
+      <li data-n="10"><a href="../../architecture-atlas/knowledge/structural-systems.html#faq">常見問答 FAQ</a></li>
+    </ol>
+  </nav>
+
+  <h2 id="what">什麼是結構體系？為何它決定建築形貌</h2>
+  <p>「結構」（<span class="en">Structure</span>）指的是建築中承擔荷重的部分——把屋頂、樓板與人畜家當的重量，加上風、雪與地震等外力，安全地傳導到地基的「力學路徑」。結構體系（<span class="en">Structural System</span>）則是這條路徑的<strong>組織方式</strong>：同樣的磚石，可以疊成受壓的拱，也可以架成受彎的梁；選擇不同，建築的跨度、高度與外形就完全不同。</p>
+  <p>因此，結構體系是建築史上最根本的「分水嶺」：希臘神廟因為只會梁柱，柱子必須排得密集；羅馬人發明拱券，才蓋出競技場與水渠；鋼鐵問世後桁架登場，人類才跨過百尺江河、直上雲霄。理解五種基本體系，等於拿到解讀<strong>一切建築為何長這樣</strong>的鑰匙。</p>
+  <div class="tip"><b>一句話記住：</b>結構體系＝建築的骨架與力學邏輯。先看它怎麼受力——受壓、受彎還是受拉——就知道它為什麼長這個樣子。</div>
+
+  <h2 id="five">五種基本結構體系一次看</h2>
+  <p>以下五種體系，依照「誰在承受力量、力量怎麼走」來區分，涵蓋了人類建築史上絕大多數的建造方式。</p>
+
+  <h3>① 梁柱結構（<span class="en">Post-and-Lintel</span>）</h3>
+  <div class="card">
+    <p><strong>最古老、最直覺的體系。</strong>兩根直立構件（柱，post）撐起一根水平構件（梁，lintel），重力垂直向下、由柱子傳到地面。它的力學關鍵在於梁：梁要同時承受<strong>彎矩</strong>（bending），跨度越大、梁的自重與撓曲越難控制，因此柱子必須排得相當密集。</p>
+    <p>這是古希臘與古埃及神廟的基本語言——雅典衛城的<strong>帕德嫩神廟（Parthenon）</strong>與埃及卡納克神廟（<span class="en">Karnak</span>）的柱廳都是梁柱體系的極致；現代鋼筋混凝土框架（frame）本質上仍是梁柱的延伸。</p>
+  </div>
+
+  <h3>② 拱券結構（<span class="en">Arch</span>）</h3>
+  <div class="card">
+    <p><strong>把「受彎」變成「受壓」的突破。</strong>拱是彎曲的受壓構件，重力沿著拱身轉化為<strong>軸向壓力</strong>，最後斜向傳到兩側的支座。因為磚石最怕拉、卻極耐壓，拱讓人們能用小塊石材砌出梁柱辦不到的大跨度。</p>
+    <p>羅馬人把拱發展成工程藝術：連續的筒拱（<span class="en">Barrel Vault</span>）與交叉拱（<span class="en">Groin Vault</span>）撐起大浴場，<strong>嘉德水道橋（Pont du Gard）</strong>與羅馬競技場（<span class="en">Colosseum</span>）至今仍示範著拱的耐力與美。</p>
+  </div>
+
+  <h3>③ 穹頂結構（<span class="en">Dome</span>）</h3>
+  <div class="card">
+    <p><strong>拱的「旋轉體」：用一層薄殼罩住整座殿堂。</strong>穹頂可理解為拱繞垂直軸旋轉一周而成，壓力沿曲面均勻下傳到環形支座，四周不需要柱子，內部空間因此格外開闊。</p>
+    <p>羅馬<strong>萬神殿（Pantheon）</strong>以混凝土一次澆築、頂部開圓洞（oculus）；拜占庭<strong>聖索菲亞大教堂（Hagia Sophia）</strong>用帆拱（<span class="en">pendentive</span>）把圓頂過渡到方形平面；佛羅倫斯聖母百花大教堂的雙層磚砌穹頂，則是文藝復興的技術高峰。</p>
+  </div>
+
+  <h3>④ 桁架結構（<span class="en">Truss</span>）</h3>
+  <div class="card">
+    <p><strong>用三角形換取大跨度的「工業時代」體系。</strong>桁架由直桿組成三角形網格，把原本作用在梁上的彎矩轉化為桿件的<strong>純軸力</strong>——有的受拉、有的受壓，彼此平衡，材料利用率極高，能用最少的鋼材跨越最大的距離。</p>
+    <p>十九世紀鐵路橋與火車站是桁架的黃金年代，至今仍是體育館、機場屋頂與橋樑的主力，例如倫敦<strong>聖潘克拉斯車站</strong>的拱形玻璃屋頂與各種鋼桁架橋。</p>
+  </div>
+
+  <h3>⑤ 薄膜與張拉結構（<span class="en">Tensile &amp; Membrane Structure</span>）</h3>
+  <div class="card">
+    <p><strong>全場受拉、輕盈如翼的現代體系。</strong>薄膜與纜索只承受<strong>張力</strong>、不承受彎曲與壓力，靠布面的曲率與<strong>預張力</strong>（pretension）維持形狀，自重極小，能懸吊出巨大而流動的覆蓋空間。</p>
+    <p>德國建築師弗雷·奧托（<span class="en">Frei Otto</span>）為<strong>慕尼黑奧運公園</strong>設計的纜索張拉屋頂是經典之作；當代體育場、展覽館與遮陽結構大量沿用此體系。</p>
+  </div>
+
+  <h2 id="compare">五種結構體系對照表</h2>
+  <table>
+    <colgroup><col style="width:16%"><col style="width:18%"><col style="width:20%"><col style="width:22%"><col style="width:24%"></colgroup>
+    <thead><tr><th>結構體系</th><th>主要受力</th><th>結構特點</th><th>適用跨度</th><th>代表案例</th></tr></thead>
+    <tbody>
+      <tr><td>梁柱 Post-and-Lintel</td><td>梁受彎、柱受壓</td><td>簡單直覺、柱子密集</td><td>小～中</td><td>帕德嫩神廟、卡納克柱廳</td></tr>
+      <tr><td>拱券 Arch</td><td>全程受壓</td><td>磚石可砌、推力大</td><td>中～大</td><td>嘉德水道橋、羅馬競技場</td></tr>
+      <tr><td>穹頂 Dome</td><td>曲面受壓</td><td>無柱大空間、需環形支座</td><td>大</td><td>萬神殿、聖索菲亞</td></tr>
+      <tr><td>桁架 Truss</td><td>桿件軸力</td><td>輕盈高強、工業化</td><td>大～超大</td><td>鐵路橋、聖潘克拉斯車站</td></tr>
+      <tr><td>薄膜張拉 Tensile</td><td>全程受拉</td><td>自重極小、需預張力</td><td>超大</td><td>慕尼黑奧運公園</td></tr>
+    </tbody>
+  </table>
+  <div class="tip"><b>快速判斷法：</b>看到密集列柱與水平梁，是梁柱；看到弧形受壓結構，是拱或穹頂（穹頂覆蓋整個平面）；看到三角形網格，是桁架；看到如帆布般起伏的輕盈屋頂，是薄膜張拉。</div>
+
+  <h2 id="history">從巨石到薄膜：結構體系的演進</h2>
+  <p>五種體系並非彼此取代，而是<strong>層層疊加</strong>的技術積累。遠古時代，人類以巨石豎立梁柱，靠的是一整塊石頭的抗彎能力；羅馬人發明混凝土與拱券，把「用小料蓋大屋」變成可能；中世紀哥德建築把拱與肋拱頂推向極致，讓牆壁退位、光線進場。</p>
+  <p>工業革命後，鋼與鐵的登場讓桁架、懸索與框架脫胎換骨——高層建築靠鋼框架長高，大跨屋頂靠桁架與薄膜張開。二十世紀以來，<strong>現代結構</strong>（如薄殼、折板、充氣結構）更進一步模糊了「骨架」與「皮膚」的界線：結構不只是支撐，本身就可以是空間與美學。想看結構如何在具體建築上發光，可延伸閱讀本站的<a href="../../architecture-atlas/knowledge/vaults-and-domes.html">拱與穹頂：從羅馬萬神殿到現代</a>與<a href="../../architecture-atlas/knowledge/structure-and-force.html">力與形：材料力學如何決定建築形體</a>。</p>
+
+  <h2 id="faq">常見問答 FAQ</h2>
+  <div class="faq">
+    <details open><summary>梁柱結構與拱券結構最大的差別是什麼？</summary><p>梁柱結構靠水平梁抗彎傳力，跨度受梁的自重與強度限制；拱券結構把重力轉化為沿拱身的壓力，磚石極耐壓，因此能用小塊石材砌出大跨度，這是羅馬工程最偉大的突破。</p></details>
+    <details><summary>穹頂是怎麼撐起來的？</summary><p>穹頂是拱繞垂直軸旋轉一周的受壓曲面，壓力沿曲面下傳到環形支座。萬神殿用混凝土一體澆築並以圓洞採光；聖索菲亞則用帆拱把圓頂安放到方形平面上。</p></details>
+    <details><summary>桁架為什麼能跨越很大的跨度？</summary><p>桁架以三角形網格把彎矩轉化為桿件的軸力，受拉桿與受壓桿互相平衡，材料利用率高，因此能用輕盈的鋼材跨越鐵路、河流與大型屋頂。</p></details>
+    <details><summary>薄膜結構為什麼看起來輕盈？</summary><p>薄膜與纜索全程受拉、不承受彎曲，靠曲率與預張力維持形狀，自重極小。慕尼黑奧運公園屋頂就是張拉結構的經典代表。</p></details>
+    <details><summary>現代高層建築主要使用哪些結構體系？</summary><p>高層建築以鋼筋混凝土或鋼框架（梁柱體系）為骨幹，加上剪力牆、核心筒與桁架抵抗風力與地震；屋頂與大空間則常搭配桁架、拱或薄膜，一座建築往往是多種體系的混合。</p></details>
+  </div>
+
+  <h2>延伸閱讀</h2>
+  <div class="rel">
+    <a href="../../architecture-atlas/knowledge">建築知識庫首頁<small>查看更多系統性知識文章</small></a>
+    <a href="../../architecture-atlas">返回世界建築史總站<small>100 篇建築深度內文</small></a>
+  </div>
+</div>
+
+
+
+<!-- ===== 浮動網頁導覽：回首頁 / 上一頁 / 網站地圖 / Line（純粗黑體・無陰影） ===== -->
+<nav class="float-nav" id="floatNav" aria-label="浮動導覽">
+  <a class="fnav-btn" data-home>回首頁</a>
+  <button class="fnav-btn" type="button" data-back>上一頁</button>
+  <button class="fnav-btn" type="button" data-map>網站地圖</button>
+  <a class="fnav-btn line" href="https://line.me/ti/p/331.today" target="_blank" rel="noopener">Line</a>
+</nav>
+
+<script>
+(function(){
+  var n=document.getElementById('floatNav');if(!n)return;
+  var p=(location.pathname.split('/').pop()||'');
+  var home=(p==='index.html'||p==='')?'index.html':'../index.html';
+  var siteHome=(p==='index.html'||p==='')?'../index.html':'../../index.html';
+  n.querySelectorAll('[data-home]').forEach(function(a){a.href=siteHome;});
+  var back=n.querySelector('[data-back]');
+  if(back)back.addEventListener('click',function(){if(window.history.length>1){window.history.back();}else{location.href=home;}});
+  var map=n.querySelector('[data-map]');
+  if(map)map.addEventListener('click',function(){
+    var s=document.getElementById('sideNav');
+    if(s){var b=s.querySelector('button[data-view="map"]');if(b){b.click();return;}}
+    location.href=home;
+  });
+})();
+</script>
+
+<!-- FAB9R: 9return.com 全站浮動導覽（回首頁 / 網站導覽 / Line） -->
+<div id="fab9r" class="fab9r" role="complementary" aria-label="9return.com 網站導覽">
+
+<button class="fab9r-btn" type="button" aria-label="9return.com 網站導覽" aria-expanded="false">9</button>
+<div class="fab9r-tip">9return.com 網站導覽</div>
+
+<script>
+(function(){
+ var w=document.getElementById('fab9r');
+ if(!w||w.__fab9r){return}
+ var btn=w.querySelector('.fab9r-btn');
+ function setOpen(o){w.classList.toggle('open',o);btn.setAttribute('aria-expanded',o?'true':'false')}
+ btn.addEventListener('click',function(e){e.stopPropagation();setOpen(!w.classList.contains('open'))});
+ document.addEventListener('click',function(){setOpen(false)});
+ document.addEventListener('keydown',function(e){if(e.key==='Escape'){setOpen(false)}});
+ w.querySelector('.fab9r-menu').addEventListener('click',function(){setOpen(false)});
+ w.querySelectorAll('.fab9r-menu a').forEach(function(a){a.setAttribute('target','_blank');a.setAttribute('rel','noopener')});
+ w.__fab9r=true;
+})();
+</script>
+</div>
+<!-- /FAB9R --></div>
+</main>
+<footer class="v10-footer">
+  <div class="v10-footer-in">
+    <div class="v10-fgrid">
+      <div class="v10-fbrand">
+        <b>九回 9Return</b>
+        <p>從一塊地到一間房：都更危老、土地開發、重劃區、建築史、區段行情與不動產試算，把散在法規、簡報與話術裡的資訊整理成可以查證、可以複算的知識庫。</p>
+      </div>
+      <div>
+        <h4>主題</h4>
+        <ul class="v10-flist"><li><a href="/urban-renewal/">都更危老</a></li><li><a href="/land-development-handbook/">土地開發</a></li><li><a href="/taichung_landzone/">台中重劃區</a></li><li><a href="/architecture-atlas/">世界建築史</a></li><li><a href="/tools/">不動產工具 50 種</a></li><li><a href="/recalc/">進階試算</a></li><li><a href="/transaction-price-database/">區段行情</a></li><li><a href="/rent-map-calculator/">租金地圖</a></li><li><a href="/taiwan-land-rezone/">重劃區資料庫</a></li><li><a href="/leasing/">租賃</a></li><li><a href="/sale/">買賣</a></li><li><a href="/knowledge/">知識庫</a></li><li><a href="/blog/">九回 BLOG</a></li></ul>
+      </div>
+      <div>
+        <h4>關於</h4>
+        <ul class="v10-flist">
+          <li><a href="../../about.html">關於九回</a></li>
+          <li><a href="../../cases.html">案例</a></li>
+          <li><a href="../../services.html">服務項目</a></li>
+          <li><a href="../../pricing.html">收費方式</a></li>
+          <li><a href="../../seo.html">網站方法論</a></li>
+          <li><a href="../../contact.html">聯絡我們</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>聯絡</h4>
+        <p style="font-size:.84rem;line-height:1.9;color:#D8CFBF">舒安境工作室<br>規劃 · 設計 · 開發 · 整合行銷<br>
+        <a href="tel:+886968222201">0968-222201</a><br>
+        <a href="mailto:10return.com@gmail.com">10return.com@gmail.com</a></p>
+        <p style="margin-top:.7rem"><a href="https://line.me/R/ti/p/~331.today" target="_blank" rel="noopener">Line：331.today</a></p>
+      </div>
+    </div>
+    <div class="v10-fbottom">
+      <span>© <span id="v10Year">2026</span> 九回 9Return｜全台不動產知識整合站</span>
+      <span class="v10-flinks"><a href="/">首頁</a><a href="/recalc/">試算</a><a href="/tools/">工具</a><a href="/urban-renewal/">都更危老</a><a href="../../sitemap.xml">網站地圖</a></span>
+    </div>
+  </div>
+</footer>
+<button class="v10-top" id="v10Top" aria-label="回到頂部"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+<script>
+(function(){
+  var d=document.documentElement, tk='v10-theme';
+  try{var s=localStorage.getItem(tk); if(s) d.setAttribute('data-theme',s);}catch(e){}
+  var tb=document.getElementById('v10ThemeBtn');
+  function sync(){ if(!tb) return; tb.innerHTML = d.getAttribute('data-theme')==='dark'
+    ? '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.2 5.2l1.4 1.4M17.4 17.4l1.4 1.4M18.8 5.2l-1.4 1.4M6.6 17.4l-1.4 1.4"/></svg>'
+    : '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a6.6 6.6 0 0 0 9.8 9.8Z"/></svg>'; }
+  if(tb) tb.addEventListener('click',function(){
+    var n = d.getAttribute('data-theme')==='dark' ? 'light':'dark';
+    d.setAttribute('data-theme',n); try{localStorage.setItem(tk,n);}catch(e){} sync();
+  });
+  sync();
+  var mb=document.getElementById('v10MegaBtn'), mg=document.getElementById('v10Mega');
+  if(mb&&mg){
+    mb.addEventListener('click',function(){
+      var open = mg.classList.toggle('is-open');
+      mb.setAttribute('aria-expanded',open?'true':'false');
+    });
+    document.addEventListener('click',function(e){
+      if(!mg.contains(e.target)&&!mb.contains(e.target)&&mg.classList.contains('is-open')){
+        mg.classList.remove('is-open'); mb.setAttribute('aria-expanded','false');
+      }
+    });
+    document.addEventListener('keydown',function(e){
+      if(e.key==='Escape'){mg.classList.remove('is-open'); mb.setAttribute('aria-expanded','false');}
+    });
+  }
+  var tp=document.getElementById('v10Top');
+  if(tp){
+    window.addEventListener('scroll',function(){ tp.classList.toggle('show', window.scrollY>600); },{passive:true});
+    tp.addEventListener('click',function(){ window.scrollTo({top:0,behavior:'smooth'}); });
+  }
+  var y=document.getElementById('v10Year'); if(y) y.textContent=new Date().getFullYear();
+})();
+</script>
+<script src="../../assets/js/nav-link.js" defer></script>
+<script src="../../assets/js/site-rail.js" defer></script>
+</body>
+</html>

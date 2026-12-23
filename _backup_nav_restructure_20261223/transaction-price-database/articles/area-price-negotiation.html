@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>用區段行情判斷買貴買便宜：議價該怎麼開｜不動產區段行情與成交資料庫</title>
+<meta name="description" content="有了區段行情之後，買方怎麼開價、賣方怎麼定價才不失準？把行情對應到物件條件，談判前先做這三件事。">
+<link rel="canonical" href="https://9return.com/transaction-price-database/articles/area-price-negotiation.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="九回 9Return">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="用區段行情判斷買貴買便宜：議價該怎麼開｜不動產區段行情與成交資料庫">
+<meta property="og:description" content="有了區段行情之後，買方怎麼開價、賣方怎麼定價才不失準？把行情對應到物件條件，談判前先做這三件事。">
+<meta property="og:url" content="https://9return.com/transaction-price-database/articles/area-price-negotiation.html">
+<meta property="og:image" content="https://9return.com/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="用區段行情判斷買貴買便宜：議價該怎麼開｜不動產區段行情與成交資料庫">
+<meta name="twitter:description" content="有了區段行情之後，買方怎麼開價、賣方怎麼定價才不失準？把行情對應到物件條件，談判前先做這三件事。">
+<meta name="twitter:image" content="https://9return.com/assets/og-image.png">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/favicon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;800&family=Noto+Serif+TC:wght@600;700;900&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --primary:#3b82f6;--secondary:#a855f7;
+  --bg:#eff6ff;--dark:#1e3a8a;
+  --panel:#ffffff;--text:#1e293b;--muted:#64748b;--border:#e2e8f0;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"Microsoft JhengHei","PingFang TC",sans-serif;background:var(--bg);color:var(--text);line-height:1.8}
+a{color:var(--primary);text-decoration:none}
+.site-header{background:linear-gradient(135deg,var(--primary),var(--secondary));color:#fff;padding:18px 24px;box-shadow:0 4px 20px rgba(0,0,0,.15);position:sticky;top:0;z-index:100}
+.header-inner{max-width:900px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.site-logo{font-size:20px;font-weight:900;display:flex;align-items:center;gap:10px}
+.site-nav{display:flex;gap:16px;flex-wrap:wrap}
+.site-nav a{color:rgba(255,255,255,.95);font-size:14px;font-weight:600;transition:color .2s}
+.site-nav a:hover{color:#fff;text-decoration:underline}
+.breadcrumb{background:var(--dark);color:#bfdbfe;padding:10px 24px;font-size:13px}
+.breadcrumb a{color:#fff;font-weight:700}
+.breadcrumb a:hover{text-decoration:underline}
+.article-hero{background:linear-gradient(135deg,var(--dark),var(--primary));color:#fff;padding:52px 24px 44px;text-align:center}
+.article-hero .tag{display:inline-block;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.4);padding:4px 16px;border-radius:20px;font-size:12px;font-weight:700;margin-bottom:16px;letter-spacing:1px}
+.article-hero h1{font-size:clamp(24px,3.6vw,36px);font-weight:900;max-width:820px;margin:0 auto 14px;text-shadow:0 2px 10px rgba(0,0,0,.25);line-height:1.45}
+.article-hero p{max-width:740px;margin:0 auto;font-size:16px;opacity:.92}
+.container{max-width:880px;margin:0 auto;padding:34px 24px 20px}
+.section{margin-bottom:40px}
+.section-title{font-size:23px;font-weight:900;margin-bottom:18px;display:flex;align-items:center;gap:10px;color:var(--dark)}
+.section-title::before{content:"";width:5px;height:26px;background:linear-gradient(180deg,var(--primary),var(--secondary));border-radius:3px}
+h3{font-size:17px;font-weight:700;margin:22px 0 10px;color:var(--primary)}
+p{margin-bottom:14px}
+ul,ol{margin:0 0 16px 24px}
+li{margin-bottom:7px}
+table{width:100%;border-collapse:collapse;margin:16px 0;background:var(--panel);table-layout:fixed}
+th,td{border:1px solid var(--border);padding:11px 13px;text-align:left;font-size:14px;vertical-align:top}
+th{background:var(--primary);color:#fff;font-weight:700}
+tr:nth-child(even){background:#f5f8ff}
+.note{background:#f5f3ff;border:1px solid #ddd6fe;border-left:5px solid var(--secondary);border-radius:8px;padding:16px 18px;margin:18px 0;font-size:14.5px}
+.note strong{color:#6d28d9}
+.back-nav{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:16px 20px;margin:30px 0 36px}
+.back-nav a{color:var(--primary);font-weight:700}
+.back-nav a:hover{text-decoration:underline}
+.site-footer{background:var(--dark);color:#94a3b8;padding:30px 24px;text-align:center;font-size:13px}
+.site-footer a{color:#cbd5e1;margin:0 6px}
+.site-footer a:hover{color:#fff}
+@media(max-width:640px){.article-hero h1{font-size:22px}.site-nav{display:none}.container{padding:26px 16px 16px}}
+</style>
+<style>
+.fab9r{position:fixed;right:14px;top:55%;z-index:2147483000;isolation:isolate;font-family:"Noto Sans TC","Microsoft JhengHei","PingFang TC",sans-serif}
+.fab9r *{box-sizing:border-box}
+.fab9r-btn{width:38px;height:38px;border:0;border-radius:50%;cursor:pointer;background:linear-gradient(145deg,#3d5c44,#2f4a35);color:#f4efe2;font-family:"Noto Serif TC","Microsoft JhengHei",serif;font-weight:900;font-size:17px;display:flex;align-items:center;justify-content:center;box-shadow:0 3px 10px rgba(47,74,53,.5),inset 0 1px 0 rgba(255,255,255,.25);transition:transform .18s;outline:none}
+.fab9r-btn:hover{transform:translateY(-2px)}
+.fab9r-btn:active{transform:translateY(0)}
+.fab9r-tip{position:absolute;right:0;bottom:calc(100% + 6px);background:#243028;color:#f4efe2;font-size:11px;line-height:1;padding:5px 8px;border-radius:6px;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .18s;box-shadow:0 2px 8px rgba(0,0,0,.3)}
+.fab9r-btn:hover + .fab9r-tip,.fab9r-btn:focus-visible + .fab9r-tip{opacity:1}
+.fab9r.open .fab9r-tip{opacity:0}
+.fab9r-menu{position:absolute;right:0;bottom:calc(100% + 10px);width:174px;max-width:calc(100vw - 28px);background:#243028;border:1px solid rgba(217,201,166,.35);border-radius:12px;padding:8px 6px;box-shadow:0 10px 28px rgba(0,0,0,.35);opacity:0;transform:translateY(6px);pointer-events:none;transition:opacity .18s,transform .18s}
+.fab9r.open .fab9r-menu{opacity:1;transform:translateY(0);pointer-events:auto}
+@media (max-width:640px){.fab9r-menu{width:166px}}
+.fab9r-brand{font-family:"Noto Serif TC","Microsoft JhengHei",serif;font-weight:700;font-size:12px;letter-spacing:.06em;color:#d9c9a6;padding:4px 10px 7px;border-bottom:1px solid rgba(217,201,166,.25);white-space:nowrap}
+.fab9r-label{font-size:10px;letter-spacing:.22em;color:#d9c9a6;font-weight:700;padding:8px 10px 4px;white-space:nowrap}
+.fab9r-menu a{display:flex;align-items:center;gap:8px;color:#f4efe2;text-decoration:none;font-size:12px;line-height:1.5;padding:5px 10px;border-radius:7px;white-space:nowrap;transition:background .15s,color .15s}
+.fab9r-menu a:hover{background:#3d5c44;color:#fff}
+.fab9r-home{font-weight:600}
+.fab9r-line{font-weight:600;color:#c8f7dc!important}
+.fab9r-line:hover{background:rgba(6,199,85,.18)!important;color:#eafff2!important}
+.fab9r-dot{width:7px;height:7px;border-radius:50%;background:#06c755;display:inline-block;flex:none}
+</style><link rel="stylesheet" href="../../assets/css/v10.css">
+
+<script>/* 9r-local-preview */(function(){if(location.protocol!=="file:")return;var P="../../";function f(){var as=document.querySelectorAll('a[href^="/"]');for(var i=0;i<as.length;i++){var h=as[i].getAttribute("href");if(h.slice(0,2)==="//")continue;var p=h.slice(1);if(p===""||p.slice(-1)==="/")p+="index.html";as[i].setAttribute("href",P+p);}}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",f);else f();})();</script>
+<link rel="stylesheet" href="../../assets/css/site-rail.css">
+</head>
+<body data-root="../../" class="v10-retrofit">
+<header class="v10-header">
+  <div class="v10-header-in">
+    <a class="v10-brand" href="../../index.html" aria-label="九回 9Return 首頁">
+      <span class="v10-mark">九</span>
+      <span class="v10-brand-tx"><b>九回</b><span>9Return</span></span>
+    </a>
+    <nav class="v10-nav" aria-label="主要導覽"><a href="../../transaction-price-database/index.html" title="小九說市｜區段行情與實價資料庫" class="is-active" data-col="c1">小九說市</a><a href="../../sale/index.html" title="小九出行｜買賣八步與費用表" data-col="c1">小九出行</a><a href="../../land-development-handbook/index.html" title="小九田地｜土地開發全流程" data-col="c1">小九田地</a><a href="../../tools/index.html" title="小九工具｜50 種線上試算" data-col="c4">小九工具</a><a href="../../knowledge/index.html" title="九回說識｜知識庫與名詞庫" data-col="c3">九回說識</a><a href="../../blog/index.html" title="九回BLOG｜每月三篇觀察與算式" data-col="c3">九回BLOG</a></nav>
+    <div class="v10-hact">
+      <a class="v10-cta" href="../../contact.html">預約評估</a>
+      <button class="v10-iconbtn" id="v10MegaBtn" aria-label="開啟全站選單" aria-expanded="false" aria-controls="v10Mega"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M3.5 6.5h17M3.5 12h17M3.5 17.5h17"/></svg></button>
+      <button class="v10-iconbtn" id="v10ThemeBtn" aria-label="切換深色模式"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a6.6 6.6 0 0 0 9.8 9.8Z"/></svg></button>
+    </div>
+  </div>
+  <div class="v10-mega" id="v10Mega">
+    <div class="v10-mega-in">
+      <div class="v10-mega-grid"><div class="v10-mega-col" data-col="c1"><a class="v10-mega-h" href="../../transaction-price-database/index.html" data-col="c1"><span>不動產開發</span><i aria-hidden="true">→</i></a><a href="../../transaction-price-database/index.html"><b>區段行情資料庫</b><small>以區段為單位比價</small></a><a href="../../sale/index.html"><b>買賣八步與費用</b><small>從開價到交屋、稅費與貸款</small></a><a href="../../land-development-handbook/index.html"><b>土地開發全流程</b><small>從尋地到使照十個階段</small></a><a href="../../urban-renewal/index.html"><b>都市更新與危老重建</b><small>容積獎勵、同意比率與流程</small></a><a href="../../urban-renewal-roi-calculator/index.html"><b>都更投報率試算</b><small>共同負擔與分回比例</small></a><a href="../../leasing/index.html"><b>租賃與包租代管</b><small>租金行情、投報與合約</small></a></div><div class="v10-mega-col" data-col="c2"><a class="v10-mega-h" href="../../taichung_landzone/index.html" data-col="c2"><span>重劃區 · 名詞庫</span><i aria-hidden="true">→</i></a><a href="../../taichung_landzone/index.html"><b>台中重劃區指南</b><small>22 個重劃區、58 個建案</small></a><a href="../../taiwan-land-rezone/index.html"><b>全台重劃區資料庫</b><small>各縣市重劃區與建案索引</small></a><a href="../../rent-map-calculator/index.html"><b>租金行情地圖</b><small>全臺租金與投報率</small></a><a href="../../taiwan-real-estate-glossary/index.html"><b>不動產名詞庫</b><small>504 詞、16 分類</small></a></div><div class="v10-mega-col" data-col="c3"><a class="v10-mega-h" href="../../knowledge/index.html" data-col="c3"><span>九回說識</span><i aria-hidden="true">→</i></a><a href="../../architecture-atlas/index.html"><b>世界建築史圖鑑</b><small>30 種風格、100 篇內文</small></a><a href="../../jinyong-psychology/index.html"><b>金庸人物房產學</b><small>從個性看不動產喜好</small></a><a href="../../land-development-handbook/articles/index.html"><b>土地開發文章</b><small>容積、建蔽與稅務解析</small></a><a href="../../urban-renewal/articles/index.html"><b>都更文章</b><small>權利變換與合作模式</small></a><a href="../../blog/index.html"><b>九回 BLOG</b><small>每月三篇：數據、制度與算式</small></a></div><div class="v10-mega-col v10-mega-tools" data-col="c4"><a class="v10-mega-h" href="../../tools/index.html" data-col="c4"><span>小九工具</span><i aria-hidden="true">→</i></a><a href="../../tools/index.html"><b>工具總覽</b><small>50 種試算，分 7 大類</small></a><a href="../../tools/loan-monthly-payment/index.html"><b>房貸月付金</b><small>含寬限期與總利息</small></a><a href="../../tools/buy-total-cost/index.html"><b>買方總支出</b><small>頭期、稅費、裝修</small></a><a href="../../tools/rent-net-yield/index.html"><b>淨租金投報</b><small>扣空置、代管、修繕</small></a><a href="../../tools/renewal-cost-share/index.html"><b>都更共同負擔</b><small>地主分回比例</small></a><a href="../../tools/dev-buildable/index.html"><b>可建坪數</b><small>容積、公設、戶數</small></a></div><div class="v10-mega-col" data-col="c5"><a class="v10-mega-h" href="../../recalc/index.html" data-col="c5"><span>九回服務</span><i aria-hidden="true">→</i></a><a href="../../recalc/index.html"><b>小九試算</b><small>進階試算與圖表</small></a><a href="../../services.html"><b>服務項目</b><small>都更、開發與整合行銷</small></a><a href="../../pricing.html"><b>收費方式</b><small>評估與顧問方案</small></a><a href="../../about.html"><b>關於九回</b><small>團隊與方法</small></a></div></div>
+      <div class="v10-mega-foot">
+        <span>九回 9Return · 全台不動產知識整合站</span>
+        <a href="../../about.html">關於九回</a><a href="../../cases.html">案例</a>
+        <a href="../../pricing.html">收費</a><a href="../../seo.html">網站方法論</a>
+        <a href="../../contact.html">聯絡</a>
+      </div>
+    </div>
+  </div>
+</header>
+<nav class="v10-crumb" aria-label="麵包屑"><div class="v10-crumb-in"><a href="../../index.html">首頁</a><span class="sep" aria-hidden="true">/</span><a href="../../transaction-price-database/index.html">區段行情</a><span class="sep" aria-hidden="true">/</span><a href="../../transaction-price-database/articles/index.html">文章</a><span class="sep" aria-hidden="true">/</span><span aria-current="page">用區段行情判斷買貴買便宜：議價該怎麼開</span></div></nav>
+<main id="main">
+<div class="v10-prose wide"><div class="breadcrumb"><a href="../../transaction-price-database">不動產區段行情與成交資料庫</a> › 用區段行情議價</div>
+
+<section class="article-hero">
+  <span class="tag">買賣議價</span>
+  <h1>用區段行情判斷買貴買便宜：議價該怎麼開</h1>
+  <p>開價是藝術，但底價是科學。把物件條件對應回區段行情，買賣雙方在談判桌上心裡都要有同一把尺。</p>
+</section>
+
+<div class="container">
+
+<section class="section">
+  <h2 class="section-title">一、先分清楚：開價、成交價、行情價</h2>
+  <p>很多人一進門就被「開價」牽著走，其實三者各有位置：</p>
+  <table>
+    <colgroup><col style="width:24%"><col style="width:76%"></colgroup>
+    <tr><th>價格名詞</th><th>意義</th></tr>
+    <tr><td>開價 / 掛牌價</td><td>賣方（或代銷）喊出的價，通常預留議價空間，未必反映真實成交意願。</td></tr>
+    <tr><td>成交價</td><td>過去真實蓋章的價，是實價登錄留下來的證據，也是最硬的參考。</td></tr>
+    <tr><td>行情價</td><td>由一群相近成交歸納出的合理價帶，不是單一數字，而是一個區間。</td></tr>
+  </table>
+  <p>議價的本質，就是把開價往行情價帶的方向拉。心裡沒有行情價帶，再會談也只是隨對方起舞。</p>
+</section>
+
+<section class="section">
+  <h2 class="section-title">二、買方：開價前先做三個功課</h2>
+  <ol>
+    <li><strong>找可比較物件</strong>：在資料庫裡抓出同社區或同路段、屋齡相近、樓層相近的近一年成交，抓 5 到 10 筆就夠。</li>
+    <li><strong>修正條件差</strong>：你的目標物件比參考屋「好」在哪、「壞」在哪（採光、格局、車位、採光面），逐項加減合理價差。</li>
+    <li><strong>訂定三個價</strong>：願意成交的甜蜜點、最多出到的天花板、談不攏就走人的底線。三個價先想清楚，現場才不會被帶著走。</li>
+  </ol>
+  <div class="note"><strong>重點提醒：</strong>開價不必從行情下緣硬砍，那常讓談判在第一輪就破裂。務實的做法是：用一兩筆扎實的近鄰成交當依據，開一個「合理但有空間」的價，並把理由講清楚。</div>
+</section>
+
+<section class="section">
+  <h2 class="section-title">三、賣方：訂價太聰明反而賣不掉</h2>
+  <p>對賣方來說，區段行情是訂價的壓艙石。常見兩種失準：</p>
+  <ul>
+    <li><strong>開太高</strong>：把物件當成「社區之最」來開價，結果在市場上停留太久，反而被買方解讀為「有問題」或「急售」。</li>
+    <li><strong>開太低</strong>：以為低價快速成交，卻沒比對近半年的實際成交，賤賣了自己。</li>
+  </ul>
+  <p>務實的訂價，是把掛牌價放在行情價帶的中間偏高一點，預留合理議價空間；屋況有明顯優勢（整新過、高樓層、面公園）才往上抓，反之往下調。</p>
+</section>
+
+<section class="section">
+  <h2 class="section-title">四、一張表看懂「條件 → 價差」</h2>
+  <p>行情是基準，條件是加減。下面是實務上常見的方向（實際幅度依個案與區段而異）：</p>
+  <table>
+    <colgroup><col style="width:34%"><col style="width:66%"></colgroup>
+    <tr><th>物件條件差異</th><th>對合理價的影響方向</th></tr>
+    <tr><td>高樓層、邊間、面公園</td><td>行情之上，視景觀與採光給溢价空間。</td></tr>
+    <tr><td>低樓層、臨路、採光差</td><td>行情之下，買方會據此要求折讓。</td></tr>
+    <tr><td>含新裝潢、家電全留</td><td>可小幅加分，但舊裝潢通常不計價。</td></tr>
+    <tr><td>格局畸零、有海沙輻射疑慮</td><td>需明顯折讓，且要主動揭露避免日後爭議。</td></tr>
+    <tr><td>車位位置優（坡道平面、近電梯）</td><td>車位價加分，房屋本體仍照行情。</td></tr>
+  </table>
+</section>
+
+<section class="section">
+  <h2 class="section-title">結語</h2>
+  <p>議價不是比誰聲音大，而是誰手上的證據多。把區段行情讀懂、把可比成交攤開、把物件條件逐項加減，買方不會買在最高點、賣方不會賤賣。下一篇我們接著處理最容易誤判的環節：實價登錄裡哪些交易要先剔除。</p>
+</section>
+
+<div class="back-nav">
+  <a href="../../transaction-price-database">← 返回不動產區段行情與成交資料庫</a>
+  <a href="../../transaction-price-database#articles">看更多內頁文章 →</a>
+</div>
+
+</div>
+
+
+
+
+<!-- FAB9R: 9return.com 全站浮動導覽（回首頁 / 網站導覽 / Line） -->
+<div id="fab9r" class="fab9r" role="complementary" aria-label="9return.com 網站導覽">
+
+<button class="fab9r-btn" type="button" aria-label="9return.com 網站導覽" aria-expanded="false">9</button>
+<div class="fab9r-tip">9return.com 網站導覽</div>
+
+<script>
+(function(){
+ var w=document.getElementById('fab9r');
+ if(!w||w.__fab9r){return}
+ var btn=w.querySelector('.fab9r-btn');
+ function setOpen(o){w.classList.toggle('open',o);btn.setAttribute('aria-expanded',o?'true':'false')}
+ btn.addEventListener('click',function(e){e.stopPropagation();setOpen(!w.classList.contains('open'))});
+ document.addEventListener('click',function(){setOpen(false)});
+ document.addEventListener('keydown',function(e){if(e.key==='Escape'){setOpen(false)}});
+ w.querySelector('.fab9r-menu').addEventListener('click',function(){setOpen(false)});
+ w.__fab9r=true;
+})();
+</script>
+</div>
+<!-- /FAB9R --></div>
+</main>
+<footer class="v10-footer">
+  <div class="v10-footer-in">
+    <div class="v10-fgrid">
+      <div class="v10-fbrand">
+        <b>九回 9Return</b>
+        <p>從一塊地到一間房：都更危老、土地開發、重劃區、建築史、區段行情與不動產試算，把散在法規、簡報與話術裡的資訊整理成可以查證、可以複算的知識庫。</p>
+      </div>
+      <div>
+        <h4>主題</h4>
+        <ul class="v10-flist"><li><a href="../../urban-renewal/index.html">都更危老</a></li><li><a href="../../land-development-handbook/index.html">土地開發</a></li><li><a href="../../taichung_landzone/index.html">台中重劃區</a></li><li><a href="../../architecture-atlas/index.html">世界建築史</a></li><li><a href="../../tools/index.html">不動產工具 50 種</a></li><li><a href="../../recalc/index.html">進階試算</a></li><li><a href="../../transaction-price-database/index.html">區段行情</a></li><li><a href="../../rent-map-calculator/index.html">租金地圖</a></li><li><a href="../../taiwan-land-rezone/index.html">重劃區資料庫</a></li><li><a href="../../leasing/index.html">租賃</a></li><li><a href="../../sale/index.html">買賣</a></li><li><a href="../../knowledge/index.html">知識庫</a></li><li><a href="../../blog/index.html">九回 BLOG</a></li></ul>
+      </div>
+      <div>
+        <h4>關於</h4>
+        <ul class="v10-flist">
+          <li><a href="../../about.html">關於九回</a></li>
+          <li><a href="../../cases.html">案例</a></li>
+          <li><a href="../../services.html">服務項目</a></li>
+          <li><a href="../../pricing.html">收費方式</a></li>
+          <li><a href="../../seo.html">網站方法論</a></li>
+          <li><a href="../../contact.html">聯絡我們</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>聯絡</h4>
+        <p style="font-size:.84rem;line-height:1.9;color:#D8CFBF">舒安境工作室<br>規劃 · 設計 · 開發 · 整合行銷<br>
+        <a href="tel:+886968222201">0968-222201</a><br>
+        <a href="mailto:10return.com@gmail.com">10return.com@gmail.com</a></p>
+        <p style="margin-top:.7rem"><a href="https://line.me/R/ti/p/~331.today" target="_blank" rel="noopener">Line：331.today</a></p>
+      </div>
+    </div>
+    <div class="v10-fbottom">
+      <span>© <span id="v10Year">2026</span> 九回 9Return｜全台不動產知識整合站</span>
+      <span class="v10-flinks"><a href="../../index.html">首頁</a><a href="../../recalc/index.html">試算</a><a href="../../tools/index.html">工具</a><a href="../../urban-renewal/index.html">都更危老</a><a href="../../sitemap.xml">網站地圖</a></span>
+    </div>
+  </div>
+</footer>
+<button class="v10-top" id="v10Top" aria-label="回到頂部"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+<script>
+(function(){
+  var d=document.documentElement, tk='v10-theme';
+  try{var s=localStorage.getItem(tk); if(s) d.setAttribute('data-theme',s);}catch(e){}
+  var tb=document.getElementById('v10ThemeBtn');
+  function sync(){ if(!tb) return; tb.innerHTML = d.getAttribute('data-theme')==='dark'
+    ? '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.2 5.2l1.4 1.4M17.4 17.4l1.4 1.4M18.8 5.2l-1.4 1.4M6.6 17.4l-1.4 1.4"/></svg>'
+    : '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a6.6 6.6 0 0 0 9.8 9.8Z"/></svg>'; }
+  if(tb) tb.addEventListener('click',function(){
+    var n = d.getAttribute('data-theme')==='dark' ? 'light':'dark';
+    d.setAttribute('data-theme',n); try{localStorage.setItem(tk,n);}catch(e){} sync();
+  });
+  sync();
+  var mb=document.getElementById('v10MegaBtn'), mg=document.getElementById('v10Mega');
+  if(mb&&mg){
+    mb.addEventListener('click',function(){
+      var open = mg.classList.toggle('is-open');
+      mb.setAttribute('aria-expanded',open?'true':'false');
+    });
+    document.addEventListener('click',function(e){
+      if(!mg.contains(e.target)&&!mb.contains(e.target)&&mg.classList.contains('is-open')){
+        mg.classList.remove('is-open'); mb.setAttribute('aria-expanded','false');
+      }
+    });
+    document.addEventListener('keydown',function(e){
+      if(e.key==='Escape'){mg.classList.remove('is-open'); mb.setAttribute('aria-expanded','false');}
+    });
+  }
+  var tp=document.getElementById('v10Top');
+  if(tp){
+    window.addEventListener('scroll',function(){ tp.classList.toggle('show', window.scrollY>600); },{passive:true});
+    tp.addEventListener('click',function(){ window.scrollTo({top:0,behavior:'smooth'}); });
+  }
+  var y=document.getElementById('v10Year'); if(y) y.textContent=new Date().getFullYear();
+})();
+</script>
+<script src="../../assets/js/nav-link.js" defer></script>
+<script src="../../assets/js/site-rail.js" defer></script>
+</body>
+</html>
