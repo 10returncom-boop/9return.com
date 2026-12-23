@@ -51,7 +51,6 @@
   --shadow-m:0 24px 60px -30px rgba(0,0,0,.8);
 }
 
-
 .v10-header,.v10-header *{box-sizing:border-box}
 .v10-header{font-family:"Noto Sans TC",-apple-system,"Segoe UI",system-ui,sans-serif;line-height:1.75;color:var(--ink)}
 .v10-header :where(a){color:inherit;text-decoration:none}
@@ -139,9 +138,6 @@
   max-height:0;overflow:hidden;opacity:0;visibility:hidden;
   transition:max-height .38s var(--ease),opacity .28s;
 }
-.v10-mega.is-open{max-height:min(78vh,640px);overflow-y:auto;opacity:1;visibility:visible}
-.v10-mega-in{max-width:var(--wrap);margin-inline:auto;padding:2.2rem clamp(1rem,4vw,2.4rem) 2.4rem}
-.v10-mega-grid{display:grid;gap:1.6rem 2rem;grid-template-columns:1fr}
 @media(min-width:720px){.v10-mega-grid{grid-template-columns:repeat(2,1fr)}}
 @media(min-width:1080px){.v10-mega-grid{grid-template-columns:repeat(4,1fr)}}
 .v10-mega-col h5{
@@ -155,11 +151,6 @@
 .v10-mega-col a:hover{color:var(--brass);transform:translateX(3px)}
 .v10-mega-col a b{font-weight:600;display:block}
 .v10-mega-col a small{display:block;font-size:.72rem;color:var(--ink-3);line-height:1.5}
-.v10-mega-foot{
-  margin-top:1.8rem;padding-top:1.1rem;border-top:1px solid var(--line);
-  display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;font-size:.78rem;color:var(--ink-3);
-}
-.v10-mega-foot a{color:var(--brass);font-weight:600}
 /* ===================== v10.24 header nav 與 mega 欄位互相連結 ===================== */
 /* 1. mega 欄位標題改為可點連結（連到該區主頁） */
 .v10-mega-col>a.v10-mega-h{
@@ -212,7 +203,6 @@
   display:block;padding:.4rem 0;line-height:1.5;
 }
 .v10-mega-col a:not(.v10-mega-h) b{display:block;font-size:.9rem;font-weight:600;letter-spacing:.01em}
-.v10-mega-col a:not(.v10-mega-h) small{display:block;margin-top:.14rem;font-size:.73rem;line-height:1.55;color:var(--ink-3)}
 @media(min-width:1200px){
   .v10-mega-grid{gap:1.5rem 2.2rem}
   .v10-mega-col{padding-inline:.15rem}
@@ -315,8 +305,6 @@ select,textarea,.gl-search-wrap,.tl-search,.searchbox,.field,.v10-field{
 /* nav 手機換行：不加水平裁切 */
 @media(max-width:760px){
   .v10-nav{flex-wrap:wrap;overflow:visible;row-gap:0;gap:0}
-  .v10-nav>a{font-size:.78rem;padding:.3rem .4rem}
-  .v10-hact{gap:.3rem}
   .v10-iconbtn{width:32px;height:32px}
 }
 
@@ -413,7 +401,6 @@ html{color-scheme:light}
   color:transparent!important;font-size:0!important;line-height:0!important;
 }
 .v10-fbrand b{background:none}
-
 
 /* ==========================================================================
    2026-12-23 子站 header 與入口首頁規格統一（nav 五鈕 / 預約評估 CTA / 全站導覽）
@@ -559,7 +546,6 @@ body .v10-iconbtn svg{width:15px;height:15px;stroke:#fff}
   body .v10-iconbtn{height:1.72rem}
 }
 
-
 /* 2026-12-23 右上動作區順序與首頁一致：全站導覽在前、預約評估在後（≥1081px） */
 @media(min-width:1081px){
   body .v10-header-in>.v10-hact>.v10-cta{order:2;margin:0!important}
@@ -585,3 +571,11 @@ body .v10-crumb-in{justify-content:center!important;text-align:center!important}
   body .v10-header-in>.v10-hact{margin-left:auto!important;order:3}
   body .v10-header-in>.v10-nav{margin-left:0!important}
 }
+
+/* ---------- 2026-12-23 全站麵包屑（breadcrumb）一律置中 ---------- */
+.v10-crumb{display:flex!important;justify-content:center!important;text-align:center!important}
+.v10-crumb-in{display:flex!important;flex-wrap:wrap!important;justify-content:center!important;text-align:center!important}
+.breadcrumb,.crumb,.tl-crumb,.jy-crumb,.jy-crumb-bar,.th-crumb,.fdd-crumb{text-align:center!important}
+.breadcrumb{display:flex!important;flex-wrap:wrap!important;justify-content:center!important}
+.breadcrumb ol,.breadcrumb ul{display:flex!important;flex-wrap:wrap!important;justify-content:center!important;margin:0 auto!important}
+.tl-crumb,.crumb,.jy-crumb,.th-crumb,.fdd-crumb{display:block!important}

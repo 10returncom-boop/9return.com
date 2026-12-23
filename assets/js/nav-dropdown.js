@@ -19,7 +19,7 @@
       ["區段行情資料庫", "以區段為單位比價，實價登錄五道判讀", "transaction-price-database/index.html"],
       ["買賣八步與費用", "從開價到交屋，稅費、貸款與自備款", "sale/index.html"],
       ["租賃與包租代管", "租金定價、租約十條、投報率算例", "leasing/index.html"],
-      ["影音踏查", "7 支影片：政策變動與重劃區現場", "transaction-price-database/index.html#videos"]
+      ["小九出行", "影片踏查與政策解讀頻道", "xiaojio-travel/index.html"]
     ],
     "小九田地": [
       ["土地開發全流程", "從尋地到使照的十個階段", "land-development-handbook/index.html"],
@@ -52,7 +52,7 @@
       ["區段行情資料庫", "以區段為單位比價，實價登錄五道判讀", "transaction-price-database/index.html"],
       ["買賣八步與費用", "從開價到交屋，稅費、貸款與自備款", "sale/index.html"],
       ["租賃與包租代管", "租金定價、租約十條、投報率算例", "leasing/index.html"],
-      ["影音踏查", "7 支影片：政策變動與重劃區現場", "transaction-price-database/index.html#videos"]
+      ["小九出行", "影片踏查與政策解讀頻道", "xiaojio-travel/index.html"]
     ]},
     { t: "小九田地", h: "land-development-handbook/index.html", items: [
       ["土地開發全流程", "從尋地到使照的十個階段", "land-development-handbook/index.html"],

@@ -1289,4 +1289,9 @@
   <url><loc>https://9return.com/blog/stock-market-vs-housing-2026/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://9return.com/privacy.html</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://9return.com/terms.html</loc><lastmod>2026-12-23</lastmod></url>
-</urlset>
+  <url>
+    <loc>https://9return.com/xiaojio-travel/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url></urlset>
