@@ -15,3 +15,9 @@ node_modules
 _pw.out
 _pt.out
 _tw.*
+search-index.js
+search-index.json
+*.xlsx
+*.xls
+*.zip
+taiwan-land-rezone
