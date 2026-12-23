@@ -162,3 +162,6 @@ html{color-scheme:light}
   .tb-bar .tb-in{padding:.85rem .9rem .25rem!important;width:100%!important}
   .tp-tabs-in{padding:.5rem .9rem .6rem!important}
 }
+
+/* 2026-12-23 本站分類條（tp-tabs）置中：portal 與子站一致 */
+.tp-tabs-in{justify-content:center!important;text-align:center}
