@@ -149,7 +149,16 @@ body:has(.tools-hub){background:#F7F5F0}
 <link rel="stylesheet" href="../assets/css/site-rail.css">
 <script src="../assets/js/nav-dropdown.js?v=20261223h" defer></script>
 <link rel="stylesheet" href="../assets/css/table-fit.css">
-<link rel="stylesheet" href="../assets/css/font-system.css"></head>
+<link rel="stylesheet" href="../assets/css/font-system.css"><style>
+/* 2026-12-23 FAQ 卡片弧度收斂：16–18px → 12px，避免大面積卡片看起來像膠囊 */
+.th-faq details{border-radius:12px}
+.th-step{border-radius:12px}
+.th-all{border-radius:12px}
+@media(max-width:680px){
+  .th-faq details{border-radius:10px}
+}
+</style>
+</head>
 <body data-root="../">
 <header class="v10-header">
   <div class="v10-header-in">
