@@ -3441,3 +3441,18 @@ body .float-nav .fnav-btn.line:visited{
   color:#FFFFFF!important;
   -webkit-text-fill-color:#FFFFFF!important;
 }
+
+/* ---------- 2026-12-23 header 主導覽列置中（portal 與子站一致） ---------- */
+@media (min-width:1081px){
+  body .v10-header-in{position:relative}
+  body .v10-header-in .v10-nav{
+    position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
+    margin-left:0!important;z-index:2;
+  }
+}
+
+/* 2026-12-23 nav 絕對置中後，hact 推右 */
+@media (min-width:1081px){
+  body .v10-header-in>.v10-hact{margin-left:auto!important;order:3}
+  body .v10-header-in>.v10-nav{margin-left:0!important}
+}
