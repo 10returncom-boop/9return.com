@@ -1545,7 +1545,7 @@ select,textarea,.gl-search-wrap,.tl-search,.searchbox,.field,.v10-field{
 @media(min-width:720px){.yt-grid{grid-template-columns:repeat(2,1fr)}}
 .yt-card{display:flex;flex-direction:column;background:rgba(255,255,255,.045);border:1px solid rgba(199,155,69,.22);border-radius:10px;overflow:hidden;text-decoration:none;color:inherit;transition:transform .25s var(--ease),border-color .25s,background .25s}
 .yt-card:hover{transform:translateY(-3px);border-color:rgba(199,155,69,.55);background:rgba(255,255,255,.075)}
-.yt-thumb{position:relative;aspect-ratio:16/9;background:#0E1620;overflow:hidden}
+.yt-thumb{position:relative;aspect-ratio:1/1;/* 2026-12-23 卡片圖統一 1:1 滿圖 */background:#0E1620;overflow:hidden}
 .yt-thumb img{width:100%;height:100%;object-fit:cover;display:block}
 .yt-num{position:absolute;left:.55rem;top:.5rem;font-size:.72rem;letter-spacing:.1em;color:#F6F1E6;background:rgba(10,14,20,.72);border:1px solid rgba(199,155,69,.5);padding:.08rem .38rem;border-radius:3px}
 .yt-dur{position:absolute;right:.5rem;bottom:.5rem;font-size:.72rem;background:rgba(8,12,18,.82);color:#fff;padding:.1rem .4rem;border-radius:3px;letter-spacing:.03em}
@@ -3419,4 +3419,25 @@ body .v10-nav>a{
 @media(max-width:760px){
   body .v10-nav{gap:.26rem!important}
   body .v10-nav>a{height:1.72rem!important;min-width:0!important;max-width:none!important;padding:1px .5rem 0!important;font-size:.68rem!important}
+}
+
+
+/* ==========================================================================
+   2026-12-23 浮動導覽（.float-nav）按鈕文字一律白色，避免被全站連結色蓋成金棕
+   ========================================================================== */
+body .float-nav .fnav-btn,
+body .float-nav .fnav-btn:link,
+body .float-nav .fnav-btn:visited,
+body .float-nav .fnav-btn:hover,
+body .float-nav a.fnav-btn,
+body .v10-prose .float-nav .fnav-btn{
+  color:#FFFFFF!important;
+  -webkit-text-fill-color:#FFFFFF!important;
+  text-shadow:0 1px 1px rgba(0,0,0,.30);
+}
+body .float-nav .fnav-btn.line,
+body .float-nav .fnav-btn.line:link,
+body .float-nav .fnav-btn.line:visited{
+  color:#FFFFFF!important;
+  -webkit-text-fill-color:#FFFFFF!important;
 }

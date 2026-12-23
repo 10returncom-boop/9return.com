@@ -186,7 +186,33 @@ body{background:var(--jy-paper);color:var(--jy-ink);font-family:"Noto Sans SC","
   box-shadow:0 26px 50px -34px rgba(0,0,0,.85), inset 0 0 0 1px rgba(255,255,255,.05);
   padding:.5rem;
 }
-.jy-hero-art .jy-dial{width:min(100%,250px)!important;height:auto;margin-top:-.2rem;opacity:.92}
+.jy-hero-art .jy-dial{width:min(100%,280px)!important;height:auto;margin-top:0;opacity:.95}
+/* 2026-12-23 人物插畫壓成 hero 底圖（右側剪影，米底以 multiply 融進深綠） */
+.jy-hero-in{grid-template-columns:1fr}
+.jy-hero-art{
+  position:absolute;right:clamp(.8rem,3vw,2.6rem);bottom:clamp(.8rem,2.4vw,1.6rem);
+  margin:0;z-index:1;opacity:.55;pointer-events:none;
+}
+.jy-hero-art .jy-dial{width:clamp(140px,13vw,190px)!important;height:auto;opacity:1}
+.jy-hero-bg{
+  position:absolute;inset:0;z-index:0;pointer-events:none;
+  background-image:url("images/char-guojing.webp");
+  background-repeat:no-repeat;
+  background-position:right 1% center;
+  background-size:contain;
+  opacity:.82;
+  mix-blend-mode:multiply;
+  filter:contrast(1.08) saturate(.85);
+  -webkit-mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.22) 34%,#000 62%);
+          mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.22) 34%,#000 62%);
+}
+@media(max-width:860px){
+  .jy-hero-bg{background-position:center 6%;background-size:92% auto;opacity:.55;
+    -webkit-mask-image:linear-gradient(180deg,#000 0%,rgba(0,0,0,.25) 58%,transparent 86%);
+            mask-image:linear-gradient(180deg,#000 0%,rgba(0,0,0,.25) 58%,transparent 86%);}
+  .jy-hero-art{right:.6rem;bottom:.4rem;opacity:.5}
+  .jy-hero-art .jy-dial{width:120px!important}
+}
 @media(max-width:860px){
   .jy-hero-art{order:-1}
   .jy-hero-chr{width:min(100%,260px)}
@@ -246,6 +272,7 @@ body{background:var(--jy-paper);color:var(--jy-ink);font-family:"Noto Sans SC","
 
 <main id="main">
 <section class="jy-hero">
+  <div class="jy-hero-bg" aria-hidden="true"></div>
   <div class="jy-wrap jy-hero-in">
     <div>
       <span class="jy-kick">九回說識 · 人物不動產學</span>
@@ -259,7 +286,6 @@ body{background:var(--jy-paper);color:var(--jy-ink);font-family:"Noto Sans SC","
       </div>
     </div>
     <div class="jy-hero-art">
-<img class="jy-hero-chr" src="images/char-guojing.webp" alt="郭靖 武俠人物 2D 卡通插畫：手持長劍、沉穩守成的買房性格" width="420" height="420" loading="eager">
 <svg class="jy-dial" viewBox="0 0 420 420" role="img" aria-label="房商 EQ 四維羅盤：決策、風險、議價、查證">
 <defs>
   <radialGradient id="jc" cx="50%" cy="45%" r="60%">

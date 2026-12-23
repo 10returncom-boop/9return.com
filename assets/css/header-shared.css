@@ -413,3 +413,157 @@ html{color-scheme:light}
   color:transparent!important;font-size:0!important;line-height:0!important;
 }
 .v10-fbrand b{background:none}
+
+
+/* ==========================================================================
+   2026-12-23 子站 header 與入口首頁規格統一（nav 五鈕 / 預約評估 CTA / 全站導覽）
+   來源：assets/css/v10.css 檔末最終權威值（nav 79.8x29.8、藍色漸層 3D）
+   對象：使用本檔（header-shared.css）的 74 頁子站
+   ========================================================================== */
+body .v10-header{--header-h:66px}
+body .v10-nav{gap:.42rem!important;margin-left:.8rem}
+body .v10-nav>a{
+  height:1.86rem!important;
+  min-width:4.99rem!important;
+  max-width:4.99rem!important;
+  padding:1px .34rem 0!important;
+  font-size:.75rem!important;
+  font-weight:600!important;
+  letter-spacing:-.015em!important;
+  border-radius:999px!important;
+  display:inline-flex!important;
+  align-items:center;
+  justify-content:center;
+  line-height:1!important;
+  box-sizing:border-box;
+  background:
+    radial-gradient(120% 130% at 18% -20%,rgba(255,255,255,.40) 0%,rgba(255,255,255,0) 62%),
+    linear-gradient(170deg,#6F8DBC 0%,#5A78AC 34%,#4C69A0 66%,#3E5A8E 100%)!important;
+  color:#FFFFFF!important;
+  -webkit-text-fill-color:#FFFFFF!important;
+  text-shadow:0 1px 2px rgba(18,32,58,.72)!important;
+  box-shadow:
+    inset 0 2px 0 rgba(255,255,255,.40),
+    inset 0 -2px 0 rgba(0,0,0,.20),
+    0 3px 0 #2C4266,
+    0 9px 16px -8px rgba(20,36,64,.55)!important;
+  transition:background .2s,box-shadow .2s,color .2s;
+}
+body .v10-nav>a:hover{
+  background:
+    radial-gradient(120% 130% at 18% -20%,rgba(255,255,255,.52) 0%,rgba(255,255,255,0) 62%),
+    linear-gradient(170deg,#7E9CCB 0%,#6886BA 34%,#5877AE 66%,#47649B 100%)!important;
+  color:#fff!important;
+  -webkit-text-fill-color:#fff!important;
+}
+body .v10-nav>a.is-active,
+body .v10-nav>a.is-linked,
+body .v10-nav>a[class].is-active,
+body .v10-nav>a[class].is-linked{
+  background:
+    radial-gradient(120% 130% at 18% -20%,rgba(255,255,255,.36) 0%,rgba(255,255,255,0) 62%),
+    linear-gradient(170deg,#63819F 0%,#4E6C9C 38%,#405D92 68%,#345080 100%)!important;
+  color:#fff!important;
+  -webkit-text-fill-color:#fff!important;
+  box-shadow:
+    inset 0 0 0 2px #E3BE5B,
+    inset 0 2px 0 rgba(255,255,255,.42),
+    inset 0 -2px 0 rgba(0,0,0,.22),
+    0 3px 0 #2C4266!important;
+}
+/* 預約評估 CTA：與首頁同一顆藍色漸層 3D 膠囊 */
+body .v10-header .v10-hact>.v10-cta,
+body .v10-header-in .v10-hact>.v10-cta{
+  display:none;
+  padding:.46rem .92rem .26rem!important;
+  font-size:.78rem!important;
+  font-weight:700!important;
+  min-height:1.86rem;
+  border:0!important;
+  border-radius:999px!important;
+  align-items:center;
+  justify-content:center;
+  line-height:1.15!important;
+  background:
+    radial-gradient(120% 130% at 18% -20%,rgba(255,255,255,.46) 0%,rgba(255,255,255,0) 62%),
+    linear-gradient(170deg,#93AFD6 0%,#7A96C8 34%,#6A87BA 66%,#5C79AD 100%)!important;
+  color:#fff!important;
+  -webkit-text-fill-color:#fff!important;
+  text-shadow:0 1px 2px rgba(30,48,88,.62)!important;
+  box-shadow:
+    inset 0 2px 0 rgba(255,255,255,.55),
+    inset 0 -2px 0 rgba(0,0,0,.14),
+    0 3px 0 #445F8A,
+    0 8px 14px -7px rgba(36,56,96,.44)!important;
+}
+@media(min-width:760px){
+  body .v10-header .v10-hact>.v10-cta,
+  body .v10-header-in .v10-hact>.v10-cta{display:inline-flex!important}
+}
+body .v10-header .v10-hact>.v10-cta:hover,
+body .v10-header-in .v10-hact>.v10-cta:hover{
+  background:
+    radial-gradient(120% 130% at 18% -20%,rgba(255,255,255,.58) 0%,rgba(255,255,255,0) 62%),
+    linear-gradient(170deg,#A3BEE4 0%,#8AA6D6 34%,#7A97CA 66%,#6C89BF 100%)!important;
+  color:#fff!important;
+}
+/* 全站導覽鈕：與首頁同一顆深紅 3D */
+body .v10-navall{
+  border:0!important;
+  border-radius:999px!important;
+  padding:.34rem .58rem!important;
+  font-size:.68rem!important;
+  background:
+    radial-gradient(120% 130% at 18% -20%,rgba(255,255,255,.30) 0%,rgba(255,255,255,0) 60%),
+    linear-gradient(170deg,#B23A32 0%,#93251F 34%,#7A1A15 66%,#65120E 100%)!important;
+  color:#FFFFFF!important;
+  -webkit-text-fill-color:#FFFFFF!important;
+  box-shadow:
+    inset 0 2px 0 rgba(255,255,255,.28),
+    inset 0 -2px 0 rgba(0,0,0,.22),
+    0 2px 0 #57100C,
+    0 8px 14px -8px rgba(80,12,8,.4)!important;
+}
+body .v10-navall:hover,
+body .v10-navall.is-on{
+  background:
+    radial-gradient(120% 130% at 18% -20%,rgba(255,255,255,.36) 0%,rgba(255,255,255,0) 60%),
+    linear-gradient(170deg,#C24A42 0%,#A32E27 34%,#8A211B 66%,#73170F 100%)!important;
+  color:#fff!important;
+}
+/* 漢堡鈕同步為深藍 3D */
+body .v10-iconbtn{
+  width:auto;height:1.86rem;
+  border:0!important;
+  border-radius:999px!important;
+  padding:0 .6rem;
+  background:
+    radial-gradient(120% 130% at 18% -20%,rgba(255,255,255,.36) 0%,rgba(255,255,255,0) 62%),
+    linear-gradient(170deg,#6F8DBC 0%,#4C69A0 66%,#3E5A8E 100%)!important;
+  color:#fff!important;
+  box-shadow:
+    inset 0 2px 0 rgba(255,255,255,.34),
+    inset 0 -2px 0 rgba(0,0,0,.2),
+    0 3px 0 #2C4266!important;
+}
+body .v10-iconbtn svg{width:15px;height:15px;stroke:#fff}
+@media(max-width:1080px){
+  body .v10-nav{gap:.3rem!important}
+  body .v10-nav>a{height:1.8rem!important;min-width:4.7rem!important;max-width:4.7rem!important;font-size:.71rem!important}
+}
+@media(max-width:760px){
+  body .v10-nav{gap:.26rem!important}
+  body .v10-nav>a{height:1.72rem!important;min-width:0!important;max-width:none!important;padding:1px .5rem 0!important;font-size:.68rem!important}
+  body .v10-header .v10-hact>.v10-cta,
+  body .v10-header-in .v10-hact>.v10-cta{padding:.34rem .8rem .18rem!important;font-size:.74rem!important}
+  body .v10-iconbtn{height:1.72rem}
+}
+
+
+/* 2026-12-23 右上動作區順序與首頁一致：全站導覽在前、預約評估在後（≥1081px） */
+@media(min-width:1081px){
+  body .v10-header-in>.v10-hact>.v10-cta{order:2;margin:0!important}
+  body .v10-header-in>.v10-hact>.v10-navall{order:1;margin:0!important}
+  body .v10-header-in>.v10-hact>.v10-iconbtn{order:1;margin:0!important}
+  body .v10-header-in>.v10-hact{margin-left:auto!important;gap:.45rem}
+}
