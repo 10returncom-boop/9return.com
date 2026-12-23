@@ -3395,3 +3395,28 @@ body .v10-nav>a[class].is-linked{
 @media(max-width:760px){
   body .v10-nav>a{height:1.95rem!important;min-width:0!important;padding:1px .58rem 0!important;font-size:.7rem!important}
 }
+
+
+/* ===== 2026-12-23 nav 五鈕尺寸對齊「預約評估」CTA（79.9 × 29.8） ===== */
+body .v10-nav{gap:.42rem!important}
+body .v10-nav>a{
+  height:1.86rem!important;
+  min-width:4.99rem!important;
+  max-width:4.99rem!important;
+  padding:1px .34rem 0!important;
+  font-size:.75rem!important;
+  letter-spacing:-.015em!important;
+  display:inline-flex!important;
+  align-items:center;
+  justify-content:center;
+  line-height:1!important;
+  box-sizing:border-box;
+}
+@media(max-width:1080px){
+  body .v10-nav{gap:.3rem!important}
+  body .v10-nav>a{height:1.8rem!important;min-width:4.7rem!important;max-width:4.7rem!important;font-size:.71rem!important}
+}
+@media(max-width:760px){
+  body .v10-nav{gap:.26rem!important}
+  body .v10-nav>a{height:1.72rem!important;min-width:0!important;max-width:none!important;padding:1px .5rem 0!important;font-size:.68rem!important}
+}
