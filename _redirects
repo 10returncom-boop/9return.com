@@ -1,5 +1,12 @@
-# 2026-12-20 決定：重劃區站不拆分，留在 /taiwan-land-rezone/ 原路徑（保流量、保權重）
-# 因此「舊路徑 301 回首頁」已全部撤除，嚴禁再加回，否則 4 萬頁流量歸零
+# 2026-12-23 決策變更（使用者拍板）：只上主站 224 頁，舊區 4.6 萬頁不上 Pages
+# 原 2026-12-20 註記「留在原路徑、保流量保權重」已作廢。原因：Cloudflare Pages 單次部署
+# 檔案數上限約 20,000，舊區 45,933 個 HTML 從未成功部署，所有舊網址實際都回 404。
+# 現改為 301 導流：舊區網址一律導到內容最接近的「台中重劃區指南」。
+
+# 舊區（22 縣市重劃區資料庫）→ 台中重劃區指南
+/taiwan-land-rezone            /taichung_landzone/   301
+/taiwan-land-rezone/           /taichung_landzone/   301
+/taiwan-land-rezone/*          /taichung_landzone/   301
 
 # 商城（noindex，僅保留入口；Functions 已由 functions/shop/api 接管）
 /shop                   /shop/   301
