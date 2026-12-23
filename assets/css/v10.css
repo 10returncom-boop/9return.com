@@ -3456,3 +3456,23 @@ body .float-nav .fnav-btn.line:visited{
   body .v10-header-in>.v10-hact{margin-left:auto!important;order:3}
   body .v10-header-in>.v10-nav{margin-left:0!important}
 }
+
+/* ---------- 2026-12-23 影音區改白底文字連結（去縮圖） ---------- */
+.yt-sec{background:#FFFFFF!important;color:var(--ink)!important;border-top:1px solid var(--line)!important;border-bottom:1px solid var(--line)!important}
+.yt-kicker{color:var(--brass)!important}
+.yt-kicker::before{background:var(--brass)!important}
+.yt-head h2{color:var(--ink)!important}
+.yt-sec .yt-lede{color:var(--ink-2)!important}
+.yt-grid{gap:.7rem!important}
+.yt-card{background:#FFFFFF!important;border:1px solid var(--line)!important;border-radius:8px!important;box-shadow:none!important;transform:none!important}
+.yt-card:hover{transform:none!important;border-color:var(--brass)!important;background:#FFFDF7!important}
+.yt-thumb{display:none!important}
+.yt-meta{padding:.8rem .95rem .9rem!important;gap:.3rem!important}
+.yt-sec .yt-ttl{color:var(--ink)!important;font-size:.98rem!important}
+.yt-sec .yt-ttl::after{content:" ↗";font-size:.8em;color:var(--brass)}
+.yt-sec .yt-desc{color:var(--ink-2)!important;font-size:.83rem!important;line-height:1.72!important}
+.yt-sec .yt-pair{color:var(--brass)!important}
+.yt-sec .yt-stat{color:var(--ink-3)!important}
+.yt-foot a{color:var(--brass)!important;border-bottom-color:rgba(168,121,42,.4)!important}
+.yt-foot a:hover{color:var(--ink)!important}
+.yt-foot span{color:var(--ink-3)!important}
